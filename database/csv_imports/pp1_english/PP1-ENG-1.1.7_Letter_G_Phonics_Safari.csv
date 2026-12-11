@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter G Phonics Safari,Which picture starts with the /g/ sound?,gir_q1.webp,audio_q1.mp3,1,🦒,Hat 🎩,Insect 🐜,,,1,,,,,,,
-multiple_choice,Letter G Phonics Safari,Tap the uppercase letter G!,letterG.webp,audio_q2.mp3,1,G,F,H,,,1,,,,,,,
-speak_repeat,Letter G Phonics Safari,Say out loud clearly: /g/ /g/ GIRAFFE!,gir_speak.webp,audio_q3.mp3,1,/g/ /g/ Giraffe,,,,,,/g/ /g/ Giraffe,,,,,,
-matching,Letter G Phonics Safari,Match Uppercase G to Lowercase g!,,,1,,,,,,G,g,F,f,H,h,,
+multiple_choice,Letter G Phonics Safari,Which word starts with the /ɡ/ sound like in Goat?,p1_eng_m7_q1_img.webp,p1_eng_m7_q1_prompt.mp3,2,Fish,Goat,Hat,Igloo,,,,,,,,,,
+multiple_choice,Letter G Phonics Safari,Which uppercase letter is G?,p1_eng_m7_q2_img.webp,p1_eng_m7_q2_prompt.mp3,3,E,F,G,H,,,,,,,,,,
+multiple_choice,Letter G Phonics Safari,Which tall safari animal starts with letter G?,p1_eng_m7_q3_img.webp,p1_eng_m7_q3_prompt.mp3,2,Elephant,Giraffe,Hippo,Lion,,,,,,,,,,
+sorting,Letter G Phonics Safari,Sort letter G words and non-G words!,p1_eng_m7_q4_img.webp,p1_eng_m7_q4_prompt.mp3,1,,,,,,,,🐐 Goat,Letter G Word 🄶,🦒 Giraffe,Letter G Word 🄶,🐟 Fish,Letter F Word 🄵
+sorting,Letter G Phonics Safari,Sort uppercase G and lowercase g!,p1_eng_m7_q5_img.webp,p1_eng_m7_q5_prompt.mp3,1,,,,,,,,🄶 Capital G,Uppercase 🄶,ⓖ Small g,Lowercase ⓖ,🄵 Capital F,Letter F 🄵
+sorting,Letter G Phonics Safari,Sort G phonics items!,p1_eng_m7_q6_img.webp,p1_eng_m7_q6_prompt.mp3,1,,,,,,,,🍇 Grapes,G Sound 🍇,🎁 Gift,G Sound 🎁,🐶 Dog,D Sound 🐶

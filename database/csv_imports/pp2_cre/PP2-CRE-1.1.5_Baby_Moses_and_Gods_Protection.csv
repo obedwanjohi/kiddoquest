@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Baby Moses and Gods Protection,Who saved baby Moses floating safely in a basket on River Nile?,moses_q1.webp,audio_q1.mp3,1,👑,Nobody,Guard,,,1,,,,,,,
-speak_repeat,Baby Moses and Gods Protection,Say out loud clearly: GOD KEEPS US SAFE EVERYWHERE!,moses_speak.webp,audio_q2.mp3,1,God Keeps Us Safe Everywhere,,,,,,God Keeps Us Safe Everywhere,,,,,,
-matching,Baby Moses and Gods Protection,Match Moses story!,,,1,,,,,,Basket 🧺,River Nile,Miriam 👧,Loving Sister,Princess 👑,Rescued Baby,,
+multiple_choice,Baby Moses and Gods Protection,In what basket on the River Nile was baby Moses safely hidden?,p2_cre_m5_q1_img.webp,p2_cre_m5_q1_prompt.mp3,2,A wooden box,A reed basket (papyrus),A plastic tub,A net,,,,,,,,,,
+multiple_choice,Baby Moses and Gods Protection,Who found baby Moses floating near the riverbank?,p2_cre_m5_q2_img.webp,p2_cre_m5_q2_prompt.mp3,2,A farmer,Pharaoh's daughter (princess),A fisherman,A queen,,,,,,,,,,
+multiple_choice,Baby Moses and Gods Protection,Who watched over baby Moses from behind the tall reeds?,p2_cre_m5_q3_img.webp,p2_cre_m5_q3_prompt.mp3,1,His sister Miriam,His brother Aaron,His father,His uncle,,,,,,,,,,
+sorting,Baby Moses and Gods Protection,Sort Baby Moses story elements!,p2_cre_m5_q4_img.webp,p2_cre_m5_q4_prompt.mp3,1,,,,,,,,🧺 Floating Reed Basket,Baby Basket 🧺,🌊 River Nile,River Protection 🌊,👸 Egyptian Princess,Royal Rescuer 👸
+sorting,Baby Moses and Gods Protection,Sort characters in Baby Moses story!,p2_cre_m5_q5_img.webp,p2_cre_m5_q5_prompt.mp3,1,,,,,,,,👶 Baby Moses,Saved Child 👶,👧 Sister Miriam,Caring Sister 👧,👸 Pharaoh's Daughter,Compassionate Princess 👸
+sorting,Baby Moses and Gods Protection,Sort story themes!,p2_cre_m5_q6_img.webp,p2_cre_m5_q6_prompt.mp3,1,,,,,,,,🛡️ GOD'S PROTECTION,Safe Keeping 🛡️,💖 FAMILY LOVE,Sister's Care 💖,🌊 RIVER NILE,Water Setting 🌊

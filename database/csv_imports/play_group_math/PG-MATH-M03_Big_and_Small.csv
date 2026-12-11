@@ -1,0 +1,5 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Big and Small,Which animal is BIG?,pgm2_q1_m3.webp,pgm2_q1_m3.mp3,3,The mouse,The ant,The elephant,,,,,,,,,,
+multiple_choice,Big and Small,Which animal is SMALL?,pgm2_q2_m3.webp,pgm2_q2_m3.mp3,1,The mouse,The elephant,The hippo,,,,,,,,,,
+matching,Big and Small,Match the size!,pgm2_q3_m3.webp,pgm2_q3_m3.mp3,1,,,,,,,,obj_big_elephant.webp,obj_big_animal.webp,obj_small_mouse.webp,obj_small_animal.webp,obj_big_ball.webp,obj_big_toy.webp
+matching,Big and Small,Match the fruit sizes!,pgm2_q4_m3.webp,pgm2_q4_m3.mp3,1,,,,,,,,obj_big_apple.webp,obj_big_fruit.webp,obj_tiny_apple.webp,obj_small_fruit.webp,,

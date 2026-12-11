@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Grand Master,Tap the GOLDEN MEASUREMENT TROPHY for mastering Measurement!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Measurement Grand Master,Say out loud: I CAN MEASURE ANYTHING!,meas_speak.webp,audio_q2.mp3,1,I Can Measure Anything,,,,,,I Can Measure Anything,,,,,,
-matching,Measurement Grand Master,Match measurement summary!,,,1,,,,,,ops,Length 📏,Long Short,Weight ⚖️,Heavy Light,Time 📅,Day Night,
+multiple_choice,Measurement Grand Master,Which unit attribute compares how long or tall an object is?,p1_mth_m35_q1_img.webp,p1_mth_m35_q1_prompt.mp3,3,Weight,Capacity,Length,Time,,,,,,,,,,
+multiple_choice,Measurement Grand Master,Which unit attribute compares how heavy or light an object is?,p1_mth_m35_q2_img.webp,p1_mth_m35_q2_prompt.mp3,1,Weight,Capacity,Length,Time,,,,,,,,,,
+multiple_choice,Measurement Grand Master,Which unit attribute measures how much liquid a cup holds?,p1_mth_m35_q3_img.webp,p1_mth_m35_q3_prompt.mp3,2,Weight,Capacity,Length,Time,,,,,,,,,,
+sorting,Measurement Grand Master,Sort measurement concepts!,p1_mth_m35_q4_img.webp,p1_mth_m35_q4_prompt.mp3,1,,,,,,,,📏 Long vs Short,Length 📏,⚖️ Heavy vs Light,Weight ⚖️,🥛 Full vs Empty,Capacity 🥛
+sorting,Measurement Grand Master,Sort measurement tools!,p1_mth_m35_q5_img.webp,p1_mth_m35_q5_prompt.mp3,1,,,,,,,,📏 Wooden Ruler,Measure Length 📏,⚖️ Balance Scale,Measure Weight ⚖️,🧪 Measuring Cup,Measure Capacity 🧪
+sorting,Measurement Grand Master,Sort daily time & currency!,p1_mth_m35_q6_img.webp,p1_mth_m35_q6_prompt.mp3,1,,,,,,,,🗓️ 7 Days of Week,Time & Calendar 🗓️,🪙 5 & 10 Shilling Coins,Kenyan Currency 🪙,☀️ Day vs Night,Daily Routine ☀️

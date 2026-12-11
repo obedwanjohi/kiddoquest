@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Day vs Night Routine,When do we see the glowing moon and stars in the sky?,night_q1.webp,audio_q1.mp3,1,🌙,☀️,Afternoon,,,1,,,,,,,
-speak_repeat,Measurement Day vs Night Routine,Say out loud clearly: SUN FOR DAY MOON FOR NIGHT!,day_speak.webp,audio_q2.mp3,1,Sun For Day Moon For Night,,,,,,Sun For Day Moon For Night,,,,,,
-matching,Measurement Day vs Night Routine,Match day and night!,,,1,,,,,,ops,Sun ☀️,Day,Moon 🌙,Night,Stars ⭐,Night,
+multiple_choice,Measurement Day vs Night Routine,Is the bright sun in the sky during DAYTIME or NIGHTTIME?,p1_mth_m30_q1_img.webp,p1_mth_m30_q1_prompt.mp3,1,Daytime,Nighttime,Both,Neither,,,,,,,,,,
+multiple_choice,Measurement Day vs Night Routine,When do we see shining stars and the moon in the sky?,p1_mth_m30_q2_img.webp,p1_mth_m30_q2_prompt.mp3,2,Daytime,Nighttime,Morning,Noon,,,,,,,,,,
+multiple_choice,Measurement Day vs Night Routine,When do children go to school to learn and play?,p1_mth_m30_q3_img.webp,p1_mth_m30_q3_prompt.mp3,1,Daytime,Nighttime,Midnight,Late Night,,,,,,,,,,
+sorting,Measurement Day vs Night Routine,Sort daytime activities and nighttime activities!,p1_mth_m30_q4_img.webp,p1_mth_m30_q4_prompt.mp3,1,,,,,,,,☀️ Sun Shining,Daytime ☀️,🏫 Going to School,Daytime ☀️,🌙 Sleeping in Bed,Nighttime 🌙
+sorting,Measurement Day vs Night Routine,Sort day sky and night sky!,p1_mth_m30_q5_img.webp,p1_mth_m30_q5_prompt.mp3,1,,,,,,,,☀️ Bright Yellow Sun,Day Sky ☀️,☁️ Blue Sky White Clouds,Day Sky ☀️,🌙 Glowing Crescent Moon,Night Sky 🌙
+sorting,Measurement Day vs Night Routine,Sort daily routines!,p1_mth_m30_q6_img.webp,p1_mth_m30_q6_prompt.mp3,1,,,,,,,,🌅 Morning Breakfast,Day Routine 🥞,☀️ Afternoon Playtime,Day Routine ⚽,🛌 Bedtime Story,Night Routine 📖

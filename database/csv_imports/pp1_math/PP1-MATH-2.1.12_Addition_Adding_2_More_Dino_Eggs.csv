@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Addition Adding 2 More Dino Eggs,You have 4 dino eggs and find 2 more. How many total?,add2_q1.webp,audio_q1.mp3,1,6,5,7,,,1,,,,,,,
-multiple_choice,Addition Adding 2 More Dino Eggs,What is 6 + 2?,add2_q2.webp,audio_q2.mp3,1,8,7,9,,,1,,,,,,,
-speak_repeat,Addition Adding 2 More Dino Eggs,Say out loud: FOUR PLUS TWO IS SIX!,add2_speak.webp,audio_q3.mp3,1,Four Plus Two Is Six,,,,,,Four Plus Two Is Six,,,,,,
-matching,Addition Adding 2 More Dino Eggs,Match 2 more equations!,,,1,,,,,,ops,4 + 2,6,6,8,7,9,
+multiple_choice,Addition Adding 2 More Dino Eggs,2 dino eggs in the nest. 2 more eggs are laid. How many eggs in total?,p1_mth_m12_q1_img.webp,p1_mth_m12_q1_prompt.mp3,3,2,3,4,5,,,,,,,,,,
+multiple_choice,Addition Adding 2 More Dino Eggs,4 dino eggs hatching. 2 more eggs start cracking. How many eggs now?,p1_mth_m12_q2_img.webp,p1_mth_m12_q2_prompt.mp3,3,4,5,6,7,,,,,,,,,,
+multiple_choice,Addition Adding 2 More Dino Eggs,6 dino eggs in the cave. 2 more eggs arrive. How many eggs altogether?,p1_mth_m12_q3_img.webp,p1_mth_m12_q3_prompt.mp3,3,6,7,8,9,,,,,,,,,,
+sorting,Addition Adding 2 More Dino Eggs,Sort adding 2 more egg sums!,p1_mth_m12_q4_img.webp,p1_mth_m12_q4_prompt.mp3,1,,,,,,,,🥚 2 Eggs + 2,Sum is 4 🥚,🥚 4 Eggs + 2,Sum is 6 🥚,🥚 6 Eggs + 2,Sum is 8 🥚
+sorting,Addition Adding 2 More Dino Eggs,Sort addition results!,p1_mth_m12_q5_img.webp,p1_mth_m12_q5_prompt.mp3,1,,,,,,,,4️⃣ Four,2 Plus 2 ➕,6️⃣ Six,4 Plus 2 ➕,8️⃣ Eight,6 Plus 2 ➕
+sorting,Addition Adding 2 More Dino Eggs,Sort dino egg nests!,p1_mth_m12_q6_img.webp,p1_mth_m12_q6_prompt.mp3,1,,,,,,,,🪺 Nest A (2+2),Total 4 🥚,🪺 Nest B (4+2),Total 6 🥚,🪺 Nest C (6+2),Total 8 🥚

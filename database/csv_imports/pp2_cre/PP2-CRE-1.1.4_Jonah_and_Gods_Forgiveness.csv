@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Jonah and Gods Forgiveness,What big sea creature swallowed Jonah when he ran away?,jonah_q1.webp,audio_q1.mp3,1,🐋,Shark,Dolphin,,,1,,,,,,,
-speak_repeat,Jonah and Gods Forgiveness,Say out loud clearly: GOD FORGIVES US WHEN WE PRAY!,jonah_speak.webp,audio_q2.mp3,1,God Forgives Us When We Pray,,,,,,God Forgives Us When We Pray,,,,,,
-matching,Jonah and Gods Forgiveness,Match Jonah facts!,,,1,,,,,,Jonah 🧔,Prophet,🐋,3,Nineveh 🏙️,Obeyed God,,
+multiple_choice,Jonah and Gods Forgiveness,Who swallowed Jonah when he ran away from God's instruction?,p2_cre_m4_q1_img.webp,p2_cre_m4_q1_prompt.mp3,1,A big fish (whale),A shark,A dolphin,A turtle,,,,,,,,,,
+multiple_choice,Jonah and Gods Forgiveness,What did Jonah do inside the big fish's belly?,p2_cre_m4_q2_img.webp,p2_cre_m4_q2_prompt.mp3,2,Slept,Prayed to God for forgiveness,Ate fish,Sang loudly,,,,,,,,,,
+multiple_choice,Jonah and Gods Forgiveness,Which city did Jonah go to preach after God forgave him?,p2_cre_m4_q3_img.webp,p2_cre_m4_q3_prompt.mp3,2,Jerusalem,Nineveh,Babylon,Rome,,,,,,,,,,
+sorting,Jonah and Gods Forgiveness,Sort Jonah story elements!,p2_cre_m4_q4_img.webp,p2_cre_m4_q4_prompt.mp3,1,,,,,,,,⛵ Sailor Boat,Flight to Tarshish ⛵,🐋 Big Sea Fish,Underwater Home 🐋,🏙️ City of Nineveh,Preaching Destination 🏙️
+sorting,Jonah and Gods Forgiveness,Sort Jonah's journey steps!,p2_cre_m4_q5_img.webp,p2_cre_m4_q5_prompt.mp3,1,,,,,,,,🏃 Running Away,First Mistake 🏃,🙏 Praying in Fish,Repentance Prayer 🙏,📢 Preaching Nineveh,Obedience Duty 📢
+sorting,Jonah and Gods Forgiveness,Sort story themes!,p2_cre_m4_q6_img.webp,p2_cre_m4_q6_prompt.mp3,1,,,,,,,,💖 GOD'S FORGIVENESS,Mercy & Grace 💖,👂 OBEDIENCE,Following God 👂,🙏 PRAYER,Calling God 🙏

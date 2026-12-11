@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Safari Number Finder,Which number shows how many lions are resting: 5?,pg_mth_m27_q1_img.webp,pg_mth_m27_q1_prompt.mp3,1,5️⃣ Number 5,4️⃣ Number 4,3️⃣ Number 3,2️⃣ Number 2,,,,,,,,,,
+multiple_choice,Safari Number Finder,Which number comes right after 4?,pg_mth_m27_q2_img.webp,pg_mth_m27_q2_prompt.mp3,3,3️⃣ Number 3,4️⃣ Number 4,5️⃣ Number 5,6️⃣ Number 6,,,,,,,,,,
+multiple_choice,Safari Number Finder,Leo finds a golden number on the tree! Which number is 4?,pg_mth_m27_q3_img.webp,pg_mth_m27_q3_prompt.mp3,2,3️⃣ Number 3,4️⃣ Number 4,5️⃣ Number 5,2️⃣ Number 2,,,,,,,,,,
+sorting,Safari Number Finder,Sort the numbers 1 to 5 in order!,pg_mth_m27_q4_img.webp,pg_mth_m27_q4_prompt.mp3,1,,,,,,,,3️⃣ Number 3,Middle Numbers 🔢,5️⃣ Number 5,High Numbers 🔢,1️⃣ Number 1,Low Numbers 🔢
+sorting,Safari Number Finder,Sort numbers and safari animals!,pg_mth_m27_q5_img.webp,pg_mth_m27_q5_prompt.mp3,1,,,,,,,,4️⃣ Number 4,Numbers 🔢,🦁 Lion,Safari Animals 🦁,5️⃣ Number 5,Numbers 🔢
+sorting,Safari Number Finder,Sort the safari card numbers!,pg_mth_m27_q6_img.webp,pg_mth_m27_q6_prompt.mp3,1,,,,,,,,2️⃣ Number 2,Low Numbers 🔢,4️⃣ Number 4,High Numbers 🔢,1️⃣ Number 1,Low Numbers 🔢

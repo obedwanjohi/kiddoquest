@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,More Less Equal Quantity Showdown,Which group has MORE apples: Basket A (7) or Basket B (3)?,more_q1.webp,audio_q1.mp3,1,🍎,Basket B (3 Apples),Equal,,,1,,,,,,,
-multiple_choice,More Less Equal Quantity Showdown,Which group has LESS bananas: Box A (2) or Box B (8)?,less_q2.webp,audio_q2.mp3,1,🍌,Box B (8 Bananas),Equal,,,1,,,,,,,
-speak_repeat,More Less Equal Quantity Showdown,Say out loud: MORE LESS AND EQUAL!,more_speak.webp,audio_q3.mp3,1,More Less and Equal,,,,,,More Less and Equal,,,,,,
-matching,More Less Equal Quantity Showdown,Match quantity comparisons!,,,1,,,,,,ops,7 vs 3,7,2,2,5,EQUAL,
+multiple_choice,More Less Equal Quantity Showdown,Which group has MORE apples? Group A (8 apples) or Group B (3 apples)?,p1_mth_m8_q1_img.webp,p1_mth_m8_q1_prompt.mp3,1,Group A,Group B,Both Equal,Neither,,,,,,,,,,
+multiple_choice,More Less Equal Quantity Showdown,Which group has LESS bananas? Group A (6 bananas) or Group B (2 bananas)?,p1_mth_m8_q2_img.webp,p1_mth_m8_q2_prompt.mp3,2,Group A,Group B,Both Equal,Neither,,,,,,,,,,
+multiple_choice,More Less Equal Quantity Showdown,Group A has 5 stars and Group B has 5 stars. They are...?,p1_mth_m8_q3_img.webp,p1_mth_m8_q3_prompt.mp3,3,More,Less,Equal,Different,,,,,,,,,,
+sorting,More Less Equal Quantity Showdown,Sort quantity comparisons!,p1_mth_m8_q4_img.webp,p1_mth_m8_q4_prompt.mp3,1,,,,,,,,🍎 8 Apples,More Quantity 📈,🍏 3 Apples,Less Quantity 📉,⭐ 5 Stars & 5 Stars,Equal Quantity ⚖️
+sorting,More Less Equal Quantity Showdown,Sort big amounts and small amounts!,p1_mth_m8_q5_img.webp,p1_mth_m8_q5_prompt.mp3,1,,,,,,,,🔟 10 Coins,More Coins 🪙,2️⃣ 2 Coins,Less Coins 🪙,7️⃣ 7 Coins & 7 Coins,Equal Coins ⚖️
+sorting,More Less Equal Quantity Showdown,Sort comparisons terms!,p1_mth_m8_q6_img.webp,p1_mth_m8_q6_prompt.mp3,1,,,,,,,,➕ MORE,Larger Group 📈,➖ LESS,Smaller Group 📉,🟰 EQUAL,Same Amount ⚖️

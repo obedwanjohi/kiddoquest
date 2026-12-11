@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Circus Good Samaritan Help 40,Who stopped to help the hurt traveler on the road?,sam_q1.webp,audio_q1.mp3,1,💖,Robber,Nobody,,,1,,,,,,,
-speak_repeat,Circus Good Samaritan Help 40,Say out loud: LOVE YOUR NEIGHBOR AS YOURSELF!,neigh_speak.webp,audio_q2.mp3,1,Love Your Neighbor As Yourself,,,,,,Love Your Neighbor As Yourself,,,,,,
-matching,Circus Good Samaritan Help 40,Match Good Samaritan!,,,1,,,,,,Good Samaritan 💖,Helped,🤕,Cared For,Neighbor 🏘️,Everyone,,
+multiple_choice,Circus Good Samaritan Help,What does true Christian love do?,p2_cre_m40_q1_img.webp,p2_cre_m40_q1_prompt.mp3,2,🚶 Walks Past Quickly,🛑 Stops To Help Anyone Hurting,🙈 Hides Away,😴 Falls Asleep,,,,,,,,,
+multiple_choice,Circus Good Samaritan Help,Where was the parable performed?,p2_cre_m40_q2_img.webp,p2_cre_m40_q2_prompt.mp3,4,📺 On TV,📚 In A Book Only,🎬 At The Cinema,🎪 On The Circus Stage,,,,,,,,,
+multiple_choice,Circus Good Samaritan Help,Loving our neighbor pleases...?,p2_cre_m40_q3_img.webp,p2_cre_m40_q3_prompt.mp3,1,🙏 God,🤡 The Clown,🎪 The Ringmaster,👥 The Crowd,,,,,,,,,
+sorting,Circus Good Samaritan Help,Sort the circus parable play!,p2_cre_m40_q4_img.webp,p2_cre_m40_q4_prompt.mp3,1,,,,,,,,🎪 Circus Stage,Play Begins 🎪,🤕 Hurt Traveler,Needs Help 🤕,💖 Good Samaritan,Neighbor Love 💖
+sorting,Circus Good Samaritan Help,Sort the helper's kindness!,p2_cre_m40_q5_img.webp,p2_cre_m40_q5_prompt.mp3,1,,,,,,,,🛑 Stopping To Help,Compassion 🛑,🩹 Bandaging Wounds,Kind Care 🩹,🐴 Carrying To Safety,Loving Rescue 🐴
+sorting,Circus Good Samaritan Help,Sort the caring rescue!,p2_cre_m40_q6_img.webp,p2_cre_m40_q6_prompt.mp3,1,,,,,,,,🏥 Inn For Rest,Safe Care 🏥,💖 Caring Heart,Neighbor Love 💖,👏 Crowd Applauds,Love Lesson 👏

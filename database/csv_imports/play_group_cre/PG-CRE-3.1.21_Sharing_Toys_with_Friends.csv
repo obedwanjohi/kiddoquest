@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Sharing Toys,What should we do when playing with our friends?,cre_sharing_toys.webp,audio_q1.mp3,1,Share Our Toys,Hide Toys,Take Toys Away,,,1,,,,,,,
-multiple_choice,Sharing Toys,Touch the happy friends sharing a teddy bear!,cre_sharing_bear.webp,audio_q2.mp3,1,Sharing Bear,Fighting,Crying,,,1,,,,,,,
-multiple_choice,Sharing Toys,How does God feel when we share with others?,cre_god_happy_share.webp,audio_q3.mp3,1,God Is Happy,God Is Angry,God Is Sad,,,1,,,,,,,
-speak_repeat,Sharing Toys,Say out loud clearly: SHARING TOYS BRINGS JOY!,speak_sharing_joy.webp,audio_q4.mp3,1,Sharing Toys Brings Joy,,,,,,Sharing Toys Brings Joy,,,,,,
-speak_repeat,Sharing Toys,Say out loud: I LIKE TO SHARE!,speak_like_to_share.webp,audio_q5.mp3,1,I Like To Share,,,,,,I Like To Share,,,,,,
-matching,Sharing Toys,Match sharing behaviors!,,,1,,,,,,,,Toys,Share,Friends,Play Together,Heart,Joy
-matching,Sharing Toys,Match sharing pictures!,,,1,,,,,,,,Share,Sharing Toys,Bear,Teddy Bear,Smile,FRIENDS
+multiple_choice,Sharing Toys with Friends,What should we do when playing with our friends?,pg_cre_m21_q1_img.webp,pg_cre_m21_q1_prompt.mp3,1,🤝 Share Toys,📦 Hide Toys,😡 Take Toys Away,🏃 Run Away,,,,,,,,,,
+multiple_choice,Sharing Toys with Friends,Who is happy when we share our teddy bear with a friend?,pg_cre_m21_q2_img.webp,pg_cre_m21_q2_prompt.mp3,1,🧸 Friends & God,😠 Nobody,🐺 Wolf,🐍 Snake,,,,,,,,,,
+multiple_choice,Sharing Toys with Friends,How does God feel when we share with others?,pg_cre_m21_q3_img.webp,pg_cre_m21_q3_prompt.mp3,1,😊 God Is Happy,😡 God Is Angry,😢 God Is Sad,😴 God Is Asleep,,,,,,,,,,
+sorting,Sharing Toys with Friends,Sort the sharing choices! Which ones bring joy?,pg_cre_m21_q4_img.webp,pg_cre_m21_q4_prompt.mp3,1,,,,,,,,🧸 Sharing Bear,Kind Sharing 🤗,🤝 Playing Together,Kind Sharing 🤗,🪢 Snatching Toy,Not Sharing ❌
+sorting,Sharing Toys with Friends,Sort good playmate habits at school!,pg_cre_m21_q5_img.webp,pg_cre_m21_q5_prompt.mp3,1,,,,,,,,🎨 Sharing Crayons,Good Habit ⭐,😊 Smiling,Good Habit ⭐,😭 Crying & Pushing,Bad Habit ❌
+sorting,Sharing Toys with Friends,How do friends feel when we share? Sort the feelings!,pg_cre_m21_q6_img.webp,pg_cre_m21_q6_prompt.mp3,1,,,,,,,,😄 Happy Heart,Sharing Joy 💖,🥰 Loved,Sharing Joy 💖,😡 Angry Heart,Not Joy ❌

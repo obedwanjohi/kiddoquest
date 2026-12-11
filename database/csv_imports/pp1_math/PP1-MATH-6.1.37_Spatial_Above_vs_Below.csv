@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Spatial Above vs Below,Which bird is flying ABOVE the cloud?,above_q1.webp,audio_q1.mp3,1,🦅,🐟,Worm Ground,,,1,,,,,,,
-speak_repeat,Spatial Above vs Below,Say out loud clearly: ABOVE AND BELOW!,above_speak.webp,audio_q2.mp3,1,Above and Below,,,,,,Above and Below,,,,,,
-matching,Spatial Above vs Below,Match vertical position!,,,1,,,,,,ops,Bird 🦅,Above,Fish 🐟,Below,Sun ☀️,High Up,
+multiple_choice,Spatial Above vs Below,Look at the picture: Bird A is flying ABOVE the tree. Where is Bird A?,p1_mth_m37_q1_img.webp,p1_mth_m37_q1_prompt.mp3,1,Above,Below,Inside,Behind,,,,,,,,,,
+multiple_choice,Spatial Above vs Below,Look at the picture: Fish B is swimming BELOW the boat. Where is Fish B?,p1_mth_m37_q2_img.webp,p1_mth_m37_q2_prompt.mp3,2,Above,Below,In Front,On Top,,,,,,,,,,
+multiple_choice,Spatial Above vs Below,Is the sun up high in the sky ABOVE our heads?,p1_mth_m37_q3_img.webp,p1_mth_m37_q3_prompt.mp3,1,Yes,No,Below the ground,Behind us,,,,,,,,,,
+sorting,Spatial Above vs Below,Sort above positions and below positions!,p1_mth_m37_q4_img.webp,p1_mth_m37_q4_prompt.mp3,1,,,,,,,,🦅 Eagle Flying Sky,Above Position ⏫,☁️ Cloud High Up,Above Position ⏫,🦔 Hedgehog Under Bush,Below Position ⏬
+sorting,Spatial Above vs Below,Sort vertical terms!,p1_mth_m37_q5_img.webp,p1_mth_m37_q5_prompt.mp3,1,,,,,,,,⏫ ABOVE,Overhead Position ⏫,⏬ BELOW,Underneath Position ⏬,⏸️ ON THE LINE,Level Position ⏸️
+sorting,Spatial Above vs Below,Sort scene objects!,p1_mth_m37_q6_img.webp,p1_mth_m37_q6_prompt.mp3,1,,,,,,,,☀️ Sun High in Sky,Above Cloud ☀️,🛩️ Airplane Flying,Above Trees 🛩️,🪱 Worm Under Soil,Below Ground 🪱

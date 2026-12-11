@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Toy Chest Quantity Match,Which number matches 3 toy cars in the toy box?,pg_mth_m40_q1_img.webp,pg_mth_m40_q1_prompt.mp3,1,3️⃣ Number 3,2️⃣ Number 2,4️⃣ Number 4,1️⃣ Number 1,,,,,,,,,,
+multiple_choice,Toy Chest Quantity Match,Which number matches 5 plush teddy bears on the bed?,pg_mth_m40_q2_img.webp,pg_mth_m40_q2_prompt.mp3,2,4️⃣ Number 4,5️⃣ Number 5,3️⃣ Number 3,2️⃣ Number 2,,,,,,,,,,
+multiple_choice,Toy Chest Quantity Match,Which number matches 4 bouncy rubber balls in the basket?,pg_mth_m40_q3_img.webp,pg_mth_m40_q3_prompt.mp3,4,2️⃣ Number 2,3️⃣ Number 3,5️⃣ Number 5,4️⃣ Number 4,,,,,,,,,,
+sorting,Toy Chest Quantity Match,Sort toy groups and number badges!,pg_mth_m40_q4_img.webp,pg_mth_m40_q4_prompt.mp3,1,,,,,,,,🚗🚗🚗 3 Cars,Matches 3 🔢,🧸🧸🧸🧸🧸 5 Bears,Matches 5 🔢,⚽⚽⚽⚽ 4 Balls,Matches 4 🔢
+sorting,Toy Chest Quantity Match,Sort soft toys and wheeled toys!,pg_mth_m40_q5_img.webp,pg_mth_m40_q5_prompt.mp3,1,,,,,,,,🧸 Teddy Bear,Soft Toys 🧸,🚗 Toy Car,Wheeled Toys 🚗,🐰 Plush Bunny,Soft Toys 🧸
+sorting,Toy Chest Quantity Match,Sort small toy counts and big toy counts!,pg_mth_m40_q6_img.webp,pg_mth_m40_q6_prompt.mp3,1,,,,,,,,🚗 2 Cars,Small Count 🔢,🧸 5 Bears,Big Count 🔢,⚽ 1 Ball,Small Count 🔢

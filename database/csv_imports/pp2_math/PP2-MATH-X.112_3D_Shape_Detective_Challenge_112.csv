@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,3D Shape Detective Challenge 112,Which 3D shape has a CIRCLE base and a POINTY TIP?,cone_q1.webp,audio_q1.mp3,1,Cone 🍦,Cylinder 🥫,Cube 📦,,,1,,,,,,,
-speak_repeat,3D Shape Detective Challenge 112,Say out loud: CONE IS LIKE AN ICE CREAM CONE!,cone_speak.webp,audio_q2.mp3,1,Cone Is Like An Ice Cream Cone,,,,,,Cone Is Like An Ice Cream Cone,,,,,,
-matching,3D Shape Detective Challenge 112,Match 3D detectives!,,,1,,,,,,Cone 🍦,Pointy Tip,Cylinder 🥫,Two Circles,Cube 📦,Six Squares,,
+multiple_choice,3D Shape Detective Challenge,I have 6 square faces and 8 corners. What 3D shape am I?,p2_mth_m48_q1_img.webp,p2_mth_m48_q1_prompt.mp3,1,Cube,Sphere,Cylinder,Cone,,,,,,,,,
+multiple_choice,3D Shape Detective Challenge,I am completely round with 0 flat surfaces. What 3D shape am I?,p2_mth_m48_q2_img.webp,p2_mth_m48_q2_prompt.mp3,2,Cylinder,Sphere,Cube,Pyramid,,,,,,,,,
+multiple_choice,3D Shape Detective Challenge,I have 1 pointed top and 1 circular flat base. What 3D shape am I?,p2_mth_m48_q3_img.webp,p2_mth_m48_q3_prompt.mp3,3,Sphere,Cube,Cone,Cylinder,,,,,,,,,
+sorting,3D Shape Detective Challenge,Match detective clues to the correct 3D shape!,p2_mth_m48_q4_img.webp,p2_mth_m48_q4_prompt.mp3,1,,,,,,,,🔍 6 Square Faces,Cube 🔍,🔍 0 Edges 0 Vertices,Sphere 🔍,🔍 2 Circular Bases,Cylinder 🔍
+sorting,3D Shape Detective Challenge,Sort real-world detective objects to 3D shapes!,p2_mth_m48_q5_img.webp,p2_mth_m48_q5_prompt.mp3,1,,,,,,,,⚽ Soccer Ball,Sphere ⚽,🥫 Soup Can,Cylinder 🥫,🎲 Game Die,Cube 🎲
+sorting,3D Shape Detective Challenge,Sort 3D shapes by whether they can stack or roll!,p2_mth_m48_q6_img.webp,p2_mth_m48_q6_prompt.mp3,1,,,,,,,,📦 Cube,Stacks Easily 📦,⚽ Sphere,Rolls Easily ⚽,🍦 Cone,Rolls in Circle 🍦

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Grammar Verbs Action Words Sing Dance,Which picture shows SINGING a song?,sing_q1.webp,audio_q1.mp3,1,🎤,Sleeping 😴,Eating 🍎,,,1,,,,,,,
-speak_repeat,Grammar Verbs Action Words Sing Dance,Say out loud: SING AND DANCE!,sing_speak.webp,audio_q2.mp3,1,Sing and Dance,,,,,,Sing and Dance,,,,,,
-matching,Grammar Verbs Action Words Sing Dance,Match fun actions!,,,1,,,,,,Sing 🎤,Song,Dance 💃,Music,Laugh 😂,Joy,,
+multiple_choice,Grammar Verbs Action Words Sing Dance,Which verb describes making music with your voice?,p1_eng_m41_q1_img.webp,p1_eng_m41_q1_prompt.mp3,1,Sing,Dance,Sleep,Eat,,,,,,,,,,
+multiple_choice,Grammar Verbs Action Words Sing Dance,Which verb describes moving your body to music?,p1_eng_m41_q2_img.webp,p1_eng_m41_q2_prompt.mp3,2,Sit,Dance,Write,Read,,,,,,,,,,
+multiple_choice,Grammar Verbs Action Words Sing Dance,Which verb describes making pictures with crayons?,p1_eng_m41_q3_img.webp,p1_eng_m41_q3_prompt.mp3,1,Draw,Clap,Sleep,Run,,,,,,,,,,
+sorting,Grammar Verbs Action Words Sing Dance,Sort musical action verbs!,p1_eng_m41_q4_img.webp,p1_eng_m41_q4_prompt.mp3,1,,,,,,,,🎤 SING,Vocal Action 🎶,💃 DANCE,Body Movement Action 💃,👏 CLAP,Hand Rhythm Action 👏
+sorting,Grammar Verbs Action Words Sing Dance,Sort verbs and nouns!,p1_eng_m41_q5_img.webp,p1_eng_m41_q5_prompt.mp3,1,,,,,,,,🎤 SING,Action Verb 🎤,💃 DANCE,Action Verb 💃,🎨 PAINTBRUSH,Naming Thing Noun 🎨
+sorting,Grammar Verbs Action Words Sing Dance,Sort artistic action verbs!,p1_eng_m41_q6_img.webp,p1_eng_m41_q6_prompt.mp3,1,,,,,,,,🎤 SING,Voice Action 🎤,🎨 DRAW,Crayon Action 🎨,🖌️ PAINT,Brush Action 🖌️

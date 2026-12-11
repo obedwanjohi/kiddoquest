@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Kenyan Shilling Coins Intro,Which coin shows 5 Kenyan Shillings?,coin_q1.webp,audio_q1.mp3,1,5,1,10,,,1,,,,,,,
-speak_repeat,Measurement Kenyan Shilling Coins Intro,Say out loud clearly: KENYAN SHILLINGS!,ksh_speak.webp,audio_q2.mp3,1,Kenyan Shillings,,,,,,Kenyan Shillings,,,,,,
-matching,Measurement Kenyan Shilling Coins Intro,Match coins!,,,1,,,,,,ops,5 KSh 🪙,Five,10,Ten,20,Twenty,
+multiple_choice,Measurement Kenyan Shilling Coins Intro,Which coin is the 1 Shilling coin?,p1_mth_m32_q1_img.webp,p1_mth_m32_q1_prompt.mp3,1,1 Shilling,5 Shillings,10 Shillings,20 Shillings,,,,,,,,,,
+multiple_choice,Measurement Kenyan Shilling Coins Intro,Which coin has the number 5 printed on it?,p1_mth_m32_q2_img.webp,p1_mth_m32_q2_prompt.mp3,2,1 Shilling,5 Shillings,10 Shillings,20 Shillings,,,,,,,,,,
+multiple_choice,Measurement Kenyan Shilling Coins Intro,Which coin is worth 10 Shillings?,p1_mth_m32_q3_img.webp,p1_mth_m32_q3_prompt.mp3,3,1 Shilling,5 Shillings,10 Shillings,20 Shillings,,,,,,,,,,
+sorting,Measurement Kenyan Shilling Coins Intro,Sort Kenyan coin values!,p1_mth_m32_q4_img.webp,p1_mth_m32_q4_prompt.mp3,1,,,,,,,,🪙 1 KES Coin,One Shilling 🪙,🪙 5 KES Coin,Five Shillings 🪙,🪙 10 KES Coin,Ten Shillings 🪙
+sorting,Measurement Kenyan Shilling Coins Intro,Sort coin values from low to high!,p1_mth_m32_q5_img.webp,p1_mth_m32_q5_prompt.mp3,1,,,,,,,,1️⃣ 1 Shilling,Lowest Value 🪙,5️⃣ 5 Shillings,Medium Value 🪙,🔟 10 Shillings,Highest Value 🪙
+sorting,Measurement Kenyan Shilling Coins Intro,Sort money items!,p1_mth_m32_q6_img.webp,p1_mth_m32_q6_prompt.mp3,1,,,,,,,,🪙 Silver Coin,Shilling Coin 🪙,💵 Paper Note,Bank Note 💵,👛 Coin Purse,Money Keeper 👛

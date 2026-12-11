@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Market Stall Counter,How many red apples are stacked on the market stall?,pg_mth_m20_q1_img.webp,pg_mth_m20_q1_prompt.mp3,1,🍎🍎🍎🍎 4 Apples,🍎🍎🍎 3 Apples,🍎🍎🍎🍎🍎 5 Apples,🍎🍎 2 Apples,,,,,,,,,,
+multiple_choice,Market Stall Counter,Count the sweet yellow bananas in the market basket!,pg_mth_m20_q2_img.webp,pg_mth_m20_q2_prompt.mp3,1,🍌🍌🍌🍌🍌 5 Bananas,🍌🍌🍌🍌 4 Bananas,🍌🍌🍌 3 Bananas,🍌🍌 2 Bananas,,,,,,,,,,
+multiple_choice,Market Stall Counter,How many fresh oranges are resting on the table?,pg_mth_m20_q3_img.webp,pg_mth_m20_q3_prompt.mp3,1,🍊🍊🍊 3 Oranges,🍊🍊🍊🍊 4 Oranges,🍊🍊🍊🍊🍊 5 Oranges,🍊🍊 2 Oranges,,,,,,,,,,
+sorting,Market Stall Counter,Sort the fruit counts on the market stall!,pg_mth_m20_q4_img.webp,pg_mth_m20_q4_prompt.mp3,1,,,,,,,,🍎 4 Apples,Count 4 🔢,🍊 3 Oranges,Count 3 🔢,🍌 5 Bananas,Count 5 🔢
+sorting,Market Stall Counter,Sort the market fruits by color!,pg_mth_m20_q5_img.webp,pg_mth_m20_q5_prompt.mp3,1,,,,,,,,🍎 Red Apples,Red Fruits ❤️,🍌 Yellow Bananas,Yellow Fruits 💛,🍊 Orange Oranges,Orange Fruits 🧡
+sorting,Market Stall Counter,Sort the market baskets!,pg_mth_m20_q6_img.webp,pg_mth_m20_q6_prompt.mp3,1,,,,,,,,🧺 Big Basket,Full Baskets 🧺,🧺 Small Basket,Small Baskets 🧺,🧺 Medium Basket,Full Baskets 🧺

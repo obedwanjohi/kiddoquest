@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Grammar Adjectives Colors Red Blue,Which describing word describes the juicy RED apple?,red_q1.webp,audio_q1.mp3,1,Red ❤️,Blue 💙,Green 💚,,,1,,,,,,,
-speak_repeat,Grammar Adjectives Colors Red Blue,Say out loud: RED APPLE AND BLUE BALL!,color_speak.webp,audio_q2.mp3,1,Red Apple and Blue Ball,,,,,,Red Apple and Blue Ball,,,,,,
-matching,Grammar Adjectives Colors Red Blue,Match color adjectives!,,,1,,,,,,Red ❤️,Apple,Blue 💙,Ball,Yellow 💛,Sun,,
+multiple_choice,Grammar Adjectives Colors Red Blue,"Which word is a color adjective describing an apple: Red, Jump, House, Run?",p1_eng_m42_q1_img.webp,p1_eng_m42_q1_prompt.mp3,1,Red,Jump,House,Run,,,,,,,,,
+multiple_choice,Grammar Adjectives Colors Red Blue,Which color adjective describes the clear sky?,p1_eng_m42_q2_img.webp,p1_eng_m42_q2_prompt.mp3,1,Blue,Run,Table,Dog,,,,,,,,,,
+multiple_choice,Grammar Adjectives Colors Red Blue,Which color adjective describes fresh grass?,p1_eng_m42_q3_img.webp,p1_eng_m42_q3_prompt.mp3,3,Red,Blue,Green,Yellow,,,,,,,,,,
+sorting,Grammar Adjectives Colors Red Blue,Sort color adjectives and nouns!,p1_eng_m42_q4_img.webp,p1_eng_m42_q4_prompt.mp3,1,,,,,,,,🔴 RED,Color Adjective 🎨,🔵 BLUE,Color Adjective 🎨,🍎 APPLE,Object Noun 🍎
+sorting,Grammar Adjectives Colors Red Blue,Sort color descriptions!,p1_eng_m42_q5_img.webp,p1_eng_m42_q5_prompt.mp3,1,,,,,,,,🍎 RED APPLE,Red Descriptor 🔴,🧢 BLUE CAP,Blue Descriptor 🔵,🍃 GREEN LEAF,Green Descriptor 🟢
+sorting,Grammar Adjectives Colors Red Blue,Sort primary color adjectives!,p1_eng_m42_q6_img.webp,p1_eng_m42_q6_prompt.mp3,1,,,,,,,,🔴 RED,Primary Color 🔴,🟡 YELLOW,Primary Color 🟡,🔵 BLUE,Primary Color 🔵

@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter Z Zoo,Which letter makes the /z/ sound in Z Z Z - /z/ /z/ /z/ - Zoo Zoo?,letter_z_card.webp,audio_q1.mp3,1,Z,Y,X,,,1,,,,,,,
-multiple_choice,Letter Z Zoo,Touch the safari zoo gate starting with letter Z!,zoo_z.webp,audio_q2.mp3,1,Zoo,Yo-yo,Box,,,1,,,,,,,
-multiple_choice,Letter Z Zoo,Listen to the song: Z Z Z - /z/ /z/ /z/ - Zoo!,zoo_song.webp,audio_q3.mp3,1,Zoo,House,Train,,,1,,,,,,,
-speak_repeat,Letter Z Zoo,Say the phonics song chant: Z Z Z - ZOO!,speak_zoo_z.webp,audio_q4.mp3,1,Zoo,,,,,,Zoo,,,,,,
-speak_repeat,Letter Z Zoo,Say out loud clearly: LETTER Z!,speak_letter_z.webp,audio_q5.mp3,1,Letter Z,,,,,,Letter Z,,,,,,
-matching,Letter Z Zoo,Match letter Z to Zoo!,,,1,,,,,,,,Z,Z,Zoo,Zoo,sound /z/,Zoo
-matching,Letter Z Zoo,Match letter Z sound /z/!,,,1,,,,,,,,Z,Z,/z/ /z/ /z/,Zoo,Zoo,Zoo
+multiple_choice,Letter Z — Zebra & Zoo,Which letter makes the /z/ sound as in Zebra?,pg_eng_m36_q1_img.webp,pg_eng_m36_q1_prompt.mp3,1,🔤 Z,🔤 S,🔤 Y,🔤 X,,,,,,,,,,
+multiple_choice,Letter Z — Zebra & Zoo,Which stripy animal starts with the letter Z?,pg_eng_m36_q2_img.webp,pg_eng_m36_q2_prompt.mp3,3,🐱 Cat,🌹 Rose,🦓 Stripy Zebra,⭐ Star,,,,,,,,,,
+multiple_choice,Letter Z — Zebra & Zoo,Z is for Zoo! Where do we see safari animals?,pg_eng_m36_q3_img.webp,pg_eng_m36_q3_prompt.mp3,1,🏞️ At The Zoo,🛝 Playground,🛒 Market,🚗 Bus,,,,,,,,,,
+sorting,Letter Z — Zebra & Zoo,Sort the words! Which ones start with the letter Z?,pg_eng_m36_q4_img.webp,pg_eng_m36_q4_prompt.mp3,1,,,,,,,,🦓 Zebra,Letter Z Words 🦓,🐷 Pig,Other Words,🏞️ Zoo,Letter Z Words 🦓
+sorting,Letter Z — Zebra & Zoo,Sort the safari words!,pg_eng_m36_q5_img.webp,pg_eng_m36_q5_prompt.mp3,1,,,,,,,,🦓 Stripy Zebra,Letter Z Words 🦓,🐘 Elephant,Other Words,🏞️ Zoo Arch,Letter Z Words 🦓
+sorting,Letter Z — Zebra & Zoo,Sort the sounds! Which ones say /z/?,pg_eng_m36_q6_img.webp,pg_eng_m36_q6_prompt.mp3,1,,,,,,,,🗣️ /z/ /z/ Z,Z Sound 👂,🗣️ /m/ /m/ M,Other Sound,🗣️ /z/ Zebra,Z Sound 👂

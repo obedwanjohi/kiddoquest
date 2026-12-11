@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter W Phonics Safari,Which picture starts with the /w/ sound?,water_q1.webp,audio_q1.mp3,1,🥛,Yak 🐂,Zebra 🦓,,,1,,,,,,,
-multiple_choice,Letter W Phonics Safari,Tap the uppercase letter W!,letterW.webp,audio_q2.mp3,1,W,V,X,,,1,,,,,,,
-speak_repeat,Letter W Phonics Safari,Say out loud clearly: /w/ /w/ WATER!,water_speak.webp,audio_q3.mp3,1,/w/ /w/ Water,,,,,,/w/ /w/ Water,,,,,,
-matching,Letter W Phonics Safari,Match Uppercase W to Lowercase w!,,,1,,,,,,W,w,V,v,X,x,,
+multiple_choice,Letter W Phonics Safari,Which word starts with the /w/ sound like in Whale?,p1_eng_m23_q1_img.webp,p1_eng_m23_q1_prompt.mp3,2,Van,Whale,Xylophone,Yak,,,,,,,,,,
+multiple_choice,Letter W Phonics Safari,Which uppercase letter is W?,p1_eng_m23_q2_img.webp,p1_eng_m23_q2_prompt.mp3,4,T,U,V,W,,,,,,,,,,
+multiple_choice,Letter W Phonics Safari,Which juicy fruit starts with letter W?,p1_eng_m23_q3_img.webp,p1_eng_m23_q3_prompt.mp3,2,Apple,Watermelon,Banana,Orange,,,,,,,,,,
+sorting,Letter W Phonics Safari,Sort letter W words and non-W words!,p1_eng_m23_q4_img.webp,p1_eng_m23_q4_prompt.mp3,1,,,,,,,,🐳 Ocean Whale,Letter W Word 7,🍉 Watermelon,Letter W Word 7,🚐 Delivery Van,Letter V Word 🅏
+sorting,Letter W Phonics Safari,Sort uppercase W and lowercase w!,p1_eng_m23_q5_img.webp,p1_eng_m23_q5_prompt.mp3,1,,,,,,,,7 Capital W,Uppercase 7,ⓦ Small w,Lowercase ⓦ,🅏 Capital V,Letter V 🅏
+sorting,Letter W Phonics Safari,Sort W phonics objects!,p1_eng_m23_q6_img.webp,p1_eng_m23_q6_prompt.mp3,1,,,,,,,,⌚ Wrist Watch,W Sound ⌚,🕸️ Spider Web,W Sound 🕸️,🐶 Dog,D Sound 🐶

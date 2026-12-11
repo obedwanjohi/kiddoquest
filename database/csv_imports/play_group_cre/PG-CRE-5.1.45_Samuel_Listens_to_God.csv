@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Samuel Listens God,What did young Samuel say when God called his name?,cre_samuel_listening.webp,audio_q1.mp3,1,Speak Lord I Am Listening,Go Away,I Am Sleepy,,,1,,,,,,,
-multiple_choice,Samuel Listens God,Where was young Samuel serving when he heard God's voice?,cre_samuel_temple.webp,audio_q2.mp3,1,In God's Temple,On A Boat,In A Market,,,1,,,,,,,
-multiple_choice,Samuel Listens God,Touch young Samuel listening carefully to God!,cre_young_samuel.webp,audio_q3.mp3,1,Young Samuel,Goldilocks,WOLF,,,1,,,,,,,
-speak_repeat,Samuel Listens God,Say out loud clearly: SPEAK LORD I AM LISTENING!,speak_speak_lord.webp,audio_q4.mp3,1,Speak Lord I Am Listening,,,,,,Speak Lord I Am Listening,,,,,,
-speak_repeat,Samuel Listens God,Say out loud: SAMUEL LISTENS TO GOD!,speak_samuel_listens.webp,audio_q5.mp3,1,Samuel Listens To God,,,,,,Samuel Listens To God,,,,,,
-matching,Samuel Listens God,Match Samuel story elements!,,,1,,,,,,,,Samuel,Young Servant,Response,I Am Listening,Place,God's Temple
-matching,Samuel Listens God,Match Samuel pictures!,,,1,,,,,,,,Samuel,Young Samuel,Ears,Listening Ears,Temple,God's Temple
+multiple_choice,Samuel Listens to God,What did Samuel say to God?,pg_cre_m45_q1_img.webp,pg_cre_m45_q1_prompt.mp3,3,🙉 Go Away,😴 I Am Sleeping,👂 Speak Lord I Am Listening,🍪 Give Me Snacks,,,,,,,,,,
+multiple_choice,Samuel Listens to God,Where was Samuel sleeping?,pg_cre_m45_q2_img.webp,pg_cre_m45_q2_prompt.mp3,1,🏛️ God's Temple,🛝 Playground,🛒 Market,🚗 Bus,,,,,,,,,,
+multiple_choice,Samuel Listens to God,Who called Samuel's name at night?,pg_cre_m45_q3_img.webp,pg_cre_m45_q3_prompt.mp3,4,🌙 Moon,⭐ Star,🦉 Owl,🙏 God,,,,,,,,,,
+sorting,Samuel Listens to God,Sort the listening hearts!,pg_cre_m45_q4_img.webp,pg_cre_m45_q4_prompt.mp3,1,,,,,,,,👂 Listening Ears,Samuel Listens 👂,🙉 Covered Ears,Not Listening 😠,🤫 Quiet Heart,Samuel Listens 👂
+sorting,Samuel Listens to God,Sort what is in God's temple!,pg_cre_m45_q5_img.webp,pg_cre_m45_q5_prompt.mp3,1,,,,,,,,🏛️ Stone Columns,God's Temple 🏛️,🪔 Oil Lamps,God's Temple 🏛️,🧸 Toys,Not The Temple
+sorting,Samuel Listens to God,Sort how we answer God!,pg_cre_m45_q6_img.webp,pg_cre_m45_q6_prompt.mp3,1,,,,,,,,👂 I Am Listening,Answer God 💛,🙈 Run And Hide,Not Answering 😠,🙏 Speak Lord,Answer God 💛

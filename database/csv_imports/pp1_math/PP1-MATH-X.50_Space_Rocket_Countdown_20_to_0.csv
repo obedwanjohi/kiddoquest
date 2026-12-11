@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Space Rocket Countdown 20 to 0,Complete space countdown: 5 4 3 _ 1 0 BLASTOFF!,space_q1.webp,audio_q1.mp3,1,2,3,1,,,,,,,,,,
-speak_repeat,Space Rocket Countdown 20 to 0,Say out loud: THREE TWO ONE BLASTOFF!,blast_speak.webp,audio_q2.mp3,1,Three Two One Blastoff,,,,,,Three Two One Blastoff,,,,,,
-matching,Space Rocket Countdown 20 to 0,Match countdown steps!,,,1,,,,,,3,Two,2,One,1,Blastoff,,
+multiple_choice,Space Rocket Countdown 20 to 0,"Space rocket countdown: 20, 19, 18, 17, __? What number comes next in countdown?",p1_mth_m50_q1_img.webp,p1_mth_m50_q1_prompt.mp3,2,15,16,17,18,,,,,,,,,
+multiple_choice,Space Rocket Countdown 20 to 0,"Rocket countdown final blast off: 3, 2, 1, __! What number is BLAST OFF?",p1_mth_m50_q2_img.webp,p1_mth_m50_q2_prompt.mp3,1,0,1,2,3,,,,,,,,,
+multiple_choice,Space Rocket Countdown 20 to 0,What final digit means BLAST OFF BLAST OFF at launch pad?,p1_mth_m50_q3_img.webp,p1_mth_m50_q3_prompt.mp3,1,Zero 0,One 1,Ten 10,Twenty 20,,,,,,,,,,
+sorting,Space Rocket Countdown 20 to 0,Sort rocket countdown sequences!,p1_mth_m50_q4_img.webp,p1_mth_m50_q4_prompt.mp3,1,,,,,,,,2️⃣0️⃣ 1️⃣9️⃣ 1️⃣8️⃣,High Countdown 🚀,1️⃣0️⃣ 9️⃣ 8️⃣,Middle Countdown 🚀,3️⃣ 2️⃣ 1️⃣ 0️⃣,Final Blast Off 🚀
+sorting,Space Rocket Countdown 20 to 0,Sort countdown numbers!,p1_mth_m50_q5_img.webp,p1_mth_m50_q5_prompt.mp3,1,,,,,,,,2️⃣0️⃣ Twenty,Start of Countdown 🚀,1️⃣0️⃣ Ten,Halfway Point 📍,0️⃣ Zero,Blast Off 💥
+sorting,Space Rocket Countdown 20 to 0,Sort space launch stages!,p1_mth_m50_q6_img.webp,p1_mth_m50_q6_prompt.mp3,1,,,,,,,,🚀 Fueling Rocket,Stage 1 ⛽,⏱️ Countdown Timer,Stage 2 ⏱️,💥 Rocket Launch 0,Stage 3 💥

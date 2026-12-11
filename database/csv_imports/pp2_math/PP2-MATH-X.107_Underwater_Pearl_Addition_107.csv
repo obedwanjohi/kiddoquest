@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Underwater Pearl Addition 107,13 Pearls + 7 Pearls = ?,pearl_q1.webp,audio_q1.mp3,1,20,18,19,,,1,,,,,,,
-speak_repeat,Underwater Pearl Addition 107,Say out loud: THIRTEEN PLUS SEVEN IS TWENTY!,pearl_speak.webp,audio_q2.mp3,1,Thirteen Plus Seven Is Twenty,,,,,,Thirteen Plus Seven Is Twenty,,,,,,
-matching,Underwater Pearl Addition 107,Match pearl addition!,,,1,,,,,,13 + 7,20,14,20,15,20,,
+multiple_choice,Underwater Pearl Addition,"If an clam has 6 pearls and another clam has 5 pearls, how many pearls in total?",p2_mth_m43_q1_img.webp,p2_mth_m43_q1_prompt.mp3,1,11 Pearls,10 Pearls,12 Pearls,9 Pearls,,,,,,,,,
+multiple_choice,Underwater Pearl Addition,7 shiny pearls + 7 shiny pearls =,p2_mth_m43_q2_img.webp,p2_mth_m43_q2_prompt.mp3,2,12,14,15,16,,,,,,,,,
+multiple_choice,Underwater Pearl Addition,8 pearls + 9 pearls =,p2_mth_m43_q3_img.webp,p2_mth_m43_q3_prompt.mp3,3,15,16,17,18,,,,,,,,,
+sorting,Underwater Pearl Addition,Match the pearl addition equations to their sums!,p2_mth_m43_q4_img.webp,p2_mth_m43_q4_prompt.mp3,1,,,,,,,,🦪 5 + 5,10 Pearls 🦪,🦪 6 + 6,12 Pearls 🦪,🦪 8 + 8,16 Pearls 🦪
+sorting,Underwater Pearl Addition,Sort pearl counts in increasing order!,p2_mth_m43_q5_img.webp,p2_mth_m43_q5_prompt.mp3,1,,,,,,,,🐚 9 Pearls,Least 🐚,🐚 13 Pearls,Middle 🐚,🐚 19 Pearls,Most 🐚
+sorting,Underwater Pearl Addition,Match pearl additions to total counts!,p2_mth_m43_q6_img.webp,p2_mth_m43_q6_prompt.mp3,1,,,,,,,,🌊 9 + 4,13 🌊,🌊 10 + 5,15 🌊,🌊 11 + 6,17 🌊

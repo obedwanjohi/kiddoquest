@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Jesus Miracle Feeding 5000,What lunch did the little boy share with Jesus to feed 5,000 people?,fish_q1.webp,audio_q1.mp3,1,5,1,Popcorn,,,1,,,,,,
-speak_repeat,Jesus Miracle Feeding 5000,Say out loud clearly: JESUS CAN DO ALL MIRACLES!,fed_speak.webp,audio_q2.mp3,1,Jesus Can Do All Miracles,,,,,,Jesus Can Do All Miracles,,,,,,
-matching,Jesus Miracle Feeding 5000,Match feeding miracle!,,,1,,,,,,5 Loaves 🍞,Bread,2,Fish,12,Leftovers,,
+multiple_choice,Jesus Miracle Feeding 5000,How many barley loaves did the boy share?,p2_cre_m11_q1_img.webp,p2_cre_m11_q1_prompt.mp3,2,2️⃣ Two,5️⃣ Five,7️⃣ Seven,🔟 Ten,,,,,,,,,
+multiple_choice,Jesus Miracle Feeding 5000,How many small fish were in the basket?,p2_cre_m11_q2_img.webp,p2_cre_m11_q2_prompt.mp3,1,2️⃣ Two,3️⃣ Three,5️⃣ Five,8️⃣ Eight,,,,,,,,,
+multiple_choice,Jesus Miracle Feeding 5000,How many full baskets were left over?,p2_cre_m11_q3_img.webp,p2_cre_m11_q3_prompt.mp3,3,2️⃣ Two,5️⃣ Five,1️⃣2️⃣ Twelve,2️⃣0️⃣ Twenty,,,,,,,,,
+sorting,Jesus Miracle Feeding 5000,Sort the feeding miracle elements!,p2_cre_m11_q4_img.webp,p2_cre_m11_q4_prompt.mp3,1,,,,,,,,🍞 5 Barley Loaves,Boy Lunch 🍞,🐟 2 Small Fish,Boy Lunch 🐟,🧺 12 Baskets,Leftovers 🧺
+sorting,Jesus Miracle Feeding 5000,Sort the story events!,p2_cre_m11_q5_img.webp,p2_cre_m11_q5_prompt.mp3,1,,,,,,,,🌾 Hungry Crowd,5000 People 🌾,🙏 Jesus Blessed,Gave Thanks 🙏,✨ Great Miracle,Food Multiplied ✨
+sorting,Jesus Miracle Feeding 5000,Sort the sharing actions!,p2_cre_m11_q6_img.webp,p2_cre_m11_q6_prompt.mp3,1,,,,,,,,🤲 Boy Offered Lunch,Small Gift 🤲,🍞 Jesus Multiplied,Miracle Power 🍞,😊 All Were Filled,Abundant Grace 😊

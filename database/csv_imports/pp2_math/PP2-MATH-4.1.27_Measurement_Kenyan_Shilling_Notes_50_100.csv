@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Kenyan Shilling Notes 50 100,Which Kenyan note has the number 50 on it?,ksh50.webp,audio_q1.mp3,1,50,100,20,,,1,,,,,,,
-speak_repeat,Measurement Kenyan Shilling Notes 50 100,Say out loud clearly: FIFTY SHILLINGS NOTE!,note_speak.webp,audio_q2.mp3,1,Fifty Shillings Note,,,,,,Fifty Shillings Note,,,,,,
-matching,Measurement Kenyan Shilling Notes 50 100,Match Kenyan money!,,,1,,,,,,50 KSh 💵,Fifty Note,100,One Hundred Note,20,Twenty Coin,,
+multiple_choice,Measurement Kenyan Shilling Notes 50 100,Which note features a yellow background and 50 Shillings value?,p2_mth_m27_q1_img.webp,p2_mth_m27_q1_prompt.mp3,2,KSh 20,KSh 50 Note,KSh 100,KSh 200,,,,,,,,,
+multiple_choice,Measurement Kenyan Shilling Notes 50 100,Which note features a purple background and 100 Shillings value?,p2_mth_m27_q2_img.webp,p2_mth_m27_q2_prompt.mp3,3,KSh 50,KSh 20,KSh 100 Note,KSh 500,,,,,,,,,
+multiple_choice,Measurement Kenyan Shilling Notes 50 100,Two 50 Shilling notes equal how many Shillings?,p2_mth_m27_q3_img.webp,p2_mth_m27_q3_prompt.mp3,4,KSh 50,KSh 70,KSh 80,KSh 100,,,,,,,,,
+sorting,Measurement Kenyan Shilling Notes 50 100,Sort Kenyan currency notes by value!,p2_mth_m27_q4_img.webp,p2_mth_m27_q4_prompt.mp3,1,,,,,,,,💵 KSh 50 Note,Fifty Shillings 💵,💵 KSh 100 Note,One Hundred Shillings 💵,💵 KSh 200 Note,Two Hundred Shillings 💵
+sorting,Measurement Kenyan Shilling Notes 50 100,Sort currency note colors!,p2_mth_m27_q5_img.webp,p2_mth_m27_q5_prompt.mp3,1,,,,,,,,🟨 Yellow Note,KSh 50 🟨,🟪 Purple Note,KSh 100 🟪,🟦 Blue Note,KSh 200 🟦
+sorting,Measurement Kenyan Shilling Notes 50 100,Sort money addition equivalencies!,p2_mth_m27_q6_img.webp,p2_mth_m27_q6_prompt.mp3,1,,,,,,,,💵 KSh 50 + KSh 50,Equals KSh 100 💵,💵 KSh 100 + KSh 100,Equals KSh 200 💵,🪙 100 Shilling Coin,Equals KSh 100 Note 🪙

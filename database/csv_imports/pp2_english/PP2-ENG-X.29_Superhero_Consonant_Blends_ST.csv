@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Superhero Consonant Blends ST 29,Which blend starts the hero word STAR: ST or SP?,star_q1.webp,audio_q1.mp3,1,ST ⭐,SP,SK,,,1,,,,,,,
-speak_repeat,Superhero Consonant Blends ST 29,Say out loud: ST SAYS SUPER STAR!,star_speak.webp,audio_q2.mp3,1,St Says Super Star,,,,,,St Says Super Star,,,,,,
-matching,Superhero Consonant Blends ST 29,Match hero blends!,,,1,,,,,,STAR,⭐,SPOON,🥄,SKATE,🛷,,
+multiple_choice,Superhero Consonant Blends ST,Which superhero word starts with the ST blend: S - T - A - R?,p2_eng_m29_q1_img.webp,p2_eng_m29_q1_prompt.mp3,1,Star,Stop,Step,Sun,,,,,,,,,
+multiple_choice,Superhero Consonant Blends ST,Which superhero word starts with the ST blend: S - T - O - P?,p2_eng_m29_q2_img.webp,p2_eng_m29_q2_prompt.mp3,2,Star,Stop,Step,Shop,,,,,,,,,
+multiple_choice,Superhero Consonant Blends ST,Which superhero word starts with the ST blend: S - T - E - P?,p2_eng_m29_q3_img.webp,p2_eng_m29_q3_prompt.mp3,3,Star,Stop,Step,Ship,,,,,,,,,
+sorting,Superhero Consonant Blends ST,Sort letters to spell superhero STAR!,p2_eng_m29_q4_img.webp,p2_eng_m29_q4_prompt.mp3,1,,,,,,,,⚡ ST,Blend Start ⚡,⚡ A,Vowel ⚡,⚡ R,End Sound ⚡
+sorting,Superhero Consonant Blends ST,Match superhero actions to ST blend words!,p2_eng_m29_q5_img.webp,p2_eng_m29_q5_prompt.mp3,1,,,,,,,,⭐ Superhero Star,STAR ⭐,🛑 Stop Villain,STOP 🛑,👣 Power Step,STEP 👣
+sorting,Superhero Consonant Blends ST,Sort superhero ST words in alphabetical order!,p2_eng_m29_q6_img.webp,p2_eng_m29_q6_prompt.mp3,1,,,,,,,,⭐ STAR,1st (ST-A) ⭐,👣 STEP,2nd (ST-E) 👣,🛑 STOP,3rd (ST-O) 🛑

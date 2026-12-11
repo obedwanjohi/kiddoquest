@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Underwater Prepositions In On 32,"Where is the octopus in the picture: ""The octopus is ___ the coral""?",coral_q1.webp,audio_q1.mp3,1,ON 🪸,UNDER,IN,,,1,,,,,,,
-speak_repeat,Underwater Prepositions In On 32,Say out loud: OCTOPUS IS ON THE CORAL!,oct_speak.webp,audio_q2.mp3,1,Octopus Is On The Coral,,,,,,Octopus Is On The Coral,,,,,,
-matching,Underwater Prepositions In On 32,Match sea prepositions!,,,1,,,,,,ON 🪸,Top of Coral,IN 🐚,Inside Shell,UNDER 🪨,Below Rock,,
+multiple_choice,Underwater Prepositions In On,The pearl is inside the sea clam shell. Which preposition is correct?,p2_eng_m32_q1_img.webp,p2_eng_m32_q1_prompt.mp3,1,in,on,under,above,,,,,,,,,
+multiple_choice,Underwater Prepositions In On,The crab is standing on top of the coral reef. Which preposition is correct?,p2_eng_m32_q2_img.webp,p2_eng_m32_q2_prompt.mp3,2,in,on,under,behind,,,,,,,,,
+multiple_choice,Underwater Prepositions In On,The treasure chest is resting under the sand. Which preposition is correct?,p2_eng_m32_q3_img.webp,p2_eng_m32_q3_prompt.mp3,3,in,on,under,next to,,,,,,,,,
+sorting,Underwater Prepositions In On,Match underwater items to prepositions!,p2_eng_m32_q4_img.webp,p2_eng_m32_q4_prompt.mp3,1,,,,,,,,🦪 Pearl in clam shell,IN 🦪,🦀 Crab on coral reef,ON 🦀,🏴‍☠️ Chest under sand,UNDER 🏴‍☠️
+sorting,Underwater Prepositions In On,Sort underwater prepositions to complete sentence clues!,p2_eng_m32_q5_img.webp,p2_eng_m32_q5_prompt.mp3,1,,,,,,,,🌊 Pearl is IN shell,IN 🌊,🌊 Crab is ON rock,ON 🌊,🌊 Submarine UNDER water,UNDER 🌊
+sorting,Underwater Prepositions In On,Sort underwater prepositions by word length!,p2_eng_m32_q6_img.webp,p2_eng_m32_q6_prompt.mp3,1,,,,,,,,📥 IN,2 Letters 📥,🔝 ON,2 Letters (Alphabetical) 🔝,⏬ UNDER,5 Letters ⏬

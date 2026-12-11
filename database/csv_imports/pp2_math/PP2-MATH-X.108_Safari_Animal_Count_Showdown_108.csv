@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-count_objects,Safari Animal Count Showdown 108,Count all 80 lions on the savannah plane!,lion80.webp,audio_q1.mp3,1,80,75,85,,🦁,80,,,,,,,
-speak_repeat,Safari Animal Count Showdown 108,Say out loud: EIGHTY LIONS ON SAFARI!,lion_speak.webp,audio_q2.mp3,1,Eighty Lions On Safari,,,,,,Eighty Lions On Safari,,,,,,
-matching,Safari Animal Count Showdown 108,Match safari count!,,,1,,,,,,75 Lions 🦁,75,80,80,85,85,,
+multiple_choice,Safari Animal Count Showdown,There are 15 lions and 10 zebras. Which animal has MORE?,p2_mth_m44_q1_img.webp,p2_mth_m44_q1_prompt.mp3,1,Lions,Zebras,They are equal,None,,,,,,,,,
+multiple_choice,Safari Animal Count Showdown,There are 8 elephants and 12 giraffes. Which animal has FEWER?,p2_mth_m44_q2_img.webp,p2_mth_m44_q2_prompt.mp3,2,Giraffes,Elephants,They are equal,None,,,,,,,,,
+multiple_choice,Safari Animal Count Showdown,"If 14 monkeys are on a tree and 4 jump down, how many stay on the tree?",p2_mth_m44_q3_img.webp,p2_mth_m44_q3_prompt.mp3,3,12,11,10,8,,,,,,,,,
+sorting,Safari Animal Count Showdown,Sort safari animals from fewest to most counted!,p2_mth_m44_q4_img.webp,p2_mth_m44_q4_prompt.mp3,1,,,,,,,,🐘 5 Elephants,Fewest 🐘,🦒 10 Giraffes,Medium 🦒,🦁 15 Lions,Most 🦁
+sorting,Safari Animal Count Showdown,Match the animal count to the number word!,p2_mth_m44_q5_img.webp,p2_mth_m44_q5_prompt.mp3,1,,,,,,,,🦓 12 Zebras,Twelve Zebras 🦓,🦛 14 Hippos,Fourteen Hippos 🦛,🦏 18 Rhinos,Eighteen Rhinos 🦏
+sorting,Safari Animal Count Showdown,Sort safari subtraction word problems to their answers!,p2_mth_m44_q6_img.webp,p2_mth_m44_q6_prompt.mp3,1,,,,,,,,🐾 15 - 5,10 Animals 🐾,🐾 12 - 4,8 Animals 🐾,🐾 20 - 10,10 Animals 🐾

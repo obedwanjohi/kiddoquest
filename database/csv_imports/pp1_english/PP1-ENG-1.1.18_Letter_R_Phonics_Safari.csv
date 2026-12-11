@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter R Phonics Safari,Which picture starts with the /r/ sound?,rose_q1.webp,audio_q1.mp3,1,🌹,Sun ☀️,Tree 🌳,,,1,,,,,,,
-multiple_choice,Letter R Phonics Safari,Tap the uppercase letter R!,letterR.webp,audio_q2.mp3,1,R,Q,S,,,1,,,,,,,
-speak_repeat,Letter R Phonics Safari,Say out loud clearly: /r/ /r/ ROSE!,rose_speak.webp,audio_q3.mp3,1,/r/ /r/ Rose,,,,,,/r/ /r/ Rose,,,,,,
-matching,Letter R Phonics Safari,Match Uppercase R to Lowercase r!,,,1,,,,,,R,r,Q,q,S,s,,
+multiple_choice,Letter R Phonics Safari,Which word starts with the /r/ sound like in Rabbit?,p1_eng_m18_q1_img.webp,p1_eng_m18_q1_prompt.mp3,2,Queen,Rabbit,Sun,Tiger,,,,,,,,,,
+multiple_choice,Letter R Phonics Safari,Which uppercase letter is R?,p1_eng_m18_q2_img.webp,p1_eng_m18_q2_prompt.mp3,3,P,Q,R,S,,,,,,,,,,
+multiple_choice,Letter R Phonics Safari,Which colorful sky arch starts with letter R?,p1_eng_m18_q3_img.webp,p1_eng_m18_q3_prompt.mp3,2,Cloud,Rainbow,Sun,Star,,,,,,,,,,
+sorting,Letter R Phonics Safari,Sort letter R words and non-R words!,p1_eng_m18_q4_img.webp,p1_eng_m18_q4_prompt.mp3,1,,,,,,,,🐰 Bunny Rabbit,Letter R Word 🅁,🌈 Colorful Rainbow,Letter R Word 🅁,👑 Royal Queen,Letter Q Word 🅀
+sorting,Letter R Phonics Safari,Sort uppercase R and lowercase r!,p1_eng_m18_q5_img.webp,p1_eng_m18_q5_prompt.mp3,1,,,,,,,,🅁 Capital R,Uppercase 🅁,ⓡ Small r,Lowercase ⓡ,🅀 Capital Q,Letter Q 🅀
+sorting,Letter R Phonics Safari,Sort R phonics objects!,p1_eng_m18_q6_img.webp,p1_eng_m18_q6_prompt.mp3,1,,,,,,,,💍 Gold Ring,R Sound 💍,🤖 Toy Robot,R Sound 🤖,🐱 Cat,C Sound 🐱

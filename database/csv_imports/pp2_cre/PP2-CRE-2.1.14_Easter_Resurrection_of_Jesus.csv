@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Easter Resurrection of Jesus,What happy truth do we celebrate on Easter Sunday?,east_q1.webp,audio_q1.mp3,1,✝️,Jesus stays in tomb,Nothing,,,1,,,,,,,
-speak_repeat,Easter Resurrection of Jesus,Say out loud clearly: JESUS IS ALIVE TODAY!,east_speak.webp,audio_q2.mp3,1,Jesus Is Alive Today,,,,,,Jesus Is Alive Today,,,,,,
-matching,Easter Resurrection of Jesus,Match Easter joy!,,,1,,,,,,Empty Tomb 🪨,Jesus Rose,Cross ✝️,Gods Love,🌅,Victory over Death,,
+multiple_choice,Easter Resurrection of Jesus,What did the women find at the tomb?,p2_cre_m14_q1_img.webp,p2_cre_m14_q1_prompt.mp3,4,✝️ A Cross,🌸 Flowers,🔑 A Key,🪨 Stone Rolled Away Empty Tomb,,,,,,,,,
+multiple_choice,Easter Resurrection of Jesus,What did the angel proclaim?,p2_cre_m14_q2_img.webp,p2_cre_m14_q2_prompt.mp3,3,😴 He Is Sleeping,🚶 He Went Home,✝️ He Has Risen,❓ We Do Not Know,,,,,,,,,
+multiple_choice,Easter Resurrection of Jesus,What did Jesus defeat on Easter?,p2_cre_m14_q3_img.webp,p2_cre_m14_q3_prompt.mp3,2,🌧️ The Rain,⚔️ Sin And Death,👹 One Soldier,🌪️ The Storm,,,,,,,,,
+sorting,Easter Resurrection of Jesus,Sort the Easter morning elements!,p2_cre_m14_q4_img.webp,p2_cre_m14_q4_prompt.mp3,1,,,,,,,,🪨 Rolled Away Stone,Empty Tomb 🪨,👼 Shining Angel,Resurrection Messenger 👼,✝️ Risen Savior,Victory Over Death ✝️
+sorting,Easter Resurrection of Jesus,Sort the victory steps!,p2_cre_m14_q5_img.webp,p2_cre_m14_q5_prompt.mp3,1,,,,,,,,🌅 Early Sunrise,Easter Morning 🌅,🪨 Empty Tomb,Stone Rolled Away 🪨,🎉 Great Joy,Jesus Is Alive 🎉
+sorting,Easter Resurrection of Jesus,Sort the Easter message!,p2_cre_m14_q6_img.webp,p2_cre_m14_q6_prompt.mp3,1,,,,,,,,✝️ Defeated Death,King Of Kings ✝️,👼 He Has Risen,Angel Proclamation 👼,🥳 Hope And Life,Eternal Joy 🥳

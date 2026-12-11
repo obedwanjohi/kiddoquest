@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Jesus Heals the Blind Man,What happened when Jesus touched the blind man's eyes?,heal_q1.webp,audio_q1.mp3,1,👀,He slept,Nothing,,,1,,,,,,,
-speak_repeat,Jesus Heals the Blind Man,Say out loud clearly: JESUS IS THE GREAT HEALER!,heal_speak.webp,audio_q2.mp3,1,Jesus Is The Great Healer,,,,,,Jesus Is The Great Healer,,,,,,
-matching,Jesus Heals the Blind Man,Match healing miracle!,,,1,,,,,,Blind Man 👨‍🦯,Received Sight,Jesus ✝️,HEALER,Joy 😊,Praised God,,
+multiple_choice,Jesus Heals the Blind Man,What did the blind man carry?,p2_cre_m12_q1_img.webp,p2_cre_m12_q1_prompt.mp3,4,🎈 A Balloon,🎒 A School Bag,⚽ A Ball,🦯 A Walking Cane,,,,,,,,,
+multiple_choice,Jesus Heals the Blind Man,What did Jesus gently touch?,p2_cre_m12_q2_img.webp,p2_cre_m12_q2_prompt.mp3,2,👐 His Hands,👀 His Eyes,👣 His Feet,👂 His Ears,,,,,,,,,
+multiple_choice,Jesus Heals the Blind Man,What did the healed man do?,p2_cre_m12_q3_img.webp,p2_cre_m12_q3_prompt.mp3,3,😴 Went Home To Sleep,😠 Complained A Lot,😊 Praised God With Great Joy,🏃 Ran Away,,,,,,,,,
+sorting,Jesus Heals the Blind Man,Sort the healing miracle elements!,p2_cre_m12_q4_img.webp,p2_cre_m12_q4_prompt.mp3,1,,,,,,,,🦯 Walking Cane,Blind Man Tool 🦯,👀 Touched Eyes,Jesus Healing 👀,😊 Great Joy,Praising God 😊
+sorting,Jesus Heals the Blind Man,Sort the miracle steps!,p2_cre_m12_q5_img.webp,p2_cre_m12_q5_prompt.mp3,1,,,,,,,,🗣️ Called To Jesus,Faith Request 🗣️,✋ Jesus Touched,Compassion ✋,👀 Saw Clearly,Miracle Sight 👀
+sorting,Jesus Heals the Blind Man,Sort the story emotions!,p2_cre_m12_q6_img.webp,p2_cre_m12_q6_prompt.mp3,1,,,,,,,,😔 Sad In Darkness,Before Miracle 😔,✝️ Jesus Compassion,Loving Savior ✝️,🥳 Joyful Praise,After Miracle 🥳

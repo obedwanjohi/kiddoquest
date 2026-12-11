@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Superhero Money Shopping Spree 45,You buy a hero cape for 60 KSh and pay 100 KSh. Change = ?,cape_q1.webp,audio_q1.mp3,1,40,30,50,,,1,,,,,,,
-speak_repeat,Superhero Money Shopping Spree 45,Say out loud: ONE HUNDRED MINUS SIXTY IS FORTY!,cape_speak.webp,audio_q2.mp3,1,One Hundred Minus Sixty Is Forty,,,,,,One Hundred Minus Sixty Is Forty,,,,,,
-matching,Superhero Money Shopping Spree 45,Match hero shopping change!,,,1,,,,,,100 - 60 KSh,40 KSh,100,50,50,30,,
+multiple_choice,Nursery Math Song Singalong,5 little ducks went out one day and 1 swims away. How many came back?,p2m45_q1.webp,p2m45_q1.mp3,2,3️⃣,4️⃣,5️⃣,6️⃣,,,,,,,,,
+multiple_choice,Nursery Math Song Singalong,Who says Quack Quack quack in the song?,p2m45_q2.webp,p2m45_q2.mp3,2,Father Duck,Mother Duck,Baby Duck,No Duck,,,,,,,,,
+multiple_choice,Nursery Math Song Singalong,4 ducks swimming and 1 duck comes back makes...?,p2m45_q3.webp,p2m45_q3.mp3,2,4️⃣,5️⃣,6️⃣,3️⃣,,,,,,,,,
+fill_in_blank,Nursery Math Song Singalong,Fill in the answer: 5 - 1 = _,p2m45_q4.webp,p2m45_q4.mp3,2,3️⃣,4️⃣,5️⃣,6️⃣,,,,,,,,,
+fill_in_blank,Nursery Math Song Singalong,Fill in the answer: 6 - 1 = _,p2m45_q5.webp,p2m45_q5.mp3,2,4️⃣,5️⃣,6️⃣,7️⃣,,,,,,,,,
+fill_in_blank,Nursery Math Song Singalong,Fill in the answer: 5 - 2 = _,p2m45_q6.webp,p2m45_q6.mp3,2,2️⃣,3️⃣,4️⃣,5️⃣,,,,,,,,,

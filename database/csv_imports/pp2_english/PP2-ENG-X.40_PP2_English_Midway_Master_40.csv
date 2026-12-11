@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,PP2 English Midway Master 40,Tap the GOLDEN MIDWAY ENGLISH TROPHY for completing Mission 40!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,PP2 English Midway Master 40,Say out loud: FORTY ENGLISH MISSIONS COMPLETED!,mid_speak.webp,audio_q2.mp3,1,Forty English Missions Completed,,,,,,Forty English Missions Completed,,,,,,
-matching,PP2 English Midway Master 40,Match PP2 English topics!,,,1,,,,,,Phonics,CVC & Digraphs,Grammar,Plurals & Pronouns,Fluency,Stories & Sight Words,,
+multiple_choice,PP2 English Midway Master 40,Which 2 letters make the SH sound in SH-I-P?,p2_eng_m40_q1_img.webp,p2_eng_m40_q1_prompt.mp3,1,SH,CH,TH,ST,,,,,,,,,
+multiple_choice,PP2 English Midway Master 40,Which pronoun replaces "a girl named Asha"?,p2_eng_m40_q2_img.webp,p2_eng_m40_q2_prompt.mp3,2,He,She,They,It,,,,,,,,,
+multiple_choice,PP2 English Midway Master 40,The apple is resting ___ top of the table. Which preposition is correct?,p2_eng_m40_q3_img.webp,p2_eng_m40_q3_prompt.mp3,3,in,under,on,behind,,,,,,,,,
+sorting,PP2 English Midway Master 40,Sort midway master topics!,p2_eng_m40_q4_img.webp,p2_eng_m40_q4_prompt.mp3,1,,,,,,,,🚢 SH Digraph,Phonics 🚢,👧 SHE Pronoun,Grammar 👧,🔝 ON Table,Preposition 🔝
+sorting,PP2 English Midway Master 40,Match skills to example words!,p2_eng_m40_q5_img.webp,p2_eng_m40_q5_prompt.mp3,1,,,,,,,,🔤 Digraphs,SHIP 🔤,👤 Pronouns,SHE 👤,📍 Prepositions,ON 📍
+sorting,PP2 English Midway Master 40,Sort english learning milestone badges!,p2_eng_m40_q6_img.webp,p2_eng_m40_q6_prompt.mp3,1,,,,,,,,🌟 Phonics Master,Level 1 🌟,🌟 Grammar Master,Level 2 🌟,🌟 Sentence Master,Level 3 🌟

@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter Q Phonics Safari,Which picture starts with the /q/ sound?,queen_q1.webp,audio_q1.mp3,1,👑,Rose 🌹,Sun ☀️,,,1,,,,,,,
-multiple_choice,Letter Q Phonics Safari,Tap the uppercase letter Q!,letterQ.webp,audio_q2.mp3,1,Q,P,R,,,1,,,,,,,
-speak_repeat,Letter Q Phonics Safari,Say out loud clearly: /q/ /q/ QUEEN!,queen_speak.webp,audio_q3.mp3,1,/q/ /q/ Queen,,,,,,/q/ /q/ Queen,,,,,,
-matching,Letter Q Phonics Safari,Match Uppercase Q to Lowercase q!,,,1,,,,,,Q,q,P,p,R,r,,
+multiple_choice,Letter Q Phonics Safari,Which word starts with the /kw/ sound like in Queen?,p1_eng_m17_q1_img.webp,p1_eng_m17_q1_prompt.mp3,2,Penguin,Queen,Rabbit,Sun,,,,,,,,,,
+multiple_choice,Letter Q Phonics Safari,Which uppercase letter is Q?,p1_eng_m17_q2_img.webp,p1_eng_m17_q2_prompt.mp3,2,P,Q,R,S,,,,,,,,,,
+multiple_choice,Letter Q Phonics Safari,Which cozy blanket starts with letter Q?,p1_eng_m17_q3_img.webp,p1_eng_m17_q3_prompt.mp3,2,Blanket,Quilt,Sheet,Pillow,,,,,,,,,,
+sorting,Letter Q Phonics Safari,Sort letter Q words and non-Q words!,p1_eng_m17_q4_img.webp,p1_eng_m17_q4_prompt.mp3,1,,,,,,,,👑 Royal Queen,Letter Q Word 🅀,🛏️ Patchwork Quilt,Letter Q Word 🅀,🐧 Penguin,Letter P Word 🄿
+sorting,Letter Q Phonics Safari,Sort uppercase Q and lowercase q!,p1_eng_m17_q5_img.webp,p1_eng_m17_q5_prompt.mp3,1,,,,,,,,🅀 Capital Q,Uppercase 🅀,ⓠ Small q,Lowercase ⓠ,🄿 Capital P,Letter P 🄿
+sorting,Letter Q Phonics Safari,Sort Q phonics objects!,p1_eng_m17_q6_img.webp,p1_eng_m17_q6_prompt.mp3,1,,,,,,,,🦆 Quack Sound,Q Sound 🦆,❓ Question Mark,Q Sound ❓,🐶 Dog,D Sound 🐶

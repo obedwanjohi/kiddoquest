@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Space Galaxy CH Digraph Search 25,Which space snack starts with CH: CHIP or FISH?,chip_q1.webp,audio_q1.mp3,1,🥔,FISH,SHIP,,,1,,,,,,,
-speak_repeat,Space Galaxy CH Digraph Search 25,Say out loud: CH SAYS CHIP IN SPACE!,chip_speak.webp,audio_q2.mp3,1,Ch Says Chip In Space,,,,,,Ch Says Chip In Space,,,,,,
-matching,Space Galaxy CH Digraph Search 25,Match space CH!,,,1,,,,,,CHIP,🥔,CHOP,🪓,BENCH,🪑,,
+multiple_choice,Space Galaxy CH Digraph Search,Which space word starts with CH digraph: C - H - I - P?,p2_eng_m25_q1_img.webp,p2_eng_m25_q1_prompt.mp3,1,Chip,Ship,Thin,Shop,,,,,,,,,
+multiple_choice,Space Galaxy CH Digraph Search,Which space word starts with CH digraph: C - H - O - P?,p2_eng_m25_q2_img.webp,p2_eng_m25_q2_prompt.mp3,2,Chip,Chop,Bench,Lunch,,,,,,,,,
+multiple_choice,Space Galaxy CH Digraph Search,Which space seat word ends with CH digraph: B - E - N - C - H?,p2_eng_m25_q3_img.webp,p2_eng_m25_q3_prompt.mp3,3,Chip,Chop,Bench,Match,,,,,,,,,
+sorting,Space Galaxy CH Digraph Search,Sort space alien letters to spell CHIP!,p2_eng_m25_q4_img.webp,p2_eng_m25_q4_prompt.mp3,1,,,,,,,,🚀 CH,Digraph Start 🚀,🚀 I,Middle Vowel 🚀,🚀 P,Ending Sound 🚀
+sorting,Space Galaxy CH Digraph Search,Match space items to CH digraph words!,p2_eng_m25_q5_img.webp,p2_eng_m25_q5_prompt.mp3,1,,,,,,,,🍟 Space Snack,Chip 🍟,🪓 Fuel Wood,Chop 🪓,🪑 Rocket Seat,Bench 🪑
+sorting,Space Galaxy CH Digraph Search,Sort CH space words by position of CH sound!,p2_eng_m25_q6_img.webp,p2_eng_m25_q6_prompt.mp3,1,,,,,,,,🍟 Chip,CH at Beginning 🍟,🪓 Chop,CH at Beginning 🪓,🪑 Bench,CH at End 🪑

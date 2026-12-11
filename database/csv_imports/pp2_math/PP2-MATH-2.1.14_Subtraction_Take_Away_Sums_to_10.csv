@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Subtraction Take Away Sums to 10,10 Apples - 4 Apples = ?,sub_q1.webp,audio_q1.mp3,1,6,5,7,,,1,,,,,,,
-speak_repeat,Subtraction Take Away Sums to 10,Say out loud clearly: TEN MINUS FOUR IS SIX!,sub_speak.webp,audio_q2.mp3,1,Ten Minus Four Is Six,,,,,,Ten Minus Four Is Six,,,,,,
-matching,Subtraction Take Away Sums to 10,Match subtraction sums!,,,1,,,,,,10 - 4,6,8,5,9,4,,
+multiple_choice,Subtraction Take Away Sums to 10,What is 10 - 4 = ?,p2_mth_m14_q1_img.webp,p2_mth_m14_q1_prompt.mp3,3,5,7,6,3,,,,,,,,,
+multiple_choice,Subtraction Take Away Sums to 10,What is 8 - 3 = ?,p2_mth_m14_q2_img.webp,p2_mth_m14_q2_prompt.mp3,3,4,6,5,3,,,,,,,,,
+multiple_choice,Subtraction Take Away Sums to 10,10 apples take away 4 apples leaves...?,p2_mth_m14_q3_img.webp,p2_mth_m14_q3_prompt.mp3,2,5 Apples,6 Apples,7 Apples,4 Apples,,,,,,,,,
+sorting,Subtraction Take Away Sums to 10,Sort subtraction equations to their answers!,p2_mth_m14_q4_img.webp,p2_mth_m14_q4_prompt.mp3,1,,,,,,,,🍎 10 - 4,Left 6 🍎,🍎 8 - 3,Left 5 🍎,🍎 9 - 5,Left 4 🍎
+sorting,Subtraction Take Away Sums to 10,Sort take away subtraction steps!,p2_mth_m14_q5_img.webp,p2_mth_m14_q5_prompt.mp3,1,,,,,,,,1️⃣ Start Group,10 Apples 1️⃣,2️⃣ Take Away,Cross Out 4 2️⃣,✅ What Remains,6 Left Over ✅
+sorting,Subtraction Take Away Sums to 10,Sort subtractions by answer size!,p2_mth_m14_q6_img.webp,p2_mth_m14_q6_prompt.mp3,1,,,,,,,,➖ 9 - 5,Answer 4 ➖,➖ 8 - 3,Answer 5 ➖,➖ 10 - 4,Answer 6 ➖

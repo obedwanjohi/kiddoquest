@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Calendar Months of Year,How many months are in 1 full year?,cal_q1.webp,audio_q1.mp3,1,12,7,10,,,1,,,,,,,
-speak_repeat,Measurement Calendar Months of Year,Say out loud clearly: TWELVE MONTHS IN A YEAR!,month_speak.webp,audio_q2.mp3,1,Twelve Months In A Year,,,,,,Twelve Months In A Year,,,,,,
-matching,Measurement Calendar Months of Year,Match calendar facts!,,,1,,,,,,1 Year 📅,12 Months,January 🗓️,1st Month,December 🎄,12th Month,,
+multiple_choice,Measurement Calendar Months of Year,How many months are in 1 full year?,p2_mth_m31_q1_img.webp,p2_mth_m31_q1_prompt.mp3,1,12 Months,7 Months,10 Months,30 Months,,,,,,,,,
+multiple_choice,Measurement Calendar Months of Year,Which month comes FIRST in the year?,p2_mth_m31_q2_img.webp,p2_mth_m31_q2_prompt.mp3,2,December,January,March,June,,,,,,,,,
+multiple_choice,Measurement Calendar Months of Year,Which month comes LAST in the year?,p2_mth_m31_q3_img.webp,p2_mth_m31_q3_prompt.mp3,3,January,November,December,October,,,,,,,,,
+sorting,Measurement Calendar Months of Year,Sort the first 3 months of the year!,p2_mth_m31_q4_img.webp,p2_mth_m31_q4_prompt.mp3,1,,,,,,,,📅 January,1st Month 📅,📅 February,2nd Month 📅,📅 March,3rd Month 📅
+sorting,Measurement Calendar Months of Year,Sort the middle months of the year!,p2_mth_m31_q5_img.webp,p2_mth_m31_q5_prompt.mp3,1,,,,,,,,📅 April,4th Month 📅,📅 May,5th Month 📅,📅 June,6th Month 📅
+sorting,Measurement Calendar Months of Year,Sort the final months of the year!,p2_mth_m31_q6_img.webp,p2_mth_m31_q6_prompt.mp3,1,,,,,,,,📅 October,10th Month 📅,📅 November,11th Month 📅,📅 December,12th Month 📅

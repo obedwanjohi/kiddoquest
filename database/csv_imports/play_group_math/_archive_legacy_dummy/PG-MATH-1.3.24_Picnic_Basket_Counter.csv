@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Picnic Basket Counter,How many yummy sandwiches are in the picnic basket?,pg_mth_m24_q1_img.webp,pg_mth_m24_q1_prompt.mp3,1,🥪🥪🥪 3 Sandwiches,🥪🥪 2 Sandwiches,🥪🥪🥪🥪 4 Sandwiches,🥪 1 Sandwich,,,,,,,,,,
+multiple_choice,Picnic Basket Counter,Count the red juice boxes on the picnic mat!,pg_mth_m24_q2_img.webp,pg_mth_m24_q2_prompt.mp3,1,🧃🧃🧃🧃 4 Juice Boxes,🧃🧃🧃 3 Juice Boxes,🧃🧃 2 Juice Boxes,🧃 1 Juice Box,,,,,,,,,,
+multiple_choice,Picnic Basket Counter,How many sweet cupcakes are ready to eat?,pg_mth_m24_q3_img.webp,pg_mth_m24_q3_prompt.mp3,1,🧁🧁 2 Cupcakes,🧁 1 Cupcake,🧁🧁🧁 3 Cupcakes,🧁🧁🧁🧁 4 Cupcakes,,,,,,,,,,
+sorting,Picnic Basket Counter,Sort the picnic treat counts!,pg_mth_m24_q4_img.webp,pg_mth_m24_q4_prompt.mp3,1,,,,,,,,🥪 3 Sandwiches,Count 3 🔢,🧃 4 Juice Boxes,Count 4 🔢,🧁 2 Cupcakes,Count 2 🔢
+sorting,Picnic Basket Counter,Sort drinks and food at the picnic!,pg_mth_m24_q5_img.webp,pg_mth_m24_q5_prompt.mp3,1,,,,,,,,🧃 Juice Box,Picnic Drinks 🥤,🥪 Sandwich,Picnic Food 🥪,🧁 Cupcake,Picnic Food 🥪
+sorting,Picnic Basket Counter,Sort sweet treats and savory food!,pg_mth_m24_q6_img.webp,pg_mth_m24_q6_prompt.mp3,1,,,,,,,,🧁 Cupcake,Sweet Treats 🧁,🥪 Sandwich,Savory Food 🥪,🍪 Cookie,Sweet Treats 🧁

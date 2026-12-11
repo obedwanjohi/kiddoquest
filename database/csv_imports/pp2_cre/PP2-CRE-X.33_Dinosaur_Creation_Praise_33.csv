@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Creation Praise 33,Who created the big mighty dinosaurs long ago?,dino_q1.webp,audio_q1.mp3,1,🙏,Nobody,Aliens,,,1,,,,,,,
-speak_repeat,Dinosaur Creation Praise 33,Say out loud: GOD MADE DINO CREATURES!,dino_speak.webp,audio_q2.mp3,1,God Made Dino Creatures,,,,,,God Made Dino Creatures,,,,,,
-matching,Dinosaur Creation Praise 33,Match dino creation!,,,1,,,,,,T-Rex 🦖,Gods Creation,Brachio 🦕,Gods Creation,Stego 🦕,Gods Creation,,
+multiple_choice,Dinosaur Creation Praise,Who made the big mighty dinosaurs long ago?,p2_cre_m33_q1_img.webp,p2_cre_m33_q1_prompt.mp3,2,🤖 A Big Machine,🙏 God Our Creator,🌊 The Deep Ocean,🧙 A Magic Wizard,,,,,,,,,
+multiple_choice,Dinosaur Creation Praise,Which dinosaur has a tall long neck to reach the leaves?,p2_cre_m33_q2_img.webp,p2_cre_m33_q2_prompt.mp3,1,🦕 Brachiosaurus,🦖 T-Rex,🐊 A Crocodile,🐢 A Tiny Turtle,,,,,,,,,
+multiple_choice,Dinosaur Creation Praise,How does God's creation make our hearts feel?,p2_cre_m33_q3_img.webp,p2_cre_m33_q3_prompt.mp3,4,😴 Sleepy,😞 Bored,😠 Grumpy,🎉 Amazed And Full Of Praise,,,,,,,,,
+sorting,Dinosaur Creation Praise,Sort the dinosaur to its feature!,p2_cre_m33_q4_img.webp,p2_cre_m33_q4_prompt.mp3,1,,,,,,,,🦖 T-Rex,Mighty Dino 🦖,🦕 Brachiosaurus,Long Neck Dino 🦕,🐊 Stegosaurus,Spiky Back Dino 🐊
+sorting,Dinosaur Creation Praise,Sort God's wonderful world!,p2_cre_m33_q5_img.webp,p2_cre_m33_q5_prompt.mp3,1,,,,,,,,🌋 Volcano Peak,God's Power 🌋,💦 Waterfall Stream,Sparkling Water 💦,☀️ Sunbeam Light,Golden Rays ☀️
+sorting,Dinosaur Creation Praise,Sort the praise of creation!,p2_cre_m33_q6_img.webp,p2_cre_m33_q6_prompt.mp3,1,,,,,,,,🌿 Green Jungle,God's Creation 🌿,🦕 Giant Dinos,God's Creation 🦕,🌍 Whole Earth,God's Wonder 🌍

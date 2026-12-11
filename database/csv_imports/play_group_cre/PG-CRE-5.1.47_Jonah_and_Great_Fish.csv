@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Jonah Great Fish,What giant sea creature swallowed Jonah when he ran away?,cre_great_fish.webp,audio_q1.mp3,1,FISH,DUCK,Friendly Dog,,,1,,,,,,,
-multiple_choice,Jonah Great Fish,How many days did Jonah stay inside the great fish?,cre_three_days_fish.webp,audio_q2.mp3,1,Three Days,100 Days,One Minute,,,1,,,,,,,
-multiple_choice,Jonah Great Fish,What important lesson did Jonah learn inside the fish?,cre_jonah_obey.webp,audio_q3.mp3,1,Obey God Always,Run Away Again,Hide In Sea,,,1,,,,,,,
-speak_repeat,Jonah Great Fish,Say out loud clearly: JONAH AND THE GREAT FISH!,speak_jonah_fish.webp,audio_q4.mp3,1,Jonah and the Great Fish,,,,,,Jonah and the Great Fish,,,,,,
-speak_repeat,Jonah Great Fish,Say out loud: OBEY GOD WITH JOY!,speak_obey_god_joy.webp,audio_q5.mp3,1,Obey God With Joy,,,,,,Obey God With Joy,,,,,,
-matching,Jonah Great Fish,Match Jonah story elements!,,,1,,,,,,,,Jonah,Prophet,Creature,FISH,Lesson,Obey God
-matching,Jonah Great Fish,Match Jonah pictures!,,,1,,,,,,,,Fish,FISH,Beach,Sunny Beach,Jonah,Jonah
+multiple_choice,Jonah and Great Fish,Who swallowed Jonah?,pg_cre_m47_q1_img.webp,pg_cre_m47_q1_prompt.mp3,1,🐋 Giant Fish,🐱 Cat,🐟 Tiny Fish,🐦 Bird,,,,,,,,,,
+multiple_choice,Jonah and Great Fish,How long was Jonah inside the fish?,pg_cre_m47_q2_img.webp,pg_cre_m47_q2_prompt.mp3,2,1️⃣ One Day,3️⃣ Three Days Three Nights,7️⃣ Seven Weeks,♾️ Forever,,,,,,,,,,
+multiple_choice,Jonah and Great Fish,What did Jonah learn inside the fish?,pg_cre_m47_q3_img.webp,pg_cre_m47_q3_prompt.mp3,3,🏃 Run Away More,😴 Sleep All Day,🙏 Obey God,🍪 Eat More Fish,,,,,,,,,,
+sorting,Jonah and Great Fish,Sort what belongs to Jonah's story!,pg_cre_m47_q4_img.webp,pg_cre_m47_q4_prompt.mp3,1,,,,,,,,🐋 Great Fish,Jonah's Story 🐋,🌊 Deep Ocean,Jonah's Story 🐋,🚂 Train,Not Jonah's Story
+sorting,Jonah and Great Fish,Sort the obedience choices!,pg_cre_m47_q5_img.webp,pg_cre_m47_q5_prompt.mp3,1,,,,,,,,🙏 Obey God,Obedience 💛,🏃 Run From God,Not Obeying 😠,🎉 Obey With Joy,Obedience 💛
+sorting,Jonah and Great Fish,Sort the sea and the land!,pg_cre_m47_q6_img.webp,pg_cre_m47_q6_prompt.mp3,1,,,,,,,,🐠 Little Fish,In The Sea 🌊,🐫 Camel,On Land 🏜️,🌊 Big Waves,In The Sea 🌊

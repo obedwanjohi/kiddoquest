@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,AN Word Family Fan Van Man,Blend the sounds: /v/ /a/ /n/. What word is it?,van.webp,audio_q1.mp3,1,VAN 🚐,FAN 🪭,MAN 👨,,,1,,,,,,,
-speak_repeat,AN Word Family Fan Van Man,Say out loud clearly: /v/ /a/ /n/ VAN!,van_speak.webp,audio_q2.mp3,1,Van,,,,,,Van,,,,,,
-matching,AN Word Family Fan Van Man,Match AN words!,,,1,,,,,,VAN,🚐,FAN,🪭,MAN,👨,,
+multiple_choice,AN Word Family Fan Van Man,Which word matches the spinning air device: F - A - N?,p2_eng_m2_q1_img.webp,p2_eng_m2_q1_prompt.mp3,1,Fan,Van,Man,Pan,,,,,,,,,
+multiple_choice,AN Word Family Fan Van Man,Which word matches the large vehicle: V - A - N?,p2_eng_m2_q2_img.webp,p2_eng_m2_q2_prompt.mp3,2,Fan,Van,Man,Can,,,,,,,,,
+multiple_choice,AN Word Family Fan Van Man,Which word matches an adult male person: M - A - N?,p2_eng_m2_q3_img.webp,p2_eng_m2_q3_prompt.mp3,3,Pan,Can,Man,Van,,,,,,,,,
+sorting,AN Word Family Fan Van Man,Sort the letters to spell VAN!,p2_eng_m2_q4_img.webp,p2_eng_m2_q4_prompt.mp3,1,,,,,,,,🔤 V,First Letter 🔤,🔤 A,Middle Letter 🔤,🔤 N,Last Letter 🔤
+sorting,AN Word Family Fan Van Man,Match the -AN family words to picture clues!,p2_eng_m2_q5_img.webp,p2_eng_m2_q5_prompt.mp3,1,,,,,,,,🪭 Fan,Blowing Air 🪭,🚐 Van,Driving Vehicle 🚐,👨 Man,Adult Person 👨
+sorting,AN Word Family Fan Van Man,Sort -AN family words by starting letter!,p2_eng_m2_q6_img.webp,p2_eng_m2_q6_prompt.mp3,1,,,,,,,,🪭 Fan,Starts with F 🪭,👨 Man,Starts with M 👨,🚐 Van,Starts with V 🚐

@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter I Phonics Safari,Which picture starts with the /i/ sound?,igloo_q1.webp,audio_q1.mp3,1,🧊,Jug 🏺,Kite 🪁,,,1,,,,,,,
-multiple_choice,Letter I Phonics Safari,Tap the uppercase letter I!,letterI.webp,audio_q2.mp3,1,I,H,J,,,1,,,,,,,
-speak_repeat,Letter I Phonics Safari,Say out loud clearly: /i/ /i/ IGLOO!,igloo_speak.webp,audio_q3.mp3,1,/i/ /i/ Igloo,,,,,,/i/ /i/ Igloo,,,,,,
-matching,Letter I Phonics Safari,Match Uppercase I to Lowercase i!,,,1,,,,,,I,i,H,h,J,j,,
+multiple_choice,Letter I Phonics Safari,Which word starts with the /ɪ/ sound like in Igloo?,p1_eng_m9_q1_img.webp,p1_eng_m9_q1_prompt.mp3,2,Hat,Igloo,Jam,Kangaroo,,,,,,,,,,
+multiple_choice,Letter I Phonics Safari,Which uppercase letter is I?,p1_eng_m9_q2_img.webp,p1_eng_m9_q2_prompt.mp3,1,I,J,K,L,,,,,,,,,,
+multiple_choice,Letter I Phonics Safari,Which green lizard starts with letter I?,p1_eng_m9_q3_img.webp,p1_eng_m9_q3_prompt.mp3,2,Hippo,Iguana,Jaguar,Lion,,,,,,,,,,
+sorting,Letter I Phonics Safari,Sort letter I words and non-I words!,p1_eng_m9_q4_img.webp,p1_eng_m9_q4_prompt.mp3,1,,,,,,,,🧊 Igloo,Letter I Word 🄸,🦎 Iguana,Letter I Word 🄸,👒 Hat,Letter H Word 🄷
+sorting,Letter I Phonics Safari,Sort uppercase I and lowercase i!,p1_eng_m9_q5_img.webp,p1_eng_m9_q5_prompt.mp3,1,,,,,,,,🄸 Capital I,Uppercase 🄸,ⓘ Small i,Lowercase ⓘ,🄷 Capital H,Letter H 🄷
+sorting,Letter I Phonics Safari,Sort I phonics items!,p1_eng_m9_q6_img.webp,p1_eng_m9_q6_prompt.mp3,1,,,,,,,,✒️ Ink Bottle,I Sound ✒️,🐛 Insect,I Sound 🐛,⚽ Ball,B Sound ⚽

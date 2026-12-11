@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Little David and Courageous Faith,Who gave young David courage when he faced Goliath?,dave_q1.webp,audio_q1.mp3,1,🙏,King Saul,Nobody,,,1,,,,,,,
-speak_repeat,Little David and Courageous Faith,Say out loud clearly: GOD GIVES ME COURAGE!,dave_speak.webp,audio_q2.mp3,1,God Gives Me Courage,,,,,,God Gives Me Courage,,,,,,
-matching,Little David and Courageous Faith,Match David story!,,,1,,,,,,David 👦,Little Shepherd,Goliath 👹,Giant,Slingshot 🪨,5,,
+multiple_choice,Little David and Courageous Faith,Who was the young shepherd boy who trusted God against Goliath?,p2_cre_m1_q1_img.webp,p2_cre_m1_q1_prompt.mp3,1,David,Saul,Samuel,Eli,,,,,,,,,,
+multiple_choice,Little David and Courageous Faith,What small weapon did David use with faith in God?,p2_cre_m1_q2_img.webp,p2_cre_m1_q2_prompt.mp3,2,A heavy sword,A sling and smooth stones,A spear,A shield,,,,,,,,,,
+multiple_choice,Little David and Courageous Faith,Why was little David so brave facing the giant?,p2_cre_m1_q3_img.webp,p2_cre_m1_q3_prompt.mp3,1,Because he trusted in God's power,Because he was big,Because he ran away,Because he had armor,,,,,,,,,,
+sorting,Little David and Courageous Faith,Sort David's story elements!,p2_cre_m1_q4_img.webp,p2_cre_m1_q4_prompt.mp3,1,,,,,,,,👦 Young David,Courageous Shepherd 👦,🪨 Smooth Stones,Slingshot Ammo 🪨,👹 Giant Goliath,Philistine Warrior 👹
+sorting,Little David and Courageous Faith,Sort story themes!,p2_cre_m1_q5_img.webp,p2_cre_m1_q5_prompt.mp3,1,,,,,,,,🙏 FAITH IN GOD,True Courage 🙏,🪨 SLINGSHOT,Shepherd Weapon 🪨,👑 KING SAUL,Israel Leader 👑
+sorting,Little David and Courageous Faith,Sort David's duties!,p2_cre_m1_q6_img.webp,p2_cre_m1_q6_prompt.mp3,1,,,,,,,,🐑 Guarding Sheep,Shepherd Work 🐑,🪕 Playing Harp,Worship Music 🪕,🪨 Defeating Giant,Faith Battle 🪨

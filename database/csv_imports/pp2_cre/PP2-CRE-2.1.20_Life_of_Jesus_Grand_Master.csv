@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Life of Jesus Grand Master,Tap the GOLDEN JESUS TROPHY for mastering the Life & Miracles of Jesus!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Life of Jesus Grand Master,Say out loud: JESUS IS MY LORD AND SAVIOR!,jesus_speak.webp,audio_q2.mp3,1,Jesus Is My Lord And Savior,,,,,,Jesus Is My Lord And Savior,,,,,,
-matching,Life of Jesus Grand Master,Match Jesus summary!,,,1,,,,,,Christmas,Birth in Bethlehem 👶,Miracles,🍞,Easter,Resurrection 🌅,,
+multiple_choice,Life of Jesus Grand Master,Where was Jesus born?,p2_cre_m20_q1_img.webp,p2_cre_m20_q1_prompt.mp3,2,🏰 In A Palace,🍼 In A Bethlehem Manger,🏙️ In Jerusalem,🏠 In A Nazareth House,,,,,,,,,
+multiple_choice,Life of Jesus Grand Master,Which lunch did Jesus bless to feed 5000?,p2_cre_m20_q2_img.webp,p2_cre_m20_q2_prompt.mp3,4,🍕 10 Pizzas,🐟 20 Fish,🍚 3 Bags Of Rice,🍞 5 Loaves And 2 Fish,,,,,,,,,
+multiple_choice,Life of Jesus Grand Master,What do we celebrate at Easter?,p2_cre_m20_q3_img.webp,p2_cre_m20_q3_prompt.mp3,3,🐰 Bunnies,🍫 Chocolate,✝️ Jesus Is Alive,🌸 Flowers,,,,,,,,,
+sorting,Life of Jesus Grand Master,Sort the milestones of Jesus' life!,p2_cre_m20_q4_img.webp,p2_cre_m20_q4_prompt.mp3,1,,,,,,,,🍼 Manger Bed,Jesus' Birth 🍼,🍞 5 Loaves,Feeding Miracle 🍞,🌅 Sunrise Cross,Resurrection Victory 🌅
+sorting,Life of Jesus Grand Master,Sort the mighty miracles!,p2_cre_m20_q5_img.webp,p2_cre_m20_q5_prompt.mp3,1,,,,,,,,👀 Blind Man Healed,Healing Miracle 👀,💖 Children Blessed,Jesus' Love 💖,⛵ Calm Sea,Power Over Nature ⛵
+sorting,Life of Jesus Grand Master,Sort the celebrations!,p2_cre_m20_q6_img.webp,p2_cre_m20_q6_prompt.mp3,1,,,,,,,,✝️ Jesus Savior,Lord And King ✝️,🎄 Christmas,His Birth 🎄,🥳 Easter Day,He Is Risen 🥳

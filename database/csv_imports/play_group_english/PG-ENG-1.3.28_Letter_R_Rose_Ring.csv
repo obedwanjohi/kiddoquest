@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter R Ring,Which letter makes the /r/ sound in R R R - /r/ /r/ /r/ - Ring Ring?,letter_r_card.webp,audio_q1.mp3,1,R,Q,S,,,1,,,,,,,
-multiple_choice,Letter R Ring,Touch the shiny gold ring starting with letter R!,ring_r.webp,audio_q2.mp3,1,Ring,Hat,Juice,,,1,,,,,,,
-multiple_choice,Letter R Ring,Listen to the song: R R R - /r/ /r/ /r/ - Ring!,ring_song.webp,audio_q3.mp3,1,Ring,Queen,Lion,,,1,,,,,,,
-speak_repeat,Letter R Ring,Say the phonics song chant: R R R - RING!,speak_ring_r.webp,audio_q4.mp3,1,Ring,,,,,,Ring,,,,,,
-speak_repeat,Letter R Ring,Say out loud clearly: LETTER R!,speak_letter_r.webp,audio_q5.mp3,1,Letter R,,,,,,Letter R,,,,,,
-matching,Letter R Ring,Match letter R to Ring!,,,1,,,,,,,,R,R,Ring,Ring,sound /r/,Ring
-matching,Letter R Ring,Match letter R sound /r/!,,,1,,,,,,,,R,R,/r/ /r/ /r/,Ring,Ring,Ring
+multiple_choice,Letter R — Rose & Ring,Which letter makes the /r/ sound as in Rose?,pg_eng_m28_q1_img.webp,pg_eng_m28_q1_prompt.mp3,1,🔤 R,🔤 S,🔤 P,🔤 Q,,,,,,,,,,
+multiple_choice,Letter R — Rose & Ring,Which red garden flower starts with the letter R?,pg_eng_m28_q2_img.webp,pg_eng_m28_q2_prompt.mp3,4,🌳 Tree,🐱 Cat,🚗 Car,🌹 Red Rose,,,,,,,,,,
+multiple_choice,Letter R — Rose & Ring,R is for Ring! Which sparkly ring starts with letter R?,pg_eng_m28_q3_img.webp,pg_eng_m28_q3_prompt.mp3,1,💍 Sparkly Ring,🖊️ Pen,🦆 Duck,🎈 Balloon,,,,,,,,,,
+sorting,Letter R — Rose & Ring,Sort the words! Which ones start with the letter R?,pg_eng_m28_q4_img.webp,pg_eng_m28_q4_prompt.mp3,1,,,,,,,,🌹 Rose,Letter R Words 🌹,🐷 Pig,Other Words,💍 Ring,Letter R Words 🌹
+sorting,Letter R — Rose & Ring,Sort the garden words!,pg_eng_m28_q5_img.webp,pg_eng_m28_q5_prompt.mp3,1,,,,,,,,🌹 Rose,Letter R Words 🌹,🌼 Daisy,Other Words,🌈 Rainbow,Letter R Words 🌹
+sorting,Letter R — Rose & Ring,Sort the sounds! Which ones say /r/?,pg_eng_m28_q6_img.webp,pg_eng_m28_q6_prompt.mp3,1,,,,,,,,🗣️ /r/ /r/ R,R Sound 👂,🗣️ /kw/ /kw/ Q,Other Sound,🗣️ /r/ Rose,R Sound 👂

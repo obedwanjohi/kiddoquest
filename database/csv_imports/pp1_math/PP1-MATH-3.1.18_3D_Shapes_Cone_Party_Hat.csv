@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,3D Shapes Cone Party Hat,Which 3D shape has a pointed tip like an ice cream cone?,cone_q1.webp,audio_q1.mp3,1,Cone 🍦,Sphere ⚽,Cube 🧊,,,1,,,,,,,
-speak_repeat,3D Shapes Cone Party Hat,Say out loud clearly: AN ICE CREAM CONE IS A CONE!,cone_speak.webp,audio_q2.mp3,1,An Ice Cream Cone Is A Cone,,,,,,An Ice Cream Cone Is A Cone,,,,,,
-matching,3D Shapes Cone Party Hat,Match 3D cone objects!,,,1,,,,,,ops,Ice Cream 🍦,Cone,🥳,Cone,🗼,Cone,
+multiple_choice,3D Shapes Cone Party Hat,Which 3D shape looks like a party hat or ice cream cone?,p1_mth_m18_q1_img.webp,p1_mth_m18_q1_prompt.mp3,3,Cube,Sphere,Cone,Cylinder,,,,,,,,,,
+multiple_choice,3D Shapes Cone Party Hat,Count the party hat cones on the birthday table! How many cones?,p1_mth_m18_q2_img.webp,p1_mth_m18_q2_prompt.mp3,3,3,4,5,6,,,,,,,,,,
+multiple_choice,3D Shapes Cone Party Hat,Does a cone have 1 pointed tip top?,p1_mth_m18_q3_img.webp,p1_mth_m18_q3_prompt.mp3,1,Yes,No,It has 4 tips,Never,,,,,,,,,,
+sorting,3D Shapes Cone Party Hat,Sort cone items and non-cone items!,p1_mth_m18_q4_img.webp,p1_mth_m18_q4_prompt.mp3,1,,,,,,,,🥳 Party Hat,Cone Shape 🍦,🍦 Ice Cream Cone,Cone Shape 🍦,🎁 Gift Box,Cube Shape 🧊
+sorting,3D Shapes Cone Party Hat,Sort cone features!,p1_mth_m18_q5_img.webp,p1_mth_m18_q5_prompt.mp3,1,,,,,,,,🔺 Pointed Top Apex,Cone Feature 🍦,⭕ Flat Circle Base,Cone Feature 🍦,⏹️ Square Flat Faces,Cube Feature 🧊
+sorting,3D Shapes Cone Party Hat,Sort party cones by height!,p1_mth_m18_q6_img.webp,p1_mth_m18_q6_prompt.mp3,1,,,,,,,,🍦 Waffle Cone,Short Cone 🍦,🥳 Birthday Hat,Medium Cone 🥳,🚧 Traffic Cone,Tall Cone 🚧

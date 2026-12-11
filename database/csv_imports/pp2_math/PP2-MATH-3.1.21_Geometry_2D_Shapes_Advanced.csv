@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Geometry 2D Shapes Advanced,Which shape has 5 straight sides: PENTAGON or HEXAGON?,pent_q1.webp,audio_q1.mp3,1,Pentagon 🛑,Hexagon,Triangle,,,1,,,,,,,
-speak_repeat,Geometry 2D Shapes Advanced,Say out loud clearly: PENTAGON HAS FIVE SIDES!,pent_speak.webp,audio_q2.mp3,1,Pentagon Has Five Sides,,,,,,Pentagon Has Five Sides,,,,,,
-matching,Geometry 2D Shapes Advanced,Match 2D shapes!,,,1,,,,,,Pentagon 🛑,5 Sides,Hexagon 🛑,6,Octagon 🛑,8,,
+multiple_choice,Geometry 2D Shapes Advanced,How many sides does a pentagon have?,p2_mth_m21_q1_img.webp,p2_mth_m21_q1_prompt.mp3,3,3 Sides,4 Sides,5 Sides,6 Sides,,,,,,,,,
+multiple_choice,Geometry 2D Shapes Advanced,How many sides does an hexagon have?,p2_mth_m21_q2_img.webp,p2_mth_m21_q2_prompt.mp3,4,4 Sides,5 Sides,7 Sides,6 Sides,,,,,,,,,
+multiple_choice,Geometry 2D Shapes Advanced,Which shape has 4 equal straight sides and 4 corners?,p2_mth_m21_q3_img.webp,p2_mth_m21_q3_prompt.mp3,2,Triangle,Square,Circle,Pentagon,,,,,,,,,
+sorting,Geometry 2D Shapes Advanced,Sort 2D shapes to their side counts!,p2_mth_m21_q4_img.webp,p2_mth_m21_q4_prompt.mp3,1,,,,,,,,🔺 Triangle,3 Sides 🔺,⬛ Square,4 Sides ⬛,🛑 Pentagon,5 Sides 🛑
+sorting,Geometry 2D Shapes Advanced,Sort shapes by number of corners!,p2_mth_m21_q5_img.webp,p2_mth_m21_q5_prompt.mp3,1,,,,,,,,🔺 3 Corners,Triangle 🔺,⬛ 4 Corners,Square ⬛,🔷 6 Corners,Hexagon 🔷
+sorting,Geometry 2D Shapes Advanced,Sort 2D shapes from fewest to most sides!,p2_mth_m21_q6_img.webp,p2_mth_m21_q6_prompt.mp3,1,,,,,,,,🔴 Circle,0 Sides 🔴,🔺 Triangle,3 Sides 🔺,🛑 Hexagon,6 Sides 🛑

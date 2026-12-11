@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Patterns Missing Pattern Piece,What missing shape fixes the broken bridge: 🔴 🟡 _ 🔴 🟡 🟢?,miss_q1.webp,audio_q1.mp3,1,Green 🟢,Red 🔴,Yellow 🟡,,,,,,,,,,
-speak_repeat,Patterns Missing Pattern Piece,Say out loud: FIX THE PATTERN PATTERN!,fix_speak.webp,audio_q2.mp3,1,Fix The Pattern Pattern,,,,,,Fix The Pattern Pattern,,,,,,
-matching,Patterns Missing Pattern Piece,Match missing pieces!,,,1,,,,,,ops,Broken Bridge,Fix Pattern,Missing Color,Green 🟢,Missing Shape,Circle 🟡,
+multiple_choice,Patterns Missing Pattern Piece,"Find the missing piece: Red, Yellow, [?], Yellow, Red, Yellow! What color fills the blank?",p1_mth_m24_q1_img.webp,p1_mth_m24_q1_prompt.mp3,1,Red,Yellow,Blue,Green,,,,,,,,,
+multiple_choice,Patterns Missing Pattern Piece,"Find the missing piece: Circle, Square, Circle, [?], Circle, Square! What shape fills the blank?",p1_mth_m24_q2_img.webp,p1_mth_m24_q2_prompt.mp3,2,Circle,Square,Triangle,Star,,,,,,,,,
+multiple_choice,Patterns Missing Pattern Piece,"Find the missing piece: 5, 10, 15, [?], 25! What number fills the blank?",p1_mth_m24_q3_img.webp,p1_mth_m24_q3_prompt.mp3,3,16,18,20,22,,,,,,,,,
+sorting,Patterns Missing Pattern Piece,Sort missing pattern pieces!,p1_mth_m24_q4_img.webp,p1_mth_m24_q4_prompt.mp3,1,,,,,,,,🔴 Missing Red,Color Pattern Blank 🔴,🔲 Missing Square,Shape Pattern Blank 🔲,2️⃣0️⃣ Missing 20,Number Pattern Blank 🔢
+sorting,Patterns Missing Pattern Piece,Sort completed patterns!,p1_mth_m24_q5_img.webp,p1_mth_m24_q5_prompt.mp3,1,,,,,,,,🔴🟡🔴🟡🔴🟡,Full Color Pattern 🌈,⭕🔲⭕🔲⭕🔲,Full Shape Pattern 📐,5️⃣🔟1️⃣5️⃣2️⃣0️⃣2️⃣5️⃣,Full Skip Count Pattern 🔢
+sorting,Patterns Missing Pattern Piece,Sort pattern rules!,p1_mth_m24_q6_img.webp,p1_mth_m24_q6_prompt.mp3,1,,,,,,,,🔁 Repeat Color Rule,AB Color Sequence 🔴,📐 Alternate Shape Rule,AB Shape Sequence 📐,🔢 Add 5 Rule,Skip Count 5 Sequence 🔢

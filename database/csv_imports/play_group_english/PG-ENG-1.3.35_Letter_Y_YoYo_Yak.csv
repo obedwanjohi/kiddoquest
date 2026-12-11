@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter Y Yoyo,Which letter makes the /y/ sound in Y Y Y - /y/ /y/ /y/ - Yo-yo Yo-yo?,letter_y_card.webp,audio_q1.mp3,1,Y,X,Z,,,1,,,,,,,
-multiple_choice,Letter Y Yoyo,Touch the spinning yo-yo starting with letter Y!,yoyo_y.webp,audio_q2.mp3,1,Yo-yo,Box,Watch,,,1,,,,,,,
-multiple_choice,Letter Y Yoyo,Listen to the song: Y Y Y - /y/ /y/ /y/ - Yo-yo!,yoyo_song.webp,audio_q3.mp3,1,Yo-yo,Ball,Train,,,1,,,,,,,
-speak_repeat,Letter Y Yoyo,Say the phonics song chant: Y Y Y - YO-YO!,speak_yoyo_y.webp,audio_q4.mp3,1,Yo-yo,,,,,,Yo-yo,,,,,,
-speak_repeat,Letter Y Yoyo,Say out loud clearly: LETTER Y!,speak_letter_y.webp,audio_q5.mp3,1,Letter Y,,,,,,Letter Y,,,,,,
-matching,Letter Y Yoyo,Match letter Y to Yo-yo!,,,1,,,,,,,,Y,Y,Yo-yo,Yo-yo,sound /y/,Yo-yo
-matching,Letter Y Yoyo,Match letter Y sound /y/!,,,1,,,,,,,,Y,Y,/y/ /y/ /y/,Yo-yo,Yo-yo,Yo-yo
+multiple_choice,Letter Y — Yo-Yo & Yak,Which letter makes the /y/ sound as in Yo-Yo?,pg_eng_m35_q1_img.webp,pg_eng_m35_q1_prompt.mp3,1,🔤 Y,🔤 Z,🔤 X,🔤 V,,,,,,,,,,
+multiple_choice,Letter Y — Yo-Yo & Yak,Which spinning toy starts with the letter Y?,pg_eng_m35_q2_img.webp,pg_eng_m35_q2_prompt.mp3,1,🪀 Spinning Yo-Yo,🐷 Pig,🌹 Rose,⭐ Star,,,,,,,,,,
+multiple_choice,Letter Y — Yo-Yo & Yak,Y is for Yak! Which fluffy animal starts with letter Y?,pg_eng_m35_q3_img.webp,pg_eng_m35_q3_prompt.mp3,4,🐄 Cow,🐐 Goat,🐴 Horse,🐃 Fluffy Yak,,,,,,,,,,
+sorting,Letter Y — Yo-Yo & Yak,Sort the words! Which ones start with the letter Y?,pg_eng_m35_q4_img.webp,pg_eng_m35_q4_prompt.mp3,1,,,,,,,,🪀 Yo-Yo,Letter Y Words 🪀,🐱 Cat,Other Words,🐃 Yak,Letter Y Words 🪀
+sorting,Letter Y — Yo-Yo & Yak,Sort the toy words!,pg_eng_m35_q5_img.webp,pg_eng_m35_q5_prompt.mp3,1,,,,,,,,🪀 Spinning Yo-Yo,Letter Y Words 🪀,⚽ Ball,Other Words,🐃 Friendly Yak,Letter Y Words 🪀
+sorting,Letter Y — Yo-Yo & Yak,Sort the sounds! Which ones say /y/?,pg_eng_m35_q6_img.webp,pg_eng_m35_q6_prompt.mp3,1,,,,,,,,🗣️ /y/ /y/ Y,Y Sound 👂,🗣️ /v/ /v/ V,Other Sound,🗣️ /y/ Yo-Yo,Y Sound 👂

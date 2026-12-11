@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Gods Creation Safari 46,Who created the earth and dinosaurs long ago?,dino_q1.webp,audio_q1.mp3,1,🙏,Nobody,Robots,,,1,,,,,,,
-speak_repeat,Dinosaur Gods Creation Safari 46,Say out loud: GOD CREATED ALL THINGS!,dino_speak.webp,audio_q2.mp3,1,God Created All Things,,,,,,God Created All Things,,,,,,
-matching,Dinosaur Gods Creation Safari 46,Match dino creation!,,,1,,,,,,Earth 🌍,Gods World,Dinos 🦕,Gods Creatures,Sky ☁️,Gods Heavens,,
+multiple_choice,Dinosaur Gods Creation Safari,Who is the supreme Creator of everything?,p2_cre_m46_q1_img.webp,p2_cre_m46_q1_prompt.mp3,1,🙏 God,🦕 A Dinosaur,🚀 A Rocket,🌋 A Volcano,,,,,,,,,
+multiple_choice,Dinosaur Gods Creation Safari,What did God create long ago?,p2_cre_m46_q2_img.webp,p2_cre_m46_q2_prompt.mp3,4,🍕 Pizzas,🚗 Cars,📱 Phones,☁️ Sky Waters Earth And Dinos,,,,,,,,,
+multiple_choice,Dinosaur Gods Creation Safari,All of creation shows that...?,p2_cre_m46_q3_img.webp,p2_cre_m46_q3_prompt.mp3,2,😴 God Is Bored,🌍 God Is The Supreme Creator,🎮 God Plays Games,🍰 God Bakes Cakes,,,,,,,,,
+sorting,Dinosaur Gods Creation Safari,Sort God's ancient creation!,p2_cre_m46_q4_img.webp,p2_cre_m46_q4_prompt.mp3,1,,,,,,,,☁️ Blue Skies,God Created ☁️,🌊 Blue Waters,God Created 🌊,🌍 Great Earth,God Created 🌍
+sorting,Dinosaur Gods Creation Safari,Sort the prehistoric world!,p2_cre_m46_q5_img.webp,p2_cre_m46_q5_prompt.mp3,1,,,,,,,,🦕 Mighty Dinosaurs,Prehistoric World 🦕,🌿 Ancient Forests,Prehistoric World 🌿,🌋 Volcano Mountains,Prehistoric World 🌋
+sorting,Dinosaur Gods Creation Safari,Sort the wonder and praise!,p2_cre_m46_q6_img.webp,p2_cre_m46_q6_prompt.mp3,1,,,,,,,,🙌 Arms In Wonder,Praise God 🙌,🌍 Marvel At Earth,Praise God 🌍,🙏 Give Glory,Praise God 🙏

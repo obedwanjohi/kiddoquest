@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Pirate Coin Addition Quest,5 Gold Coins + 3 Gold Coins = ?,coins_q1.webp,audio_q1.mp3,1,8,7,9,,,1,,,,,,,
-speak_repeat,Pirate Coin Addition Quest,Say out loud: FIVE PLUS THREE IS EIGHT!,coin_add_speak.webp,audio_q2.mp3,1,Five Plus Three Is Eight,,,,,,Five Plus Three Is Eight,,,,,,
-matching,Pirate Coin Addition Quest,Match coin addition!,,,1,,,,,,5 + 3,8,4,8,6,8,,
+multiple_choice,Pirate Coin Addition Quest,Captain Redbeard has 5 gold coins. He finds 4 more in a chest. How many coins total?,p1_mth_m49_q1_img.webp,p1_mth_m49_q1_prompt.mp3,3,7,8,9,10,,,,,,,,,,
+multiple_choice,Pirate Coin Addition Quest,First Mate Barnaby has 6 silver coins. He finds 3 more on the shore. How many coins total?,p1_mth_m49_q2_img.webp,p1_mth_m49_q2_prompt.mp3,3,7,8,9,10,,,,,,,,,,
+multiple_choice,Pirate Coin Addition Quest,The pirate crew has 2 doubloons. They find 8 more doubloons in the sand. What is 2 + 8?,p1_mth_m49_q3_img.webp,p1_mth_m49_q3_prompt.mp3,3,8,9,10,11,,,,,,,,,,
+sorting,Pirate Coin Addition Quest,Sort pirate coin addition quests!,p1_mth_m49_q4_img.webp,p1_mth_m49_q4_prompt.mp3,1,,,,,,,,🪙 Redbeard 5 + 4 Coins,Total 9 Coins 🪙,🪙 Barnaby 6 + 3 Coins,Total 9 Coins 🪙,🪙 Crew 2 + 8 Doubloons,Total 10 Doubloons 🪙
+sorting,Pirate Coin Addition Quest,Sort pirate addition expressions!,p1_mth_m49_q5_img.webp,p1_mth_m49_q5_prompt.mp3,1,,,,,,,,5️⃣ + 4️⃣,Sum is 9 🪙,6️⃣ + 3️⃣,Sum is 9 🪙,2️⃣ + 8️⃣,Sum is 10 🪙
+sorting,Pirate Coin Addition Quest,Sort pirate coin types!,p1_mth_m49_q6_img.webp,p1_mth_m49_q6_prompt.mp3,1,,,,,,,,🪙 Gold Coins,Redbeard's Treasure 🪙,🪙 Silver Coins,Barnaby's Treasure 🪙,🪙 Spanish Doubloons,Island Treasure 🪙

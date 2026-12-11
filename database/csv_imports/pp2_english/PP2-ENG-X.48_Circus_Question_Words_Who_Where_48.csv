@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Circus Question Words Who Where 48,Which question word asks about a PERSON at the circus?,who_q1.webp,audio_q1.mp3,1,WHO 👤,WHERE 📍,WHAT 📦,,,1,,,,,,,
-speak_repeat,Circus Question Words Who Where 48,Say out loud: WHO IS THE CIRCUS CLOWN!,who_speak.webp,audio_q2.mp3,1,Who Is The Circus Clown,,,,,,Who Is The Circus Clown,,,,,,
-matching,Circus Question Words Who Where 48,Match circus question words!,,,1,,,,,,WHO 👤,Person,WHERE 📍,Place,WHAT 📦,Thing,,
+multiple_choice,Circus Question Words Who Where 48,Which question word asks about a circus person: ___ is ringmaster?,p2_eng_m48_q1_img.webp,p2_eng_m48_q1_prompt.mp3,1,Who,What,Where,When,,,,,,,,,
+multiple_choice,Circus Question Words Who Where 48,Which question word asks about circus prop: ___ is inside box?,p2_eng_m48_q2_img.webp,p2_eng_m48_q2_prompt.mp3,2,Who,What,Where,Why,,,,,,,,,
+multiple_choice,Circus Question Words Who Where 48,Which question word asks about location: ___ is circus tent?,p2_eng_m48_q3_img.webp,p2_eng_m48_q3_prompt.mp3,3,Who,What,Where,How,,,,,,,,,
+sorting,Circus Question Words Who Where 48,Sort circus question words to what they ask!,p2_eng_m48_q4_img.webp,p2_eng_m48_q4_prompt.mp3,1,,,,,,,,🎪 WHO,Circus Person 🎪,🎪 WHAT,Circus Object 🎪,🎪 WHERE,Circus Location 🎪
+sorting,Circus Question Words Who Where 48,Match circus pictures to question words!,p2_eng_m48_q5_img.webp,p2_eng_m48_q5_prompt.mp3,1,,,,,,,,🎩 Ringmaster,WHO 🎩,🤹 Juggling Pin,WHAT 🤹,🎪 Big Top Tent,WHERE 🎪
+sorting,Circus Question Words Who Where 48,Sort circus question words in alphabetical order!,p2_eng_m48_q6_img.webp,p2_eng_m48_q6_prompt.mp3,1,,,,,,,,📦 WHAT,1st (What) 📦,🗺️ WHERE,2nd (Where) 🗺️,👤 WHO,3rd (Who) 👤

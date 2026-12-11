@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Spatial Inside vs Outside,Which kitten is INSIDE the toy basket?,inside_q1.webp,audio_q1.mp3,1,🐱,Kitten Outside,Kitten Above,,,1,,,,,,,
-speak_repeat,Spatial Inside vs Outside,Say out loud clearly: INSIDE AND OUTSIDE!,inside_speak.webp,audio_q2.mp3,1,Inside and Outside,,,,,,Inside and Outside,,,,,,
-matching,Spatial Inside vs Outside,Match inside outside!,,,1,,,,,,ops,Kitten 🐱,Inside,Dog 🐶,Outside,Bird 🐦,In Cage,
+multiple_choice,Spatial Inside vs Outside,Look at the cat: Cat A is sitting INSIDE the cardboard box. Where is Cat A?,p1_mth_m38_q1_img.webp,p1_mth_m38_q1_prompt.mp3,1,Inside,Outside,Above,Below,,,,,,,,,,
+multiple_choice,Spatial Inside vs Outside,Look at the dog: Dog B is playing OUTSIDE in the garden. Where is Dog B?,p1_mth_m38_q2_img.webp,p1_mth_m38_q2_prompt.mp3,2,Inside,Outside,Under,Behind,,,,,,,,,,
+multiple_choice,Spatial Inside vs Outside,Are toys stored INSIDE a toy chest enclosed?,p1_mth_m38_q3_img.webp,p1_mth_m38_q3_prompt.mp3,1,Yes,No,Outside,Under,,,,,,,,,,
+sorting,Spatial Inside vs Outside,Sort inside positions and outside positions!,p1_mth_m38_q4_img.webp,p1_mth_m38_q4_prompt.mp3,1,,,,,,,,🐱 Cat Inside Box,Inside Container 📥,🧸 Toy Inside Chest,Inside Container 📥,🐕 Dog Outside Yard,Outside Container 📤
+sorting,Spatial Inside vs Outside,Sort spatial container terms!,p1_mth_m38_q5_img.webp,p1_mth_m38_q5_prompt.mp3,1,,,,,,,,📥 INSIDE,Enclosed Interior 📥,📤 OUTSIDE,Open Exterior 📤,🔲 CONTAINER BOUNDARY,Perimeter Wall 🔲
+sorting,Spatial Inside vs Outside,Sort environment activities!,p1_mth_m38_q6_img.webp,p1_mth_m38_q6_prompt.mp3,1,,,,,,,,🛌 Sleeping Inside House,Indoors 🏠,⚽ Playing Football Outside,Outdoors 🌳,🧼 Bathing Inside Tub,Indoors 🏠

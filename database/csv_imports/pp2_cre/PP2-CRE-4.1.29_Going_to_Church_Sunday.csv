@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Going to Church Sunday,What holy place do we visit on Sunday to worship God?,church_q1.webp,audio_q1.mp3,1,Church ⛪,Market,Bus Stop,,,1,,,,,,,
-speak_repeat,Going to Church Sunday,Say out loud clearly: I LOVE GOING TO CHURCH!,church_speak.webp,audio_q2.mp3,1,I Love Going To Church,,,,,,I Love Going To Church,,,,,,
-matching,Going to Church Sunday,Match church fellowship!,,,1,,,,,,Church ⛪,House of God,Sunday 🗓️,Worship Day,Believers 👥,Gods Family,,
+multiple_choice,Going to Church Sunday,Whose special house do we visit on Sunday?,p2_cre_m29_q1_img.webp,p2_cre_m29_q1_prompt.mp3,4,🏫 School House,🏥 Hospital,🏬 Shopping Mall,⛪ God's House The Church,,,,,,,,,
+multiple_choice,Going to Church Sunday,What is God's special day of rest and worship?,p2_cre_m29_q2_img.webp,p2_cre_m29_q2_prompt.mp3,2,📅 Monday,🌞 Sunday,🌗 Wednesday,🎭 Friday,,,,,,,,,
+multiple_choice,Going to Church Sunday,What do we enjoy with God's family at church?,p2_cre_m29_q3_img.webp,p2_cre_m29_q3_prompt.mp3,1,🙏 Worship And Fellowship,🎮 Video Games,🍦 Ice Cream Only,🛌 Sleeping Late,,,,,,,,,
+sorting,Going to Church Sunday,Sort the bright Sunday morning!,p2_cre_m29_q4_img.webp,p2_cre_m29_q4_prompt.mp3,1,,,,,,,,🌞 Sunday Morning,Worship Day 🌞,👔 Sunday Clothes,Dress Nicely 👔,⛪ Church Building,God's House ⛪
+sorting,Going to Church Sunday,Sort the happy church activities!,p2_cre_m29_q5_img.webp,p2_cre_m29_q5_prompt.mp3,1,,,,,,,,👋 Warm Greeting,Church Family 👋,🎶 Praise Singing,Sing To God 🎶,📖 Bible Story,Learn Word 📖
+sorting,Going to Church Sunday,Sort the Sunday school blessing!,p2_cre_m29_q6_img.webp,p2_cre_m29_q6_prompt.mp3,1,,,,,,,,🔔 Ringing Bells,Call To Worship 🔔,👥 Walking Inside,Believers Gathering 👥,🙏 Closing Prayer,Peaceful Blessing 🙏

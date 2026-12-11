@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Number Bonds Friends of 10 and 20,What is the bond pair for 15 to make 20?,bond_q1.webp,audio_q1.mp3,1,5,4,6,,,1,,,,,,,
-speak_repeat,Number Bonds Friends of 10 and 20,Say out loud clearly: FIFTEEN AND FIVE MAKE TWENTY!,bond_speak.webp,audio_q2.mp3,1,Fifteen and Five Make Twenty,,,,,,Fifteen and Five Make Twenty,,,,,,
-matching,Number Bonds Friends of 10 and 20,Match friends of 20!,,,1,,,,,,15,5,10,10,18,2,,
+multiple_choice,Number Bonds Friends of 10 and 20,Which number is the friend of 7 to make 10?,p2_mth_m18_q1_img.webp,p2_mth_m18_q1_prompt.mp3,1,3,4,2,5,,,,,,,,,
+multiple_choice,Number Bonds Friends of 10 and 20,Which number is the friend of 15 to make 20?,p2_mth_m18_q2_img.webp,p2_mth_m18_q2_prompt.mp3,3,3,4,5,6,,,,,,,,,
+multiple_choice,Number Bonds Friends of 10 and 20,6 + __ = 10. What is the missing friend of 10?,p2_mth_m18_q3_img.webp,p2_mth_m18_q3_prompt.mp3,2,3,4,5,6,,,,,,,,,
+sorting,Number Bonds Friends of 10 and 20,Sort the friends of 10 pairs!,p2_mth_m18_q4_img.webp,p2_mth_m18_q4_prompt.mp3,1,,,,,,,,🤝 7 and 3,Friend of 10 🤝,🤝 6 and 4,Friend of 10 🤝,🤝 5 and 5,Friend of 10 🤝
+sorting,Number Bonds Friends of 10 and 20,Sort the friends of 20 pairs!,p2_mth_m18_q5_img.webp,p2_mth_m18_q5_prompt.mp3,1,,,,,,,,🤝 15 and 5,Friend of 20 🤝,🤝 10 and 10,Friend of 20 🤝,🤝 12 and 8,Friend of 20 🤝
+sorting,Number Bonds Friends of 10 and 20,Sort number bond totals!,p2_mth_m18_q6_img.webp,p2_mth_m18_q6_prompt.mp3,1,,,,,,,,🔟 7 + 3,Makes 10 🔟,🔟 6 + 4,Makes 10 🔟,2️⃣0️⃣ 15 + 5,Makes 20 2️⃣0️⃣

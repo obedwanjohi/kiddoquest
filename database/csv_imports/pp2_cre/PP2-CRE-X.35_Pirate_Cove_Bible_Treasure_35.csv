@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Pirate Cove Bible Treasure 35,Which treasure chest holds the greatest treasure: God's Word?,chest_q1.webp,audio_q1.mp3,1,📖,Gold Coin Chest,Empty Chest,,,1,,,,,,,
-speak_repeat,Pirate Cove Bible Treasure 35,Say out loud: GODS WORD IS GREATEST TREASURE!,treas_speak.webp,audio_q2.mp3,1,Gods Word Is Greatest Treasure,,,,,,Gods Word Is Greatest Treasure,,,,,,
-matching,Pirate Cove Bible Treasure 35,Match Bible treasure!,,,1,,,,,,Bible 📖,True Treasure,Faith ✝️,Gold,Love ❤️,Precious,,
+multiple_choice,Pirate Cove Bible Treasure,What is the greatest treasure in the whole world?,p2_cre_m35_q1_img.webp,p2_cre_m35_q1_prompt.mp3,3,🪙 Gold Coins,💎 Shiny Jewels,📖 God's Holy Bible,👑 A Golden Crown,,,,,,,,,
+multiple_choice,Pirate Cove Bible Treasure,What is worth more than all the gold in the sea?,p2_cre_m35_q2_img.webp,p2_cre_m35_q2_prompt.mp3,2,🐚 Sea Shells,✨ Words Of Love And Truth,⚓ Heavy Anchors,🧭 Old Compasses,,,,,,,,,
+multiple_choice,Pirate Cove Bible Treasure,Where did Pirate Leo find the shining Bible?,p2_cre_m35_q3_img.webp,p2_cre_m35_q3_prompt.mp3,4,🏝️ Under A Palm Tree,🌊 Deep In The Sea,🕳️ Inside A Cave,📦 Inside The Treasure Chest,,,,,,,,,
+sorting,Pirate Cove Bible Treasure,Sort the treasures of faith!,p2_cre_m35_q4_img.webp,p2_cre_m35_q4_prompt.mp3,1,,,,,,,,📖 Holy Bible,Greatest Treasure 📖,⚓ Anchor Faith,Holds Steady ⚓,✨ Golden Light,Word Shines ✨
+sorting,Pirate Cove Bible Treasure,Sort the true riches!,p2_cre_m35_q5_img.webp,p2_cre_m35_q5_prompt.mp3,1,,,,,,,,🪙 Gold Coins,Fades Away 🪙,💖 God's Love,True Gold 💖,✝️ Holy Faith,Riches Forever ✝️
+sorting,Pirate Cove Bible Treasure,Sort the treasure hunt joy!,p2_cre_m35_q6_img.webp,p2_cre_m35_q6_prompt.mp3,1,,,,,,,,🗺️ Treasure Map,Leads To Bible 🗺️,🏴‍☠️ Pirate Cove,Found Truth 🏴‍☠️,🎉 Found Bible,Great Joy 🎉

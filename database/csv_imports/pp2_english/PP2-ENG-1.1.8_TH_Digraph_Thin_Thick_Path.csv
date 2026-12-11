@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,TH Digraph Thin Thick Path,Which letters make the /th/ sound as in THUMB?,thumb.webp,audio_q1.mp3,1,TH 👍,SH 🚢,CH 🥔,,,1,,,,,,,
-speak_repeat,TH Digraph Thin Thick Path,Say out loud clearly: TH SAYS THUMB AND THIN!,thumb_speak.webp,audio_q2.mp3,1,Th Says Thumb And Thin,,,,,,Th Says Thumb And Thin,,,,,,
-matching,TH Digraph Thin Thick Path,Match TH words!,,,1,,,,,,THUMB,👍,THIN,🧵,PATH,🛤️,,
+multiple_choice,TH Digraph Thin Thick Path,Which word starts with TH sound: T - H - I - N?,p2_eng_m8_q1_img.webp,p2_eng_m8_q1_prompt.mp3,1,Thin,Shin,Chin,Pin,,,,,,,,,
+multiple_choice,TH Digraph Thin Thick Path,Which word matches a heavy wide book: T - H - I - C - K?,p2_eng_m8_q2_img.webp,p2_eng_m8_q2_prompt.mp3,2,Thin,Thick,Path,Bath,,,,,,,,,
+multiple_choice,TH Digraph Thin Thick Path,Which word ends with TH sound: P - A - T - H?,p2_eng_m8_q3_img.webp,p2_eng_m8_q3_prompt.mp3,3,Thin,Thick,Path,Math,,,,,,,,,
+sorting,TH Digraph Thin Thick Path,Sort letters to spell THIN!,p2_eng_m8_q4_img.webp,p2_eng_m8_q4_prompt.mp3,1,,,,,,,,🔤 TH,Digraph Start 🔤,🔤 I,Middle Vowel 🔤,🔤 N,Ending Consonant 🔤
+sorting,TH Digraph Thin Thick Path,Match TH words to picture clues!,p2_eng_m8_q5_img.webp,p2_eng_m8_q5_prompt.mp3,1,,,,,,,,✏️ Thin,Thin Pencil ✏️,📚 Thick,Thick Book 📚,🛣️ Path,Walking Trail 🛣️
+sorting,TH Digraph Thin Thick Path,Sort TH words by position of TH digraph!,p2_eng_m8_q6_img.webp,p2_eng_m8_q6_prompt.mp3,1,,,,,,,,✏️ Thin,TH at Start ✏️,📚 Thick,TH at Start 📚,🛣️ Path,TH at End 🛣️

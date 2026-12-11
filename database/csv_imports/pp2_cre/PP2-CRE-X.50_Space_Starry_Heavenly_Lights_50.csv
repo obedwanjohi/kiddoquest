@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Space Starry Heavenly Lights 50,Who placed the sun and stars in space?,sun_q1.webp,audio_q1.mp3,1,🙏,Astronauts,Rockets,,,1,,,,,,,
-speak_repeat,Space Starry Heavenly Lights 50,Say out loud: GOD CREATED THE HEAVENS!,heav_speak.webp,audio_q2.mp3,1,God Created The Heavens,,,,,,God Created The Heavens,,,,,,
-matching,Space Starry Heavenly Lights 50,Match heavenly lights!,,,1,,,,,,Sun ☀️,Day,Moon 🌙,Night,Stars ⭐,Sparkle,,
+multiple_choice,Space Starry Heavenly Lights,What great light rules the day?,p2_cre_m50_q1_img.webp,p2_cre_m50_q1_prompt.mp3,1,☀️ The Golden Sun,🌙 The Moon,⭐ The Stars,🌗 A Half Moon,,,,,,,,,
+multiple_choice,Space Starry Heavenly Lights,What lights up the night sky?,p2_cre_m50_q2_img.webp,p2_cre_m50_q2_prompt.mp3,3,☀️ The Sun,💡 A Torch,🌙 The Moon And Stars,🔥 A Fire,,,,,,,,,
+multiple_choice,Space Starry Heavenly Lights,What does the sky display every hour?,p2_cre_m50_q3_img.webp,p2_cre_m50_q3_prompt.mp3,2,😴 Nothing,🎨 God's Glorious Beauty,🎬 Movies,🎲 Cloud Games,,,,,,,,,
+sorting,Space Starry Heavenly Lights,Sort the day and night lights!,p2_cre_m50_q4_img.webp,p2_cre_m50_q4_prompt.mp3,1,,,,,,,,☀️ Golden Sun,Rules Day ☀️,🌙 Silver Moon,Rules Night 🌙,⭐ Twinkling Stars,Rules Night ⭐
+sorting,Space Starry Heavenly Lights,Sort the lights and their makers!,p2_cre_m50_q5_img.webp,p2_cre_m50_q5_prompt.mp3,1,,,,,,,,🌞 Daytime Sun,God Created 🌞,🌃 Night Sky Moon,God Created 🌃,⭐ Twinkling Galaxy,God Created ⭐
+sorting,Space Starry Heavenly Lights,Sort the praise under the heavens!,p2_cre_m50_q6_img.webp,p2_cre_m50_q6_prompt.mp3,1,,,,,,,,👆 Reach Up To Sky,Praise God 👆,✨ Marvel At Lights,Praise God ✨,💖 Give God Thanks,Praise God 💖

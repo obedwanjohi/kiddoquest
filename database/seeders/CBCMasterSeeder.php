@@ -135,41 +135,18 @@ class CBCMasterSeeder extends Seeder
         // 4. TOPICS & LESSONS (100% Synced to Playgroup CSVs)
         // ════════════════════════════════════════════════════════
 
-        // A. MATHEMATICS (20 Playgroup Missions)
+        // A. MATHEMATICS — real, movie-aligned Playgroup missions (mov_pm_m01-m39).
+        // Only missions 1-5 are live for now (matching the movies + images ready so far);
+        // append further topic groups here as more movies/images finish.
         $mathTopics = [
             [
-                'name' => 'Counting Numbers 1 to 3 (Missions 1 to 10)',
+                'name' => 'Same, Different, Sizes & Sorting (Missions 1 to 5)',
                 'lessons' => [
-                    'Safari Apple Counter (1 to 3)',
-                    'Banana Basket Counter (1 to 3)',
-                    'Toy Car Counter (1 to 3)',
-                    'Cute Kitten Counter (1 to 3)',
-                    'Shiny Star Counter (1 to 3)',
-                    'Red Balloon Counter (1 to 3)',
-                    'Flying Bird Counter (1 to 3)',
-                    'Yummy Cake Counter (1 to 3)',
-                    'Farm Animal Counter (1 to 3)',
-                    'Fruit Basket Grand Counter (Trophy 1 to 3)',
-                ],
-            ],
-            [
-                'name' => 'Counting Numbers 1 to 4 (Missions 11 to 15)',
-                'lessons' => [
-                    'School Backpack Counter (1 to 4)',
-                    'Toy Box Counter (1 to 4)',
-                    'Chirping Bird Counter (1 to 4)',
-                    'Zooming Car Counter (1 to 4)',
-                    'Tall Tree Forest Counter (Trophy 1 to 4)',
-                ],
-            ],
-            [
-                'name' => 'Counting Numbers 1 to 5 (Missions 16 to 20)',
-                'lessons' => [
-                    'Yummy Cookie Counter (1 to 5)',
-                    'Deep Forest Counter (1 to 5)',
-                    'Ocean Reef Counter (1 to 5)',
-                    'Jungle Safari Counter (1 to 5)',
-                    'Market Stall Grand Counter (Trophy 1 to 5)',
+                    'Match the Same',
+                    'Find the Different One',
+                    'Big and Small',
+                    'Sort by Color',
+                    'Sort by Size',
                 ],
             ],
         ];

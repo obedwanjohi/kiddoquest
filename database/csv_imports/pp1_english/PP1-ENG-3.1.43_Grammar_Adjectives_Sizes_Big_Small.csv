@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Grammar Adjectives Sizes Big Small,Which word describes the BIG elephant?,ele_q1.webp,audio_q1.mp3,1,BIG 🐘,SMALL,TINY,,,1,,,,,,,
-speak_repeat,Grammar Adjectives Sizes Big Small,Say out loud: BIG ELEPHANT SMALL MOUSE!,size_speak.webp,audio_q2.mp3,1,Big Elephant Small Mouse,,,,,,Big Elephant Small Mouse,,,,,,
-matching,Grammar Adjectives Sizes Big Small,Match size adjectives!,,,1,,,,,,Elephant 🐘,Big,Mouse 🐭,Small,Ant 🐜,Tiny,,
+multiple_choice,Grammar Adjectives Sizes Big Small,"Which size adjective describes an elephant: Big, Run, Chair, Blue?",p1_eng_m43_q1_img.webp,p1_eng_m43_q1_prompt.mp3,1,Big,Run,Chair,Blue,,,,,,,,,
+multiple_choice,Grammar Adjectives Sizes Big Small,Which size adjective describes a tiny ant?,p1_eng_m43_q2_img.webp,p1_eng_m43_q2_prompt.mp3,2,Big,Small,Loud,Fast,,,,,,,,,,
+multiple_choice,Grammar Adjectives Sizes Big Small,Which size adjective describes a high palm tree?,p1_eng_m43_q3_img.webp,p1_eng_m43_q3_prompt.mp3,2,Short,Tall,Cold,Red,,,,,,,,,,
+sorting,Grammar Adjectives Sizes Big Small,Sort size adjectives!,p1_eng_m43_q4_img.webp,p1_eng_m43_q4_prompt.mp3,1,,,,,,,,🐘 BIG,Large Size Adjective 🐘,🐭 SMALL,Little Size Adjective 🐭,🦒 TALL,High Height Adjective 🦒
+sorting,Grammar Adjectives Sizes Big Small,Sort size adjective pairs!,p1_eng_m43_q5_img.webp,p1_eng_m43_q5_prompt.mp3,1,,,,,,,,🐘 BIG ELEPHANT,Size Phrase 🐘,🐭 SMALL MOUSE,Size Phrase 🐭,🦒 TALL GIRAFFE,Size Phrase 🦒
+sorting,Grammar Adjectives Sizes Big Small,Sort adjective types!,p1_eng_m43_q6_img.webp,p1_eng_m43_q6_prompt.mp3,1,,,,,,,,🐘 BIG vs SMALL,Size Adjective 📏,🔴 RED vs BLUE,Color Adjective 🎨,🏃 FAST vs SLOW,Speed Adjective ⚡

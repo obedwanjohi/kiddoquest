@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Gods Creation Safari 46,Who created the earth and dinosaurs long ago?,dino_q1.webp,audio_q1.mp3,1,🙏,Nobody,Robots,,,1,,,,,,,
-speak_repeat,Dinosaur Gods Creation Safari 46,Say out loud: GOD CREATED ALL THINGS!,dino_speak.webp,audio_q2.mp3,1,God Created All Things,,,,,,God Created All Things,,,,,,
-matching,Dinosaur Gods Creation Safari 46,Match dino creation!,,,1,,,,,,Earth 🌍,Gods World,Dinos 🦕,Gods Creatures,Sky ☁️,Gods Heavens,,
+multiple_choice,Dinosaur God's Creation Safari,Who created all things?,p1_cre_m46_q1_img.webp,p1_cre_m46_q1_prompt.mp3,1,🙏 God,🤖 Robot,🌋 Volcano,🚀 Rocket,,,,,,,,,
+multiple_choice,Dinosaur God's Creation Safari,What did God form long ago?,p1_cre_m46_q2_img.webp,p1_cre_m46_q2_prompt.mp3,2,🍕 Pizza Shops,⛰️ Mountains Skies And Dinosaurs,🚗 Cars,📱 Phones,,,,,,,,,
+multiple_choice,Dinosaur God's Creation Safari,What does all creation declare?,p1_cre_m46_q3_img.webp,p1_cre_m46_q3_prompt.mp3,3,😴 Nothing,🌧️ Weather,🙏 God's Glory And Power,🍪 Cookies,,,,,,,,,
+sorting,Dinosaur God's Creation Safari,Sort what God made!,p1_cre_m46_q4_img.webp,p1_cre_m46_q4_prompt.mp3,1,,,,,,,,⛰️ Massive Mountains,God Made 🌍,🦕 Majestic Dinosaurs,God Made 🌍,🤖 Robots,People Made
+sorting,Dinosaur God's Creation Safari,Sort the ancient nature!,p1_cre_m46_q5_img.webp,p1_cre_m46_q5_prompt.mp3,1,,,,,,,,☁️ Clear Skies,God's Creation 🌴,🌿 Lush Plants,God's Creation 🌴,🧱 Brick Walls,People Made
+sorting,Dinosaur God's Creation Safari,Sort the praise responses!,p1_cre_m46_q6_img.webp,p1_cre_m46_q6_prompt.mp3,1,,,,,,,,🙌 Hands Held High,Praise God 🙏,🦕 Stomp And Roar Joyfully,Praise God 🙏,😠 Complaining,Not Praise

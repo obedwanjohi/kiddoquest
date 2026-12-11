@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter K Phonics Safari,Which picture starts with the /k/ sound?,kite_q1.webp,audio_q1.mp3,1,🪁,Lion 🦁,Monkey 🐒,,,1,,,,,,,
-multiple_choice,Letter K Phonics Safari,Tap the uppercase letter K!,letterK.webp,audio_q2.mp3,1,K,J,L,,,1,,,,,,,
-speak_repeat,Letter K Phonics Safari,Say out loud clearly: /k/ /k/ KITE!,kite_speak.webp,audio_q3.mp3,1,/k/ /k/ Kite,,,,,,/k/ /k/ Kite,,,,,,
-matching,Letter K Phonics Safari,Match Uppercase K to Lowercase k!,,,1,,,,,,K,k,J,j,L,l,,
+multiple_choice,Letter K Phonics Safari,Which word starts with the /k/ sound like in Kite?,p1_eng_m11_q1_img.webp,p1_eng_m11_q1_prompt.mp3,2,Jam,Kite,Lion,Monkey,,,,,,,,,,
+multiple_choice,Letter K Phonics Safari,Which uppercase letter is K?,p1_eng_m11_q2_img.webp,p1_eng_m11_q2_prompt.mp3,3,I,J,K,L,,,,,,,,,,
+multiple_choice,Letter K Phonics Safari,Which hopping pouch animal starts with letter K?,p1_eng_m11_q3_img.webp,p1_eng_m11_q3_prompt.mp3,2,Jaguar,Kangaroo,Lion,Monkey,,,,,,,,,,
+sorting,Letter K Phonics Safari,Sort letter K words and non-K words!,p1_eng_m11_q4_img.webp,p1_eng_m11_q4_prompt.mp3,1,,,,,,,,🪁 Flying Kite,Letter K Word 🄺,🦘 Kangaroo,Letter K Word 🄺,🍓 Jam Jar,Letter J Word 🄹
+sorting,Letter K Phonics Safari,Sort uppercase K and lowercase k!,p1_eng_m11_q5_img.webp,p1_eng_m11_q5_prompt.mp3,1,,,,,,,,🄺 Capital K,Uppercase 🄺,ⓚ Small k,Lowercase ⓚ,🄹 Capital J,Letter J 🄹
+sorting,Letter K Phonics Safari,Sort K phonics objects!,p1_eng_m11_q6_img.webp,p1_eng_m11_q6_prompt.mp3,1,,,,,,,,🔑 Key,K Sound 🔑,👑 King,K Sound 👑,🐶 Dog,D Sound 🐶

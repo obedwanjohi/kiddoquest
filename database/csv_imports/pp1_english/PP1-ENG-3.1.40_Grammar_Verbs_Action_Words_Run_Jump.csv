@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Grammar Verbs Action Words Run Jump,Which picture shows the action RUNNING fast?,run_q1.webp,audio_q1.mp3,1,Running 🏃,Sleeping 😴,Sitting 🪑,,,1,,,,,,,
-speak_repeat,Grammar Verbs Action Words Run Jump,Say out loud: RUN AND JUMP!,run_speak.webp,audio_q2.mp3,1,Run and Jump,,,,,,Run and Jump,,,,,,
-matching,Grammar Verbs Action Words Run Jump,Match action verbs!,,,1,,,,,,Run 🏃,Fast,Jump 🤾,High,Clap 👏,Hands,,
+multiple_choice,Grammar Verbs Action Words Run Jump,"Which word is an action verb: Run, Chair, Red, Apple?",p1_eng_m40_q1_img.webp,p1_eng_m40_q1_prompt.mp3,1,Run,Chair,Red,Apple,,,,,,,,,
+multiple_choice,Grammar Verbs Action Words Run Jump,Which verb describes leaping off the ground with both feet?,p1_eng_m40_q2_img.webp,p1_eng_m40_q2_prompt.mp3,2,Sleep,Jump,Sit,Read,,,,,,,,,,
+multiple_choice,Grammar Verbs Action Words Run Jump,Which verb describes moving fast on two legs?,p1_eng_m40_q3_img.webp,p1_eng_m40_q3_prompt.mp3,2,Walk,Run,Sit,Sleep,,,,,,,,,,
+sorting,Grammar Verbs Action Words Run Jump,Sort action verbs and naming nouns!,p1_eng_m40_q4_img.webp,p1_eng_m40_q4_prompt.mp3,1,,,,,,,,🏃 RUN,Action Verb ⚡,🤾 JUMP,Action Verb ⚡,📚 BOOK,Naming Noun 📖
+sorting,Grammar Verbs Action Words Run Jump,Sort movement verbs!,p1_eng_m40_q5_img.webp,p1_eng_m40_q5_prompt.mp3,1,,,,,,,,🏃 RUN,Fast Leg Action 🏃,🤾 JUMP,Upward Leap Action 🤾,🚶 WALK,Gentle Stroll Action 🚶
+sorting,Grammar Verbs Action Words Run Jump,Sort active verb motions!,p1_eng_m40_q6_img.webp,p1_eng_m40_q6_prompt.mp3,1,,,,,,,,🏊 SWIM,Water Action 🏊,💃 DANCE,Rhythm Action 💃,🚴 RIDE,Bike Action 🚴

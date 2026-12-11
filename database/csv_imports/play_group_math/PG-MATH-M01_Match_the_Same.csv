@@ -1,0 +1,5 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Match the Same,Which two look exactly the SAME?,pgm2_q1_m1.webp,pgm2_q1_m1.mp3,1,Two red balls,A ball and a shoe,A cup and a car,,,,,,,,,,
+multiple_choice,Match the Same,The two yellow socks are…,pgm2_q2_m1.webp,pgm2_q2_m1.mp3,2,Different,The same,Broken,,,,,,,,,,
+matching,Match the Same,Match the same!,pgm2_q3_m1.webp,pgm2_q3_m1.mp3,1,,,,,,,,obj_red_ball.webp,obj_red_ball_twin.webp,obj_blue_sock.webp,obj_blue_sock_twin.webp,,
+matching,Match the Same,Match the pairs!,pgm2_q4_m1.webp,pgm2_q4_m1.mp3,1,,,,,,,,obj_yellow_sock.webp,obj_yellow_sock_twin.webp,obj_green_cup.webp,obj_green_cup_twin.webp,,

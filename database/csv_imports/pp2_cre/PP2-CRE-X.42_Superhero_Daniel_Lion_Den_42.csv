@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Superhero Daniel Lion Den 42,Why were the wild lions gentle with Daniel overnight?,lion_q1.webp,audio_q1.mp3,1,👼,They were asleep,They were toys,,,1,,,,,,,
-speak_repeat,Superhero Daniel Lion Den 42,Say out loud: GOD IS MY PROTECTOR!,prot_speak.webp,audio_q2.mp3,1,God Is My Protector,,,,,,God Is My Protector,,,,,,
-matching,Superhero Daniel Lion Den 42,Match Daniel miracle!,,,1,,,,,,Daniel 🧔,Trusts God,Angel 👼,Shuts Lions Mouths,King 👑,Honored God,,
+multiple_choice,Superhero Daniel Lion Den,Who did Daniel trust above all earthly kings?,p2_cre_m42_q1_img.webp,p2_cre_m42_q1_prompt.mp3,3,💰 Shiny Gold,🐉 Storybook Dragons,🙏 God,🎪 Circus Clowns,,,,,,,,,
+multiple_choice,Superhero Daniel Lion Den,Who did God send to shut the lions' mouths?,p2_cre_m42_q2_img.webp,p2_cre_m42_q2_prompt.mp3,2,👑 King Darius,👼 His Superhero Angel,🦁 A Friendly Cub,⚔️ A Soldier Army,,,,,,,,,
+multiple_choice,Superhero Daniel Lion Den,What can we bravely say because God keeps us safe?,p2_cre_m42_q3_img.webp,p2_cre_m42_q3_prompt.mp3,4,😱 I Am Afraid,😴 I Am Sleepy,🍕 I Am Hungry,🛡️ God Is My Protector,,,,,,,,,
+sorting,Superhero Daniel Lion Den,Sort Daniel's night in the den!,p2_cre_m42_q4_img.webp,p2_cre_m42_q4_prompt.mp3,1,,,,,,,,🧔 Daniel Trusts God,Unshaken Faith 🧔,🦁 Lions All Around,Quiet Beasts 🦁,👼 Angel Rescuer,Divine Shield 👼
+sorting,Superhero Daniel Lion Den,Sort the king's worried night!,p2_cre_m42_q5_img.webp,p2_cre_m42_q5_prompt.mp3,1,,,,,,,,👑 King Darius,Worries Night 👑,🌙 Night In Den,Protection 🌙,🌅 Morning Joy,Daniel Unharmed 🌅
+sorting,Superhero Daniel Lion Den,Sort God's great rescue!,p2_cre_m42_q6_img.webp,p2_cre_m42_q6_prompt.mp3,1,,,,,,,,🙏 Praying Bravely,Faith Routine 🙏,🕊️ Angel Guard,Mouths Closed 🕊️,😊 Glory To God,Divine Praise 😊

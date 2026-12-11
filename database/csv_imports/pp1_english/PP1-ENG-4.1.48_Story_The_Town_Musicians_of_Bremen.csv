@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Story The Town Musicians of Bremen,Which animal stood at the bottom of the music tower?,donkey_q1.webp,audio_q1.mp3,1,Donkey 🫏,Dog 🐶,Cat 🐱,,,1,,,,,,,
-speak_repeat,Story The Town Musicians of Bremen,Say out loud: MUSIC MAKERS!,music_speak.webp,audio_q2.mp3,1,Music Makers,,,,,,Music Makers,,,,,,
-matching,Story The Town Musicians of Bremen,Match musician animals!,,,1,,,,,,Donkey 🫏,Hee-Haw,Dog 🐶,Woof,Cat 🐱,Meow,,
+multiple_choice,Story The Town Musicians of Bremen,How many animals made up the Town Musicians of Bremen?,p1_eng_m48_q1_img.webp,p1_eng_m48_q1_prompt.mp3,3,2,3,4,5,,,,,,,,,,
+multiple_choice,Story The Town Musicians of Bremen,Which animal stood at the BOTTOM of the animal tower?,p1_eng_m48_q2_img.webp,p1_eng_m48_q2_prompt.mp3,1,Donkey,Dog,Cat,Rooster,,,,,,,,,,
+multiple_choice,Story The Town Musicians of Bremen,How did the 4 animals scare away the robbers from the cottage?,p1_eng_m48_q3_img.webp,p1_eng_m48_q3_prompt.mp3,1,By making loud musical noises together,By barking soft,By running away,By sleeping,,,,,,,,,,
+sorting,Story The Town Musicians of Bremen,Sort the 4 musician animals from bottom to top!,p1_eng_m48_q4_img.webp,p1_eng_m48_q4_prompt.mp3,1,,,,,,,,🫏 Donkey,Bottom Base 🫏,🐕 Dog,Middle Second 🐕,🐓 Rooster,Top Peak 🐓
+sorting,Story The Town Musicians of Bremen,Sort town musician roles!,p1_eng_m48_q5_img.webp,p1_eng_m48_q5_prompt.mp3,1,,,,,,,,🫏 Donkey Bray,Bass Music 🫏,🐕 Dog Bark,Middle Rhythm 🐕,🐓 Rooster Crow,High Soprano 🐓
+sorting,Story The Town Musicians of Bremen,Sort Bremen story locations!,p1_eng_m48_q6_img.webp,p1_eng_m48_q6_prompt.mp3,1,,,,,,,,🛣️ Road to Bremen,Journey Path 🛣️,🛖 Robbers' Cottage,Cozy Home 🛖,🌳 Forest Tree,Night Rest Spot 🌳

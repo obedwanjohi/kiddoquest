@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Shape Quantity Match Master,Count the yellow circle blocks! How many circles?,pg_mth_m42_q1_img.webp,pg_mth_m42_q1_prompt.mp3,2,4,5,6,7,,,,,,,,,,
+multiple_choice,Shape Quantity Match Master,Count the blue square blocks! How many squares?,pg_mth_m42_q2_img.webp,pg_mth_m42_q2_prompt.mp3,4,5,6,7,8,,,,,,,,,,
+multiple_choice,Shape Quantity Match Master,Count all the shape blocks in the studio! How many blocks?,pg_mth_m42_q3_img.webp,pg_mth_m42_q3_prompt.mp3,4,7,8,9,10,,,,,,,,,,
+sorting,Shape Quantity Match Master,Match the shape group to its number card!,pg_mth_m42_q4_img.webp,pg_mth_m42_q4_prompt.mp3,1,,,,,,,,🟡 5 Circles,5️⃣ Number 5,🟦 8 Squares,8️⃣ Number 8,🧱 10 Shape Blocks,🔟 Number 10
+sorting,Shape Quantity Match Master,Match the shape to what makes it special!,pg_mth_m42_q5_img.webp,pg_mth_m42_q5_prompt.mp3,1,,,,,,,,⭕ Circle,Perfectly Round,⬛ Square,4 Equal Sides,🔺 Triangle,3 Pointy Corners
+sorting,Shape Quantity Match Master,Count the shapes and match them to the digit!,pg_mth_m42_q6_img.webp,pg_mth_m42_q6_prompt.mp3,1,,,,,,,,🟡🟡🟡🟡🟡,5️⃣,🟦🟦🟦🟦🟦🟦🟦🟦,8️⃣,🔺🔺🔺🔺🔺🔺🔺🔺🔺🔺,🔟

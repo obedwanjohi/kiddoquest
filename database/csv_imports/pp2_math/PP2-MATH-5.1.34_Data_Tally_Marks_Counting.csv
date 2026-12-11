@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Data Tally Marks Counting,How many items are represented by 1 bundle of 5 tally marks (卌)?,tally_q1.webp,audio_q1.mp3,1,5,4,6,,,1,,,,,,,
-speak_repeat,Data Tally Marks Counting,Say out loud clearly: FIVE TALLY MARKS MAKE ONE BUNDLE!,tally_speak.webp,audio_q2.mp3,1,Five Tally Marks Make One Bundle,,,,,,Five Tally Marks Make One Bundle,,,,,,
-matching,Data Tally Marks Counting,Match tally marks!,,,1,,,,,,卌,5 Marks,卌 卌,10,卌 卌 卌,15,,
+multiple_choice,Data Tally Marks Counting,A bundle of 4 vertical lines with 1 diagonal line represents what number?,p2_mth_m34_q1_img.webp,p2_mth_m34_q1_prompt.mp3,2,4,5,6,10,,,,,,,,,
+multiple_choice,Data Tally Marks Counting,How many tally marks are in two full bundles (5 + 5)?,p2_mth_m34_q2_img.webp,p2_mth_m34_q2_prompt.mp3,4,8,9,12,10,,,,,,,,,
+multiple_choice,Data Tally Marks Counting,What number do 3 vertical tally marks represent?,p2_mth_m34_q3_img.webp,p2_mth_m34_q3_prompt.mp3,1,3,4,5,2,,,,,,,,,
+sorting,Data Tally Marks Counting,Sort tally mark bundles to their numbers!,p2_mth_m34_q4_img.webp,p2_mth_m34_q4_prompt.mp3,1,,,,,,,,III 3 Lines,Count 3 III,IIII 4 Lines,Count 4 IIII,卌 1 Bundle,Count 5 卌
+sorting,Data Tally Marks Counting,Sort tally mark counting steps!,p2_mth_m34_q5_img.webp,p2_mth_m34_q5_prompt.mp3,1,,,,,,,,1️⃣ Draw 4 Vertical,Four Lines 1️⃣,2️⃣ Draw 1 Slash,Bundle Of 5 2️⃣,✅ Skip Count 5s,Total Count ✅
+sorting,Data Tally Marks Counting,Sort tally counts from smallest to largest!,p2_mth_m34_q6_img.webp,p2_mth_m34_q6_prompt.mp3,1,,,,,,,,III 3 Tallies,Count 3 III,卌 5 Tallies,Count 5 卌,卌 卌 10 Tallies,Count 10 卌

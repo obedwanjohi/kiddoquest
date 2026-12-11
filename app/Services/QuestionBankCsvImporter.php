@@ -118,6 +118,10 @@ class QuestionBankCsvImporter
                     $qTypeSlug = 'multiple_choice';
                 } elseif ($qTypeSlug === 'pattern') {
                     $qTypeSlug = 'complete_pattern';
+                } elseif ($qTypeSlug === 'sorting') {
+                    // CSV authors use "sorting" for pair_N_left/right exercises (sort into bins,
+                    // match by size, etc.) — structurally identical to "matching" rows.
+                    $qTypeSlug = 'matching';
                 }
 
                 $quizType = $quizTypes->get($qTypeSlug) ?? $quizTypes->first();

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Safari Animal Digraphs Showdown 33,Which safari bird starts with CH: CHICK or LION?,chick_q1.webp,audio_q1.mp3,1,CHICK 🐤,LION,ZEBRA,,,1,,,,,,,
-speak_repeat,Safari Animal Digraphs Showdown 33,Say out loud: CHICK SAYS CHEEP CHEEP!,chick_speak.webp,audio_q2.mp3,1,Chick Says Cheep Cheep,,,,,,Chick Says Cheep Cheep,,,,,,
-matching,Safari Animal Digraphs Showdown 33,Match safari digraphs!,,,1,,,,,,CHICK,🐤,SHIP,🚢,THUMB,👍,,
+multiple_choice,Safari Animal Digraphs Showdown,Which safari word has the SH digraph: F - I - S - H?,p2_eng_m33_q1_img.webp,p2_eng_m33_q1_prompt.mp3,1,Fish,Chip,Thin,Path,,,,,,,,,
+multiple_choice,Safari Animal Digraphs Showdown,Which safari bird word has the CH digraph: C - H - I - C - K?,p2_eng_m33_q2_img.webp,p2_eng_m33_q2_prompt.mp3,2,Fish,Chick,Thin,Shop,,,,,,,,,
+multiple_choice,Safari Animal Digraphs Showdown,Which safari word has the TH digraph: T - H - O - R - N?,p2_eng_m33_q3_img.webp,p2_eng_m33_q3_prompt.mp3,3,Fish,Chick,Thorn,Ship,,,,,,,,,
+sorting,Safari Animal Digraphs Showdown,Sort safari letters to spell CHICK!,p2_eng_m33_q4_img.webp,p2_eng_m33_q4_prompt.mp3,1,,,,,,,,🐥 CH,Digraph Start 🐥,🐥 I,Vowel 🐥,🐥 CK,Digraph End 🐥
+sorting,Safari Animal Digraphs Showdown,Match safari items to their digraph team!,p2_eng_m33_q5_img.webp,p2_eng_m33_q5_prompt.mp3,1,,,,,,,,🐟 Safari River Fish,SH Team 🐟,🐥 Safari Bush Chick,CH Team 🐥,🌵 Acacia Bush Thorn,TH Team 🌵
+sorting,Safari Animal Digraphs Showdown,Sort safari digraphs alphabetically!,p2_eng_m33_q6_img.webp,p2_eng_m33_q6_prompt.mp3,1,,,,,,,,🐥 CH Digraph,First (CH) 🐥,🐟 SH Digraph,Second (SH) 🐟,🌵 TH Digraph,Third (TH) 🌵

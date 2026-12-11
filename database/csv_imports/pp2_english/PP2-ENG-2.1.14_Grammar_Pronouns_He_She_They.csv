@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Grammar Pronouns He She They,"Which pronoun replaces ""The Girl"" in a sentence?",she.webp,audio_q1.mp3,1,SHE 👧,HE 👦,IT 📦,,,1,,,,,,,
-speak_repeat,Grammar Pronouns He She They,Say out loud clearly: SHE IS A GIRL HE IS A BOY!,pro_speak.webp,audio_q2.mp3,1,She Is A Girl He Is A Boy,,,,,,She Is A Girl He Is A Boy,,,,,,
-matching,Grammar Pronouns He She They,Match pronouns!,,,1,,,,,,Girl 👧,SHE,Boy 👦,HE,Kids 👧👦,THEY,,
+multiple_choice,Grammar Pronouns He She They,Which pronoun replaces "a boy named Juma"?,p2_eng_m14_q1_img.webp,p2_eng_m14_q1_prompt.mp3,1,He,She,They,It,,,,,,,,,
+multiple_choice,Grammar Pronouns He She They,Which pronoun replaces "a girl named Asha"?,p2_eng_m14_q2_img.webp,p2_eng_m14_q2_prompt.mp3,2,He,She,They,It,,,,,,,,,
+multiple_choice,Grammar Pronouns He She They,Which pronoun replaces "a group of children playing together"?,p2_eng_m14_q3_img.webp,p2_eng_m14_q3_prompt.mp3,3,He,She,They,Him,,,,,,,,,
+sorting,Grammar Pronouns He She They,Match people to correct pronouns!,p2_eng_m14_q4_img.webp,p2_eng_m14_q4_prompt.mp3,1,,,,,,,,👦 Boy (Juma),He 👦,👧 Girl (Asha),She 👧,🧑‍🤝‍🧑 Children Group,They 🧑‍🤝‍🧑
+sorting,Grammar Pronouns He She They,Sort pronouns to complete example sentences!,p2_eng_m14_q5_img.webp,p2_eng_m14_q5_prompt.mp3,1,,,,,,,,🏃 He,He runs fast 🏃,🎨 She,She paints 🎨,⚽ They,They play soccer ⚽
+sorting,Grammar Pronouns He She They,Sort pronouns by group count (One vs Many)!,p2_eng_m14_q6_img.webp,p2_eng_m14_q6_prompt.mp3,1,,,,,,,,👦 HE,Single Boy (1) 👦,👧 SHE,Single Girl (1) 👧,🧑‍🤝‍🧑 THEY,Group (More than 1) 🧑‍🤝‍🧑

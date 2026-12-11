@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Addition Word Story Problems Sum 10,Leo has 4 bananas. Mommy gives him 3 more. How many bananas does Leo have?,story_q1.webp,audio_q1.mp3,1,7,6,8,,,1,,,,,,,
-speak_repeat,Addition Word Story Problems Sum 10,Say out loud: FOUR PLUS THREE IS SEVEN!,story_speak.webp,audio_q2.mp3,1,Four Plus Three Is Seven,,,,,,Four Plus Three Is Seven,,,,,,
-matching,Addition Word Story Problems Sum 10,Match story math!,,,1,,,,,,ops,4 + 3,7,5,7,6,9,
+multiple_choice,Addition Word Story Problems Sum 10,Juma has 4 toy cars. His sister gives him 4 more toy cars. How many toy cars does Juma have altogether?,p1_mth_m15_q1_img.webp,p1_mth_m15_q1_prompt.mp3,3,6,7,8,9,,,,,,,,,,
+multiple_choice,Addition Word Story Problems Sum 10,Amani found 6 seashells on the beach. She found 3 more. How many seashells in total?,p1_mth_m15_q2_img.webp,p1_mth_m15_q2_prompt.mp3,3,7,8,9,10,,,,,,,,,,
+multiple_choice,Addition Word Story Problems Sum 10,2 frogs were sitting on a log. 8 more frogs hopped over. How many frogs on the log now?,p1_mth_m15_q3_img.webp,p1_mth_m15_q3_prompt.mp3,3,8,9,10,11,,,,,,,,,,
+sorting,Addition Word Story Problems Sum 10,Sort story problem equations!,p1_mth_m15_q4_img.webp,p1_mth_m15_q4_prompt.mp3,1,,,,,,,,🏎️ Juma (4+4),Total 8 Cars 🏎️,🐚 Amani (6+3),Total 9 Shells 🐚,🐸 Frogs (2+8),Total 10 Frogs 🐸
+sorting,Addition Word Story Problems Sum 10,Sort story problem answer values!,p1_mth_m15_q5_img.webp,p1_mth_m15_q5_prompt.mp3,1,,,,,,,,8️⃣ Eight,4 Cars + 4 Cars 🏎️,9️⃣ Nine,6 Shells + 3 Shells 🐚,🔟 Ten,2 Frogs + 8 Frogs 🐸
+sorting,Addition Word Story Problems Sum 10,Sort story items!,p1_mth_m15_q6_img.webp,p1_mth_m15_q6_prompt.mp3,1,,,,,,,,🏎️ Toy Cars,Juma's Toys 🏎️,🐚 Seashells,Amani's Shells 🐚,🐸 Pond Frogs,Hopping Frogs 🐸

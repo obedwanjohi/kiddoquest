@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Circus Clown Consonant Blends 47,Which blend starts SPOON in circus trick: SP or ST?,spoon_q1.webp,audio_q1.mp3,1,SP 🥄,ST ⭐,SK 🛷,,,1,,,,,,,
-speak_repeat,Circus Clown Consonant Blends 47,Say out loud: SP SAYS SPOON!,spoon_speak.webp,audio_q2.mp3,1,Sp Says Spoon,,,,,,Sp Says Spoon,,,,,,
-matching,Circus Clown Consonant Blends 47,Match circus blends!,,,1,,,,,,SPOON,🥄,STAR,⭐,SKATE,🛷,,
+multiple_choice,Circus Clown Consonant Blends 47,Which circus word starts with ST blend: S - T - A - R?,p2_eng_m47_q1_img.webp,p2_eng_m47_q1_prompt.mp3,1,Star,Spin,Skip,Sun,,,,,,,,,
+multiple_choice,Circus Clown Consonant Blends 47,Which circus word starts with SP blend: S - P - I - N?,p2_eng_m47_q2_img.webp,p2_eng_m47_q2_prompt.mp3,2,Star,Spin,Skip,Stop,,,,,,,,,
+multiple_choice,Circus Clown Consonant Blends 47,Which circus word starts with SK blend: S - K - I - P?,p2_eng_m47_q3_img.webp,p2_eng_m47_q3_prompt.mp3,3,Star,Spin,Skip,Step,,,,,,,,,
+sorting,Circus Clown Consonant Blends 47,Sort circus juggling pins to spell SPIN!,p2_eng_m47_q4_img.webp,p2_eng_m47_q4_prompt.mp3,1,,,,,,,,🤡 SP,Blend Start 🤡,🤡 I,Vowel 🤡,🤡 N,Consonant End 🤡
+sorting,Circus Clown Consonant Blends 47,Match circus acts to blend words!,p2_eng_m47_q5_img.webp,p2_eng_m47_q5_prompt.mp3,1,,,,,,,,⭐ Circus Star,Star ⭐,🌀 Spinning Wheel,Spin 🌀,🦘 Skipping Clown,Skip 🦘
+sorting,Circus Clown Consonant Blends 47,"Sort circus blend words by type (ST, SP, SK)!",p2_eng_m47_q6_img.webp,p2_eng_m47_q6_prompt.mp3,1,,,,,,,,⭐ Star,ST Blend ⭐,🌀 Spin,SP Blend 🌀,🦘 Skip,SK Blend 🦘

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Subtraction Take Away Sums to 20,18 Dino Eggs - 5 Dino Eggs = ?,dino_q1.webp,audio_q1.mp3,1,13,12,14,,,1,,,,,,,
-speak_repeat,Subtraction Take Away Sums to 20,Say out loud clearly: EIGHTEEN MINUS FIVE IS THIRTEEN!,dino_speak.webp,audio_q2.mp3,1,Eighteen Minus Five Is Thirteen,,,,,,Eighteen Minus Five Is Thirteen,,,,,,
-matching,Subtraction Take Away Sums to 20,Match 20-subtraction!,,,1,,,,,,18 - 5,13,20,10,15,10,,
+multiple_choice,Subtraction Take Away Sums to 20,What is 18 - 5 = ?,p2_mth_m15_q1_img.webp,p2_mth_m15_q1_prompt.mp3,3,12,14,13,11,,,,,,,,,
+multiple_choice,Subtraction Take Away Sums to 20,What is 20 - 10 = ?,p2_mth_m15_q2_img.webp,p2_mth_m15_q2_prompt.mp3,4,9,11,12,10,,,,,,,,,
+multiple_choice,Subtraction Take Away Sums to 20,18 dino eggs and 5 hatch away leaves...?,p2_mth_m15_q3_img.webp,p2_mth_m15_q3_prompt.mp3,2,12 Eggs,13 Eggs,14 Eggs,11 Eggs,,,,,,,,,
+sorting,Subtraction Take Away Sums to 20,Sort subtractions to 20 by answer!,p2_mth_m15_q4_img.webp,p2_mth_m15_q4_prompt.mp3,1,,,,,,,,🥚 18 - 5,Left 13 🥚,🥚 20 - 10,Left 10 🥚,🥚 15 - 5,Left 10 🥚
+sorting,Subtraction Take Away Sums to 20,Sort subtraction to 20 steps!,p2_mth_m15_q5_img.webp,p2_mth_m15_q5_prompt.mp3,1,,,,,,,,1️⃣ Start Group,18 Dino Eggs 1️⃣,2️⃣ Hatch Away,5 Hatch Away 2️⃣,✅ Remain In Nest,13 Remain ✅
+sorting,Subtraction Take Away Sums to 20,Sort subtractions by answer size!,p2_mth_m15_q6_img.webp,p2_mth_m15_q6_prompt.mp3,1,,,,,,,,➖ 20 - 10,Answer 10 ➖,➖ 16 - 4,Answer 12 ➖,➖ 18 - 5,Answer 13 ➖

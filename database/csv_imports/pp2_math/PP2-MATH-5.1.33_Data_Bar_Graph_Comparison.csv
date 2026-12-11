@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Data Bar Graph Comparison,Which bar on the graph is TALLEST?,bar_q1.webp,audio_q1.mp3,1,📊,Red Bar (10 Votes),Green Bar (5 Votes),,,1,,,,,,,
-speak_repeat,Data Bar Graph Comparison,Say out loud clearly: BLUE BAR HAS THE MOST VOTES!,bar_speak.webp,audio_q2.mp3,1,Blue Bar Has The Most Votes,,,,,,Blue Bar Has The Most Votes,,,,,,
-matching,Data Bar Graph Comparison,Match bar chart!,,,1,,,,,,Tall Bar 📊,Most Votes,📊,Fewest Votes,📊,Middle,,
+multiple_choice,Data Bar Graph Comparison,"In the fruit graph: 5 Apples, 3 Bananas, 8 Oranges. Which fruit has the MOST?",p2_mth_m33_q1_img.webp,p2_mth_m33_q1_prompt.mp3,3,Apples,Bananas,Oranges,Grapes,,,,,,,,,
+multiple_choice,Data Bar Graph Comparison,"In the fruit graph: 5 Apples, 3 Bananas, 8 Oranges. Which fruit has the LEAST?",p2_mth_m33_q2_img.webp,p2_mth_m33_q2_prompt.mp3,2,Apples,Bananas,Oranges,Pineapples,,,,,,,,,
+multiple_choice,Data Bar Graph Comparison,What visual tool shows data using tall rectangular bars?,p2_mth_m33_q3_img.webp,p2_mth_m33_q3_prompt.mp3,1,Bar Graph,Clock,Pie Chart,Ruler,,,,,,,,,
+sorting,Data Bar Graph Comparison,Sort fruit bar graph bars from shortest to tallest!,p2_mth_m33_q4_img.webp,p2_mth_m33_q4_prompt.mp3,1,,,,,,,,🍌 3 Bananas,Shortest Bar 🍌,🍎 5 Apples,Middle Bar 🍎,🍊 8 Oranges,Tallest Bar 🍊
+sorting,Data Bar Graph Comparison,Sort bar graph reading steps!,p2_mth_m33_q5_img.webp,p2_mth_m33_q5_prompt.mp3,1,,,,,,,,1️⃣ Look At Labels,Identify Items 1️⃣,2️⃣ Check Bar Height,Read Numbers 2️⃣,✅ Compare Counts,Find Most or Least ✅
+sorting,Data Bar Graph Comparison,Sort bar graph counts!,p2_mth_m33_q6_img.webp,p2_mth_m33_q6_prompt.mp3,1,,,,,,,,🍌 3 Bananas,Count 3 🍌,🍎 5 Apples,Count 5 🍎,🍊 8 Oranges,Count 8 🍊

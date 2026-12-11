@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Grammar Master Grand Master,Tap the GOLDEN GRAMMAR TROPHY for mastering Nouns & Verbs!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Grammar Master Grand Master,Say out loud: I KNOW MY GRAMMAR!,gram_speak.webp,audio_q2.mp3,1,I Know My Grammar,,,,,,I Know My Grammar,,,,,,
-matching,Grammar Master Grand Master,Match grammar summary!,,,1,,,,,,Noun,Naming Word,Verb,Action Word,Adjective,Describing Word,,
+multiple_choice,Grammar Master Grand Master,"What part of speech names a person, place, or thing?",p1_eng_m45_q1_img.webp,p1_eng_m45_q1_prompt.mp3,1,Noun,Verb,Adjective,Preposition,,,,,,,,,
+multiple_choice,Grammar Master Grand Master,What part of speech shows an action like RUN or JUMP?,p1_eng_m45_q2_img.webp,p1_eng_m45_q2_prompt.mp3,2,Noun,Verb,Adjective,Preposition,,,,,,,,,,
+multiple_choice,Grammar Master Grand Master,What part of speech describes a noun like RED or BIG?,p1_eng_m45_q3_img.webp,p1_eng_m45_q3_prompt.mp3,3,Noun,Verb,Adjective,Preposition,,,,,,,,,,
+sorting,Grammar Master Grand Master,Sort parts of speech!,p1_eng_m45_q4_img.webp,p1_eng_m45_q4_prompt.mp3,1,,,,,,,,🧑‍🏫 TEACHER & 🏫 SCHOOL,Noun (Naming) 👤,🏃 RUN & 🎤 SING,Verb (Action) ⚡,🔴 RED & 🐘 BIG,Adjective (Describing) 🎨
+sorting,Grammar Master Grand Master,Sort grammar categories!,p1_eng_m45_q5_img.webp,p1_eng_m45_q5_prompt.mp3,1,,,,,,,,👤 NOUN,Naming Word 👤,⚡ VERB,Action Word ⚡,🎨 ADJECTIVE,Describing Word 🎨
+sorting,Grammar Master Grand Master,Sort master grammar examples!,p1_eng_m45_q6_img.webp,p1_eng_m45_q6_prompt.mp3,1,,,,,,,,🐱 CAT,Noun Naming 🐱,🤾 JUMP,Verb Action 🤾,🔥 HOT,Opposite Adjective 🔥

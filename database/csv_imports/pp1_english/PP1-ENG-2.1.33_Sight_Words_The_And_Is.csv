@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Sight Words The And Is,Tap the sight word THE!,the_q1.webp,audio_q1.mp3,1,THE,AND,IS,,,1,,,,,,,
-speak_repeat,Sight Words The And Is,Say out loud clearly: THE CAT AND THE DOG!,sight_speak.webp,audio_q2.mp3,1,The Cat and The Dog,,,,,,The Cat and The Dog,,,,,,
-matching,Sight Words The And Is,Match sight words!,,,1,,,,,,THE,The,AND,And,IS,Is,,
+multiple_choice,Sight Words The And Is,Which sight word completes the sentence: "__ cat is sleeping"?,p1_eng_m33_q1_img.webp,p1_eng_m33_q1_prompt.mp3,1,The,And,Is,In,,,,,,,,,,
+multiple_choice,Sight Words The And Is,Which sight word joins words together: "Cat __ Dog"?,p1_eng_m33_q2_img.webp,p1_eng_m33_q2_prompt.mp3,2,The,And,Is,On,,,,,,,,,,
+multiple_choice,Sight Words The And Is,Which sight word completes: "The ball __ red"?,p1_eng_m33_q3_img.webp,p1_eng_m33_q3_prompt.mp3,3,The,And,Is,Under,,,,,,,,,,
+sorting,Sight Words The And Is,Sort sight words into sentence roles!,p1_eng_m33_q4_img.webp,p1_eng_m33_q4_prompt.mp3,1,,,,,,,,📖 THE,Article Sight Word 📖,➕ AND,Connecting Sight Word ➕,📍 IS,Linking Sight Word 📍
+sorting,Sight Words The And Is,Sort sight word flashcards!,p1_eng_m33_q5_img.webp,p1_eng_m33_q5_prompt.mp3,1,,,,,,,,🪪 THE,Flashcard Word 🪪,🪪 AND,Flashcard Word 🪪,🪪 IS,Flashcard Word 🪪
+sorting,Sight Words The And Is,Sort sentence examples!,p1_eng_m33_q6_img.webp,p1_eng_m33_q6_prompt.mp3,1,,,,,,,,🐱 THE CAT,Article Example 🐱,🍎 APPLES AND ORANGES,Connector Example 🍎,☀️ THE SUN IS HOT,Link Example ☀️

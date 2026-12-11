@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Classic Story Tortoise and Hare,Who won the race by being steady and persistent?,tort_q1.webp,audio_q1.mp3,1,🐢,🐇,Fox 🦊,,,1,,,,,,,
-speak_repeat,Classic Story Tortoise and Hare,Say out loud clearly: SLOW AND STEADY WINS THE RACE!,race_speak.webp,audio_q2.mp3,1,Slow And Steady Wins The Race,,,,,,Slow And Steady Wins The Race,,,,,,
-matching,Classic Story Tortoise and Hare,Match story facts!,,,1,,,,,,Tortoise 🐢,Slow & Steady,Hare 🐇,Fast & Slept,Moral 🏆,Never Give Up,,
+multiple_choice,Classic Story Tortoise and Hare,Who won the race in the story by moving steady and slow?,p2_eng_m17_q1_img.webp,p2_eng_m17_q1_prompt.mp3,1,Tortoise,Hare,Fox,Bear,,,,,,,,,
+multiple_choice,Classic Story Tortoise and Hare,Why did the Hare lose the race?,p2_eng_m17_q2_img.webp,p2_eng_m17_q2_prompt.mp3,2,He got lost,He took a nap under a tree,He swam in river,He hurt his leg,,,,,,,,,
+multiple_choice,Classic Story Tortoise and Hare,What is the lesson of the story?,p2_eng_m17_q3_img.webp,p2_eng_m17_q3_prompt.mp3,3,Fast is always best,Sleeping is good in race,Slow and steady wins the race,Never run at all,,,,,,,,,
+sorting,Classic Story Tortoise and Hare,Sort story events in order from start to finish!,p2_eng_m17_q4_img.webp,p2_eng_m17_q4_prompt.mp3,1,,,,,,,,🏁 Race Starts,First Event 🏁,💤 Hare Naps under tree,Second Event 💤,🏆 Tortoise Wins Race,Third Event 🏆
+sorting,Classic Story Tortoise and Hare,Match characters to their trait in the story!,p2_eng_m17_q5_img.webp,p2_eng_m17_q5_prompt.mp3,1,,,,,,,,🐢 Tortoise,Slow and Steady 🐢,🐇 Hare,Fast and Boastful 🐇,🌳 Tree,Napping Spot 🌳
+sorting,Classic Story Tortoise and Hare,Sort story vocabulary words by starting letter!,p2_eng_m17_q6_img.webp,p2_eng_m17_q6_prompt.mp3,1,,,,,,,,🐇 Hare,H Word 🐇,🏁 Race,R Word 🏁,🐢 Tortoise,T Word 🐢

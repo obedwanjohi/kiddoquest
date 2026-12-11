@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Dinosaur Skip Counting Tracks 102,Complete 10s skip counting: 20 30 40 _ 60 70?,track50_q1.webp,audio_q1.mp3,1,50,45,55,,,,,,,,,,
-speak_repeat,Dinosaur Skip Counting Tracks 102,Say out loud: TWENTY THIRTY FORTY FIFTY SIXTY SEVENTY!,track_speak.webp,audio_q2.mp3,1,Twenty Thirty Forty Fifty Sixty Seventy,,,,,,Twenty Thirty Forty Fifty Sixty Seventy,,,,,,
-matching,Dinosaur Skip Counting Tracks 102,Match 10s dino tracks!,,,1,,,,,,20 30,40,40,60,60,80,,
+multiple_choice,Dinosaur Skip Counting Tracks,Follow the dino tracks by 5s: 10 15 20 _ 30. What is missing?,p2_mth_m38_q1_img.webp,p2_mth_m38_q1_prompt.mp3,3,22,24,25,28,,,,,,,,,
+multiple_choice,Dinosaur Skip Counting Tracks,Follow the dino tracks by 10s: 20 30 40 _ 60. What is missing?,p2_mth_m38_q2_img.webp,p2_mth_m38_q2_prompt.mp3,2,45,50,55,48,,,,,,,,,
+multiple_choice,Dinosaur Skip Counting Tracks,Counting dino footprints by 5s: 35 40 _ 50. What comes next?,p2_mth_m38_q3_img.webp,p2_mth_m38_q3_prompt.mp3,1,45,42,48,44,,,,,,,,,
+sorting,Dinosaur Skip Counting Tracks,Sort dino footprint tracks by 5s!,p2_mth_m38_q4_img.webp,p2_mth_m38_q4_prompt.mp3,1,,,,,,,,🐾 Track 15,Hop 15 🐾,🐾 Track 20,Hop 20 🐾,🐾 Track 25,Hop 25 🐾
+sorting,Dinosaur Skip Counting Tracks,Sort dino footprint tracks by 10s!,p2_mth_m38_q5_img.webp,p2_mth_m38_q5_prompt.mp3,1,,,,,,,,👣 Track 30,Step 30 👣,👣 Track 40,Step 40 👣,👣 Track 50,Step 50 👣
+sorting,Dinosaur Skip Counting Tracks,Sort dino trail steps!,p2_mth_m38_q6_img.webp,p2_mth_m38_q6_prompt.mp3,1,,,,,,,,🐾 Start Track 10,Base Track 🐾,🐾 Skip 5 Step,Next Track 15 🐾,🐾 Skip 10 Step,Big Jump 20 🐾

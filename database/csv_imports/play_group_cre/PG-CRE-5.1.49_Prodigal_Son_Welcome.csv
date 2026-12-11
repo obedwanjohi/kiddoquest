@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Prodigal Son Welcome,What did the loving father do when his son returned home?,cre_father_open_arms.webp,audio_q1.mp3,1,Ran With Open Arms,Closed The Door,Sent Him Away,,,1,,,,,,,
-multiple_choice,Prodigal Son Welcome,Touch the loving father giving a warm welcome hug!,cre_father_hug.webp,audio_q2.mp3,1,Loving Father Hug,FACE,CLOUD,,,1,,,,,,,
-multiple_choice,Prodigal Son Welcome,What story lesson does the loving father teach us?,cre_god_forgives_us.webp,audio_q3.mp3,1,God Forgives Us,God Is Mean,Run Away,,,1,,,,,,,
-speak_repeat,Prodigal Son Welcome,Say out loud clearly: WELCOME HOME MY SON!,speak_welcome_home_son.webp,audio_q4.mp3,1,Welcome Home My Son,,,,,,Welcome Home My Son,,,,,,
-speak_repeat,Prodigal Son Welcome,Say out loud: GOD FORGIVES US WITH LOVE!,speak_god_forgives_love.webp,audio_q5.mp3,1,God Forgives Us With Love,,,,,,God Forgives Us With Love,,,,,,
-matching,Prodigal Son Welcome,Match story themes!,,,1,,,,,,,,Father,Loving Welcome,Son,Returned Home,God,Full of Forgiveness
-matching,Prodigal Son Welcome,Match story pictures!,,,1,,,,,,,,Father,Loving Father,Arms,Open Arms,Hug,Welcome Hug
+multiple_choice,Prodigal Son Welcome,What did the father do when his son came home?,pg_cre_m49_q1_img.webp,pg_cre_m49_q1_prompt.mp3,1,🤗 Ran With Open Arms,😠 Shut The Door,🏃 Ran Away,🙈 Hid Inside,,,,,,,,,,
+multiple_choice,Prodigal Son Welcome,What does the story teach us?,pg_cre_m49_q2_img.webp,pg_cre_m49_q2_prompt.mp3,2,😡 Stay Angry,🙏 God Forgives With Love,🚪 Close The Door,😢 Cry Forever,,,,,,,,,,
+multiple_choice,Prodigal Son Welcome,What did the father say to his son?,pg_cre_m49_q3_img.webp,pg_cre_m49_q3_prompt.mp3,3,😠 Go Away,🙊 Nothing,🎉 Welcome Home My Son,🚪 Locked Door,,,,,,,,,,
+sorting,Prodigal Son Welcome,Sort the welcome home party!,pg_cre_m49_q4_img.webp,pg_cre_m49_q4_prompt.mp3,1,,,,,,,,🤗 Warm Hug,Welcome Home 🫂,🚪 Shut Door,Not Welcome 😠,🎉 Happy Party,Welcome Home 🫂
+sorting,Prodigal Son Welcome,Sort the forgiving hearts!,pg_cre_m49_q5_img.webp,pg_cre_m49_q5_prompt.mp3,1,,,,,,,,🙏 God Forgives,With Love 💖,😠 Staying Angry,Not Forgiving 😠,💖 Welcome Back,With Love 💖
+sorting,Prodigal Son Welcome,Sort what belongs to the story!,pg_cre_m49_q6_img.webp,pg_cre_m49_q6_prompt.mp3,1,,,,,,,,🏡 Father's House,Prodigal Story 🏡,👨 Loving Father,Prodigal Story 🏡,🚀 Space Rocket,Not The Story

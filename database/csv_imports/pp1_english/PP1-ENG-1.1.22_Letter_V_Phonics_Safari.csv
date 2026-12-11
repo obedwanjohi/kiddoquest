@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter V Phonics Safari,Which picture starts with the /v/ sound?,van_q1.webp,audio_q1.mp3,1,🚐,Wheel 🛞,Yak 🐂,,,1,,,,,,,
-multiple_choice,Letter V Phonics Safari,Tap the uppercase letter V!,letterV.webp,audio_q2.mp3,1,V,U,W,,,1,,,,,,,
-speak_repeat,Letter V Phonics Safari,Say out loud clearly: /v/ /v/ VAN!,van_speak.webp,audio_q3.mp3,1,/v/ /v/ Van,,,,,,/v/ /v/ Van,,,,,,
-matching,Letter V Phonics Safari,Match Uppercase V to Lowercase v!,,,1,,,,,,V,v,U,u,W,w,,
+multiple_choice,Letter V Phonics Safari,Which word starts with the /v/ sound like in Van?,p1_eng_m22_q1_img.webp,p1_eng_m22_q1_prompt.mp3,2,Umbrella,Van,Whale,Xylophone,,,,,,,,,,
+multiple_choice,Letter V Phonics Safari,Which uppercase letter is V?,p1_eng_m22_q2_img.webp,p1_eng_m22_q2_prompt.mp3,3,T,U,V,W,,,,,,,,,,
+multiple_choice,Letter V Phonics Safari,Which musical instrument starts with letter V?,p1_eng_m22_q3_img.webp,p1_eng_m22_q3_prompt.mp3,2,Drum,Violin,Guitar,Piano,,,,,,,,,,
+sorting,Letter V Phonics Safari,Sort letter V words and non-V words!,p1_eng_m22_q4_img.webp,p1_eng_m22_q4_prompt.mp3,1,,,,,,,,🚐 Delivery Van,Letter V Word 🅏,🎻 Wooden Violin,Letter V Word 🅏,☔ Umbrella,Letter U Word 🅄
+sorting,Letter V Phonics Safari,Sort uppercase V and lowercase v!,p1_eng_m22_q5_img.webp,p1_eng_m22_q5_prompt.mp3,1,,,,,,,,🅏 Capital V,Uppercase 🅏,ⓥ Small v,Lowercase ⓥ,🅄 Capital U,Letter U 🅄
+sorting,Letter V Phonics Safari,Sort V phonics objects!,p1_eng_m22_q6_img.webp,p1_eng_m22_q6_prompt.mp3,1,,,,,,,,🌋 Volcano,V Sound 🌋,🥦 Vegetables,V Sound 🥦,🐱 Cat,C Sound 🐱

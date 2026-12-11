@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Grammar Nouns Naming People,Which picture shows a PERSON?,teacher_q1.webp,audio_q1.mp3,1,Teacher 👩‍🏫,Apple 🍎,Book 📚,,,1,,,,,,,
-speak_repeat,Grammar Nouns Naming People,Say out loud: TEACHER IS A PERSON!,teach_speak.webp,audio_q2.mp3,1,Teacher Is A Person,,,,,,Teacher Is A Person,,,,,,
-matching,Grammar Nouns Naming People,Match people nouns!,,,1,,,,,,Teacher 👩‍🏫,Person,Doctor 🧑‍⚕️,Person,Baby 👶,Person,,
+multiple_choice,Grammar Nouns Naming People,"Which word is a noun naming a person: Teacher, Red, Run, Fast?",p1_eng_m36_q1_img.webp,p1_eng_m36_q1_prompt.mp3,1,Teacher,Red,Run,Fast,,,,,,,,,
+multiple_choice,Grammar Nouns Naming People,Which noun names a young child?,p1_eng_m36_q2_img.webp,p1_eng_m36_q2_prompt.mp3,2,House,Baby,Ball,Car,,,,,,,,,,
+multiple_choice,Grammar Nouns Naming People,Which noun names a healthcare worker?,p1_eng_m36_q3_img.webp,p1_eng_m36_q3_prompt.mp3,1,Doctor,Hospital,Medicine,Bed,,,,,,,,,,
+sorting,Grammar Nouns Naming People,Sort people nouns and object nouns!,p1_eng_m36_q4_img.webp,p1_eng_m36_q4_prompt.mp3,1,,,,,,,,🧑‍🏫 Teacher,Noun Naming Person 👤,👶 Baby,Noun Naming Person 👤,⚽ Ball,Noun Naming Thing 📦
+sorting,Grammar Nouns Naming People,Sort people noun categories!,p1_eng_m36_q5_img.webp,p1_eng_m36_q5_prompt.mp3,1,,,,,,,,👨‍👩‍👧 Family Member,Mother & Father 👨‍👩‍👧,🧑‍⚕️ Helper Noun,Doctor & Nurse 🧑‍⚕️,🧑‍🏫 School Noun,Teacher & Student 🧑‍🏫
+sorting,Grammar Nouns Naming People,Sort people occupations!,p1_eng_m36_q6_img.webp,p1_eng_m36_q6_prompt.mp3,1,,,,,,,,🧑‍🍳 Chef,Person Noun 🧑‍🍳,🧑‍🚒 Firefighter,Person Noun 🧑‍🚒,👮 Police Officer,Person Noun 👮

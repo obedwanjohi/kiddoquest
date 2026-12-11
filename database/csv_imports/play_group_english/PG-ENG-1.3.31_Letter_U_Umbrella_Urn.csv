@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter U Umbrella,Which letter makes the /u/ sound in U U U - /u/ /u/ /u/ - Umbrella Umbrella?,letter_u_card.webp,audio_q1.mp3,1,U,T,V,,,1,,,,,,,
-multiple_choice,Letter U Umbrella,Touch the colorful umbrella starting with letter U!,umbrella_u.webp,audio_q2.mp3,1,Umbrella,Van,Watch,,,1,,,,,,,
-multiple_choice,Letter U Umbrella,Listen to the song: U U U - /u/ /u/ /u/ - Umbrella!,umbrella_song.webp,audio_q3.mp3,1,Umbrella,Sun,Rain,,,1,,,,,,,
-speak_repeat,Letter U Umbrella,Say the phonics song chant: U U U - UMBRELLA!,speak_umbrella_u.webp,audio_q4.mp3,1,Umbrella,,,,,,Umbrella,,,,,,
-speak_repeat,Letter U Umbrella,Say out loud clearly: LETTER U!,speak_letter_u.webp,audio_q5.mp3,1,Letter U,,,,,,Letter U,,,,,,
-matching,Letter U Umbrella,Match letter U to Umbrella!,,,1,,,,,,,,U,U,Umbrella,Umbrella,sound /u/,Umbrella
-matching,Letter U Umbrella,Match letter U sound /u/!,,,1,,,,,,,,U,U,/u/ /u/ /u/,Umbrella,Umbrella,Umbrella
+multiple_choice,Letter U — Umbrella & Urn,Which letter makes the /u/ sound as in Umbrella?,pg_eng_m31_q1_img.webp,pg_eng_m31_q1_prompt.mp3,1,🔤 U,🔤 V,🔤 T,🔤 W,,,,,,,,,,
+multiple_choice,Letter U — Umbrella & Urn,Which rainy day item starts with the letter U?,pg_eng_m31_q2_img.webp,pg_eng_m31_q2_prompt.mp3,2,🐱 Cat,☂️ Umbrella,⭐ Star,🌹 Rose,,,,,,,,,,
+multiple_choice,Letter U — Umbrella & Urn,U is for Umbrella! Which colorful umbrella keeps us dry?,pg_eng_m31_q3_img.webp,pg_eng_m31_q3_prompt.mp3,1,☂️ Colorful Umbrella,🎈 Balloon,🚗 Car,🪁 Kite,,,,,,,,,,
+sorting,Letter U — Umbrella & Urn,Sort the words! Which ones start with the letter U?,pg_eng_m31_q4_img.webp,pg_eng_m31_q4_prompt.mp3,1,,,,,,,,☂️ Umbrella,Letter U Words ☂️,🐷 Pig,Other Words,🏺 Urn,Letter U Words ☂️
+sorting,Letter U — Umbrella & Urn,Sort the rainy day words!,pg_eng_m31_q5_img.webp,pg_eng_m31_q5_prompt.mp3,1,,,,,,,,☂️ Umbrella,Letter U Words ☂️,🥾 Boots,Other Words,🏺 Garden Urn,Letter U Words ☂️
+sorting,Letter U — Umbrella & Urn,Sort the sounds! Which ones say /u/?,pg_eng_m31_q6_img.webp,pg_eng_m31_q6_prompt.mp3,1,,,,,,,,🗣️ /u/ /u/ U,U Sound 👂,🗣️ /v/ /v/ V,Other Sound,🗣️ /u/ Umbrella,U Sound 👂

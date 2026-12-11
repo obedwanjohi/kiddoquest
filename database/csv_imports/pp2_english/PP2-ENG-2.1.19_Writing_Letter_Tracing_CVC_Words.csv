@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Writing Letter Tracing CVC Words,Trace the letters to spell: C-A-T. What word is it?,trace_q1.webp,audio_q1.mp3,1,CAT 🐱,DOG,BAT,,,1,,,,,,,
-speak_repeat,Writing Letter Tracing CVC Words,Say out loud clearly: I CAN WRITE CVC WORDS!,trace_speak.webp,audio_q2.mp3,1,I Can Write Cvc Words,,,,,,I Can Write Cvc Words,,,,,,
-matching,Writing Letter Tracing CVC Words,Match traced words!,,,1,,,,,,c-a-t,CAT 🐱,d-o-g,DOG 🐕,s-u-n,SUN ☀️,,
+multiple_choice,Writing Letter Tracing CVC Words,Which letter is missing in the CVC word: S - ___ - N?,p2_eng_m19_q1_img.webp,p2_eng_m19_q1_prompt.mp3,1,U,A,E,O,,,,,,,,,
+multiple_choice,Writing Letter Tracing CVC Words,Which letter is missing in the CVC word: P - ___ - N?,p2_eng_m19_q2_img.webp,p2_eng_m19_q2_prompt.mp3,2,A,E,I,U,,,,,,,,,
+multiple_choice,Writing Letter Tracing CVC Words,Which letter is missing in the CVC word: D - ___ - G?,p2_eng_m19_q3_img.webp,p2_eng_m19_q3_prompt.mp3,3,A,E,O,I,,,,,,,,,
+sorting,Writing Letter Tracing CVC Words,Sort letters to trace and spell SUN!,p2_eng_m19_q4_img.webp,p2_eng_m19_q4_prompt.mp3,1,,,,,,,,🔤 S,Start Letter 🔤,🔤 U,Vowel Letter 🔤,🔤 N,End Letter 🔤
+sorting,Writing Letter Tracing CVC Words,Match CVC words to picture tracing cards!,p2_eng_m19_q5_img.webp,p2_eng_m19_q5_prompt.mp3,1,,,,,,,,☀️ SUN,Hot Sun ☀️,🖊️ PEN,Writing Pen 🖊️,🐶 DOG,Barking Dog 🐶
+sorting,Writing Letter Tracing CVC Words,"Sort CVC words by middle vowel sound (A, E, U)!",p2_eng_m19_q6_img.webp,p2_eng_m19_q6_prompt.mp3,1,,,,,,,,🐱 CAT,Middle A 🐱,🖊️ PEN,Middle E 🖊️,☀️ SUN,Middle U ☀️

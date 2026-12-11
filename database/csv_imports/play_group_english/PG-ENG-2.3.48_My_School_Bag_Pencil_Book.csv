@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,My School Bag,Touch the yellow pencil used for drawing!,school_pencil.webp,audio_q1.mp3,1,Pencil,Book,School Bag,,,1,,,,,,,
-multiple_choice,My School Bag,Touch the colorful storybook!,school_book.webp,audio_q2.mp3,1,Book,Pencil,Teddy Bear,,,1,,,,,,,
-multiple_choice,My School Bag,Touch the backpack used for school!,school_bag.webp,audio_q3.mp3,1,School Bag,Toy Chest,Hat,,,1,,,,,,,
-speak_repeat,My School Bag,Say out loud clearly: MY SCHOOL BAG!,speak_school_bag.webp,audio_q4.mp3,1,My School Bag,,,,,,My School Bag,,,,,,
-speak_repeat,My School Bag,Say out loud: PENCIL AND BOOK!,speak_pencil_book.webp,audio_q5.mp3,1,Pencil and Book,,,,,,Pencil and Book,,,,,,
-matching,My School Bag,Match school supplies to names!,,,1,,,,,,,,Pencil,Pencil,Book,Book,School Bag,School Bag
-matching,My School Bag,Match school supplies to uses!,,,1,,,,,,,,Draw,Pencil,Read,Book,Pack,School Bag
+multiple_choice,My School Bag — Pencil Book & Bag,What do we draw and write with?,pg_eng_m48_q1_img.webp,pg_eng_m48_q1_prompt.mp3,3,📖 Book,🎒 Bag,✏️ Pencil,🧸 Bear,,,,,,,,,,
+multiple_choice,My School Bag — Pencil Book & Bag,What do we read stories from?,pg_eng_m48_q2_img.webp,pg_eng_m48_q2_prompt.mp3,2,✏️ Pencil,📖 Book,🎒 Bag,⚽ Ball,,,,,,,,,,
+multiple_choice,My School Bag — Pencil Book & Bag,What do we pack our school things in?,pg_eng_m48_q3_img.webp,pg_eng_m48_q3_prompt.mp3,4,📖 Book,✏️ Pencil,🧸 Bear,🎒 School Bag,,,,,,,,,,
+sorting,My School Bag — Pencil Book & Bag,Sort the school items and toys!,pg_eng_m48_q4_img.webp,pg_eng_m48_q4_prompt.mp3,1,,,,,,,,✏️ Pencil,School Items 🎒,📖 Book,School Items 🎒,🧸 Teddy,Toys 🧸
+sorting,My School Bag — Pencil Book & Bag,Sort what goes in my school bag!,pg_eng_m48_q5_img.webp,pg_eng_m48_q5_prompt.mp3,1,,,,,,,,✏️ Yellow Pencil,In My Bag 🎒,📖 Story Book,In My Bag 🎒,🍰 Cake,Not In My Bag
+sorting,My School Bag — Pencil Book & Bag,Sort the school morning actions!,pg_eng_m48_q6_img.webp,pg_eng_m48_q6_prompt.mp3,1,,,,,,,,🎒 Pack My Bag,School Morning ☀️,✏️ Sharpen Pencil,School Morning ☀️,🧸 Play Toys,Home Time 🏠

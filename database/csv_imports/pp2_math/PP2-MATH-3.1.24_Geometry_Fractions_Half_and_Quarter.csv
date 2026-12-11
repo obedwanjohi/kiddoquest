@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Geometry Fractions Half and Quarter,If a pizza is cut into 4 equal slices, what is 1 slice called?,frac_q1.webp,audio_q1.mp3,1,🍕,One Half (1/2),Whole,,,1,,,,,,
-speak_repeat,Geometry Fractions Half and Quarter,Say out loud clearly: ONE QUARTER IS ONE OF FOUR PARTS!,frac_speak.webp,audio_q2.mp3,1,One Quarter Is One Of Four Parts,,,,,,One Quarter Is One Of Four Parts,,,,,,
-matching,Geometry Fractions Half and Quarter,Match fractions!,,,1,,,,,,Whole 🍕,Full Pizza,Half 🍕,2,Quarter 🍕,4,,
+multiple_choice,Geometry Fractions Half and Quarter,How many equal parts make a HALF (1/2)?,p2_mth_m24_q1_img.webp,p2_mth_m24_q1_prompt.mp3,1,2 Equal Parts,3 Equal Parts,4 Equal Parts,1 Part,,,,,,,,,
+multiple_choice,Geometry Fractions Half and Quarter,How many equal parts make a QUARTER (1/4)?,p2_mth_m24_q2_img.webp,p2_mth_m24_q2_prompt.mp3,3,2 Equal Parts,3 Equal Parts,4 Equal Parts,5 Equal Parts,,,,,,,,,
+multiple_choice,Geometry Fractions Half and Quarter,"If a pizza is cut into 4 equal slices, 1 slice is a...?",p2_mth_m24_q3_img.webp,p2_mth_m24_q3_prompt.mp3,2,Half (1/2),Quarter (1/4),Whole,Third,,,,,,,,,
+sorting,Geometry Fractions Half and Quarter,Sort fractions to their parts!,p2_mth_m24_q4_img.webp,p2_mth_m24_q4_prompt.mp3,1,,,,,,,,🍕 Whole Pizza,1 Whole 🍕,🌓 Half Slice,1/2 Half 🌓,🍕 Quarter Slice,1/4 Quarter 🍕
+sorting,Geometry Fractions Half and Quarter,Sort fraction parts from smallest to largest!,p2_mth_m24_q5_img.webp,p2_mth_m24_q5_prompt.mp3,1,,,,,,,,🍕 1/4 Quarter,Smallest Part 🍕,🌓 1/2 Half,Medium Part 🌓,🍕 Whole Pizza,Largest Part 🍕
+sorting,Geometry Fractions Half and Quarter,Sort fraction definitions!,p2_mth_m24_q6_img.webp,p2_mth_m24_q6_prompt.mp3,1,,,,,,,,1️⃣ Whole,All Parts 1️⃣,1️⃣/2️⃣ Half,Two Equal Parts 1️⃣/2️⃣,1️⃣/4️⃣ Quarter,Four Equal Parts 1️⃣/4️⃣

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Superhero Number Bonds 20 44,What is the hero bond for 16 to make 20?,bond_q1.webp,audio_q1.mp3,1,4 🛡️,3,5,,,1,,,,,,,
-speak_repeat,Superhero Number Bonds 20 44,Say out loud: SIXTEEN AND FOUR MAKE TWENTY!,bond_speak.webp,audio_q2.mp3,1,Sixteen and Four Make Twenty,,,,,,Sixteen and Four Make Twenty,,,,,,
-matching,Superhero Number Bonds 20 44,Match hero bonds of 20!,,,1,,,,,,16 + 4,20,17,20,18,20,,
+multiple_choice,Safari Fruit Market Money Math,The fruit basket costs 100 KSh and you pay with a 100 KSh note. What change?,p2m44_q1.webp,p2m44_q1.mp3,1,0️⃣ 0 KSh,1️⃣0️⃣ 10 KSh,2️⃣0️⃣ 20 KSh,5️⃣0️⃣ 50 KSh,,,,,,,,,
+multiple_choice,Safari Fruit Market Money Math,You buy a snack for 30 KSh and pay with 50 KSh. What change?,p2m44_q2.webp,p2m44_q2.mp3,2,1️⃣0️⃣ 10 KSh,2️⃣0️⃣ 20 KSh,3️⃣0️⃣ 30 KSh,0️⃣ 0 KSh,,,,,,,,,
+multiple_choice,Safari Fruit Market Money Math,Paying the exact amount leaves...?,p2m44_q3.webp,p2m44_q3.mp3,1,0️⃣ Zero Change,1️⃣0️⃣ Ten Change,💵 Double Money,➗ Half Change,,,,,,,,,
+fill_in_blank,Safari Fruit Market Money Math,Fill in the change: 100 - 100 = _ KSh,p2m44_q4.webp,p2m44_q4.mp3,1,0️⃣,1️⃣0️⃣,1️⃣,1️⃣0️⃣0️⃣,,,,,,,,,
+fill_in_blank,Safari Fruit Market Money Math,Fill in the change: 50 - 30 = _ KSh,p2m44_q5.webp,p2m44_q5.mp3,3,1️⃣0️⃣,3️⃣0️⃣,2️⃣0️⃣,4️⃣0️⃣,,,,,,,,,
+fill_in_blank,Safari Fruit Market Money Math,Fill in the change: 50 - 50 = _ KSh,p2m44_q6.webp,p2m44_q6.mp3,1,0️⃣,1️⃣0️⃣,5️⃣,1️⃣0️⃣0️⃣,,,,,,,,,

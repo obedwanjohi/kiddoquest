@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,3D Shapes Sphere Ball Hunt,Which 3D shape is perfectly round like a football?,sphere_q1.webp,audio_q1.mp3,1,Sphere ⚽,Cube 🧊,Cone 🍦,,,1,,,,,,,
-speak_repeat,3D Shapes Sphere Ball Hunt,Say out loud clearly: A BALL IS A SPHERE!,sphere_speak.webp,audio_q2.mp3,1,A Ball Is A Sphere,,,,,,A Ball Is A Sphere,,,,,,
-matching,3D Shapes Sphere Ball Hunt,Match 3D sphere objects!,,,1,,,,,,ops,Football ⚽,Sphere,Orange 🍊,Sphere,Globe 🌍,Sphere,
+multiple_choice,3D Shapes Sphere Ball Hunt,Which 3D shape is round like a football?,p1_mth_m16_q1_img.webp,p1_mth_m16_q1_prompt.mp3,2,Cube,Sphere,Cone,Cylinder,,,,,,,,,,
+multiple_choice,3D Shapes Sphere Ball Hunt,Count the sphere balls rolling on the grass! How many spheres?,p1_mth_m16_q2_img.webp,p1_mth_m16_q2_prompt.mp3,3,1,2,3,4,,,,,,,,,,
+multiple_choice,3D Shapes Sphere Ball Hunt,Can a sphere ball roll in all directions?,p1_mth_m16_q3_img.webp,p1_mth_m16_q3_prompt.mp3,1,Yes,No,Only sideways,Never,,,,,,,,,,
+sorting,3D Shapes Sphere Ball Hunt,Sort sphere items and non-spheres!,p1_mth_m16_q4_img.webp,p1_mth_m16_q4_prompt.mp3,1,,,,,,,,⚽ Soccer Ball,Sphere Shape 🔴,🍊 Fresh Orange,Sphere Shape 🔴,📦 Cardboard Box,Cube Shape 🔲
+sorting,3D Shapes Sphere Ball Hunt,Sort sphere properties!,p1_mth_m16_q5_img.webp,p1_mth_m16_q5_prompt.mp3,1,,,,,,,,🟢 Round Curved Surface,Sphere Feature 🔴,🛞 Rolls Smoothly,Sphere Feature 🔴,⏹️ Flat Square Faces,Cube Feature 🔲
+sorting,3D Shapes Sphere Ball Hunt,Sort spheres by size!,p1_mth_m16_q6_img.webp,p1_mth_m16_q6_prompt.mp3,1,,,,,,,,⚾ Small Marble,Small Sphere ⚾,🎾 Tennis Ball,Medium Sphere 🎾,🏀 Basketball,Large Sphere 🏀

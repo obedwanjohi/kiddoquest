@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Geometry Master Grand Master,Tap the GOLDEN GEOMETRY TROPHY for mastering 2D/3D & Fractions!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Geometry Master Grand Master,Say out loud: I KNOW MY SHAPES AND FRACTIONS!,geo_speak.webp,audio_q2.mp3,1,I Know My Shapes and Fractions,,,,,,I Know My Shapes and Fractions,,,,,,
-matching,Geometry Master Grand Master,Match geometry summary!,,,1,,,,,,Pentagon 🛑,5 Sides,Pyramid 🔺,3D Shape,Quarter 🍕,1/4 Fraction,,
+multiple_choice,Geometry Master Grand Master,Which 2D shape has 5 straight sides?,p2_mth_m25_q1_img.webp,p2_mth_m25_q1_prompt.mp3,3,Square,Hexagon,Pentagon,Triangle,,,,,,,,,
+multiple_choice,Geometry Master Grand Master,Which 3D shape has 6 square flat faces?,p2_mth_m25_q2_img.webp,p2_mth_m25_q2_prompt.mp3,1,Cube,Sphere,Cylinder,Pyramid,,,,,,,,,
+multiple_choice,Geometry Master Grand Master,Cutting a shape into 4 equal pieces makes...?,p2_mth_m25_q3_img.webp,p2_mth_m25_q3_prompt.mp3,4,Halves,Wholes,Thirds,Quarters,,,,,,,,,
+sorting,Geometry Master Grand Master,Sort geometry shapes to their types!,p2_mth_m25_q4_img.webp,p2_mth_m25_q4_prompt.mp3,1,,,,,,,,🔺 2D Triangle,Flat 2D Shape 🔺,🧊 3D Cube,Solid 3D Shape 🧊,🌓 1/2 Half,Fraction Part 🌓
+sorting,Geometry Master Grand Master,Sort 3D shapes to real life objects!,p2_mth_m25_q5_img.webp,p2_mth_m25_q5_prompt.mp3,1,,,,,,,,🧊 Cube,Game Dice 🧊,⚽ Sphere,Sports Ball ⚽,📦 Prism,Cereal Box 📦
+sorting,Geometry Master Grand Master,Sort geometry master concepts!,p2_mth_m25_q6_img.webp,p2_mth_m25_q6_prompt.mp3,1,,,,,,,,🔺 2D Shapes,Flat Geometry 🔺,🧊 3D Shapes,Solid Geometry 🧊,🍕 Fractions,Part Of Whole 🍕

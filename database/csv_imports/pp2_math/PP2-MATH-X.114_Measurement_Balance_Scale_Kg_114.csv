@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Balance Scale Kg 114,If 1 sack of rice weighs 20 Kg and another 10 Kg, total weight = ?,scale_q1.webp,audio_q1.mp3,1,30,25,35,,,1,,,,,,
-speak_repeat,Measurement Balance Scale Kg 114,Say out loud: TWENTY PLUS TEN IS THIRTY KILOGRAMS!,scale_speak.webp,audio_q2.mp3,1,Twenty Plus Ten Is Thirty Kilograms,,,,,,Twenty Plus Ten Is Thirty Kilograms,,,,,,
-matching,Measurement Balance Scale Kg 114,Match scale weights!,,,1,,,,,,20 + 10 Kg,30 Kg,15,20,50,60,,
+multiple_choice,Measurement Balance Scale Kg,"On a balance scale, the heavier side goes ___?",p2_mth_m50_q1_img.webp,p2_mth_m50_q1_prompt.mp3,1,Down,Up,Stays high,Flies away,,,,,,,,,
+multiple_choice,Measurement Balance Scale Kg,Which is heavier: 5 Kilograms of rocks or 2 Kilograms of feathers?,p2_mth_m50_q2_img.webp,p2_mth_m50_q2_prompt.mp3,2,2 Kg feathers,5 Kg rocks,They are equal,Neither,,,,,,,,,
+multiple_choice,Measurement Balance Scale Kg,What unit do we use to measure heavy weight in math class?,p2_mth_m50_q3_img.webp,p2_mth_m50_q3_prompt.mp3,3,Meters,Liters,Kilograms (Kg),Hours,,,,,,,,,
+sorting,Measurement Balance Scale Kg,Sort items on balance scale by weight!,p2_mth_m50_q4_img.webp,p2_mth_m50_q4_prompt.mp3,1,,,,,,,,⚖️ 10 Kg Weight,Heavier (Goes Down) ⚖️,⚖️ 2 Kg Weight,Lighter (Goes Up) ⚖️,⚖️ Equal Weights,Balanced Horizon ⚖️
+sorting,Measurement Balance Scale Kg,Match real objects to their estimated weight unit!,p2_mth_m50_q5_img.webp,p2_mth_m50_q5_prompt.mp3,1,,,,,,,,🐘 Elephant,Hundreds of Kg 🐘,🎒 School Backpack,3 Kg 🎒,🪶 Feather,Very Light (grams) 🪶
+sorting,Measurement Balance Scale Kg,Sort weights from lightest to heaviest!,p2_mth_m50_q6_img.webp,p2_mth_m50_q6_prompt.mp3,1,,,,,,,,🏋️ 1 Kg,Lightest 🏋️,🏋️ 5 Kg,Medium 🏋️,🏋️ 20 Kg,Heaviest 🏋️

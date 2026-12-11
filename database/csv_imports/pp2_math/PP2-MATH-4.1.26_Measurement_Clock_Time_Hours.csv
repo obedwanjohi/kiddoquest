@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Clock Time Hours,What time is shown when the long hand points to 12 and short hand to 3?,clock_q1.webp,audio_q1.mp3,1,3,12,6,,,1,,,,,,,
-speak_repeat,Measurement Clock Time Hours,Say out loud clearly: IT IS THREE OCLOCK!,clock_speak.webp,audio_q2.mp3,1,It Is Three OClock,,,,,,It Is Three OClock,,,,,,
-matching,Measurement Clock Time Hours,Match clock hours!,,,1,,,,,,3 OClock 🕒,3:00,7,7:00,12,12:00,,
+multiple_choice,Measurement Clock Time Hours,"When the short hand points to 3 and long hand points to 12, what time is it?",p2_mth_m26_q1_img.webp,p2_mth_m26_q1_prompt.mp3,1,3 o'clock,4 o'clock,12 o'clock,2 o'clock,,,,,,,,,
+multiple_choice,Measurement Clock Time Hours,Which hand on the clock shows the HOURS?,p2_mth_m26_q2_img.webp,p2_mth_m26_q2_prompt.mp3,2,Long Hand,Short Hand,Fast Hand,Red Hand,,,,,,,,,
+multiple_choice,Measurement Clock Time Hours,Which hand on the clock shows the MINUTES?,p2_mth_m26_q3_img.webp,p2_mth_m26_q3_prompt.mp3,1,Long Hand,Short Hand,Small Hand,Heavy Hand,,,,,,,,,
+sorting,Measurement Clock Time Hours,Sort clock hands to their jobs!,p2_mth_m26_q4_img.webp,p2_mth_m26_q4_prompt.mp3,1,,,,,,,,🕒 Short Hand,Shows Hours 🕒,🕕 Long Hand,Shows Minutes 🕕,🕛 Pointing To 12,O'Clock Time 🕛
+sorting,Measurement Clock Time Hours,Sort clock times in daily order!,p2_mth_m26_q5_img.webp,p2_mth_m26_q5_prompt.mp3,1,,,,,,,,🕖 7 o'clock,Wake Up Time 🕖,🕛 12 o'clock,Lunch Time 🕛,🕗 8 o'clock,Bed Time 🕗
+sorting,Measurement Clock Time Hours,Sort analogue clock face parts!,p2_mth_m26_q6_img.webp,p2_mth_m26_q6_prompt.mp3,1,,,,,,,,1️⃣ Short Hour Hand,Points To Hour 1️⃣,2️⃣ Long Minute Hand,Points To 12 2️⃣,3️⃣ Clock Numbers,1 to 12 3️⃣

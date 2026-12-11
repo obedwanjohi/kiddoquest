@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,The Lost Sheep Found with Joy,What does the Good Shepherd do when 1 sheep gets lost out of 100?,sheep_q1.webp,audio_q1.mp3,1,🐑,Leaves it,Forgets it,,,1,,,,,,,
-speak_repeat,The Lost Sheep Found with Joy,Say out loud clearly: JESUS SEARCHES AND SAVES US!,sheep_speak.webp,audio_q2.mp3,1,Jesus Searches And Saves Us,,,,,,Jesus Searches And Saves Us,,,,,,
-matching,The Lost Sheep Found with Joy,Match lost sheep story!,,,1,,,,,,Shepherd 🧔,Searched Joyfully,🐑,Rescued,Heaven ☁️,Rejoiced,,
+multiple_choice,The Lost Sheep Found with Joy,How many sheep did the Good Shepherd leave behind to search for 1 lost sheep?,p2_cre_m9_q1_img.webp,p2_cre_m9_q1_prompt.mp3,2,10 sheep,99 sheep,50 sheep,0 sheep,,,,,,,,,,
+multiple_choice,The Lost Sheep Found with Joy,How did the Shepherd feel when he found his lost sheep carrying it home?,p2_cre_m9_q2_img.webp,p2_cre_m9_q2_prompt.mp3,2,Angry,Filled with great joy,Sad,Tired,,,,,,,,,,
+multiple_choice,The Lost Sheep Found with Joy,Who is our Good Shepherd who loves and seeks everyone?,p2_cre_m9_q3_img.webp,p2_cre_m9_q3_prompt.mp3,2,David,Jesus,Moses,Noah,,,,,,,,,,
+sorting,The Lost Sheep Found with Joy,Sort Lost Sheep story elements!,p2_cre_m9_q4_img.webp,p2_cre_m9_q4_prompt.mp3,1,,,,,,,,👨‍🌾 Good Shepherd,Loving Master 👨‍🌾,🐑 99 Safe Sheep,Fold Flock 🐑,🐑 1 Lost Sheep,Wandering Sheep 🐑
+sorting,The Lost Sheep Found with Joy,Sort shepherd actions!,p2_cre_m9_q5_img.webp,p2_cre_m9_q5_prompt.mp3,1,,,,,,,,🔍 Searching Hills,Seeking Action 🔍,🎒 Carrying on Shoulders,Joyful Rescue 🎒,🎉 Celebrating with Friends,Rejoicing Time 🎉
+sorting,The Lost Sheep Found with Joy,Sort spiritual lessons!,p2_cre_m9_q6_img.webp,p2_cre_m9_q6_prompt.mp3,1,,,,,,,,❤️ GOD LOVES US,Personal Care ❤️,🙏 REPENTANCE JOY,Heaven Rejoices 🙏,🐑 WE ARE HIS FLOCK,Shepherd's Sheep 🐑

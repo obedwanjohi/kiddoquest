@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Triangle Mountain Quest,Explorer Leo found 7 triangle flags! How many corners does a triangle have?,pg_mth_m45_q1_img.webp,pg_mth_m45_q1_prompt.mp3,1,3️⃣ Three,4️⃣ Four,5️⃣ Five,2️⃣ Two,,,,,,,,,
+multiple_choice,Triangle Mountain Quest,Which food is shaped like a triangle?,pg_mth_m45_q2_img.webp,pg_mth_m45_q2_prompt.mp3,2,🍎 Apple,🍕 Pizza Slice,🍇 Grapes,🍌 Banana,,,,,,,,,
+multiple_choice,Triangle Mountain Quest,What do we wear that is shaped like a triangle?,pg_mth_m45_q3_img.webp,pg_mth_m45_q3_prompt.mp3,3,👟 Shoe,🧤 Glove,🎉 Party Hat,🧣 Scarf,,,,,,,,,
+sorting,Triangle Mountain Quest,Sort the triangle things!,pg_mth_m45_q4_img.webp,pg_mth_m45_q4_prompt.mp3,1,,,,,,,,🍕 Pizza Slice,Triangle 🔺,⚽ Ball,Not Triangle,⛰️ Mountain Peak,Triangle 🔺
+sorting,Triangle Mountain Quest,Sort more triangle things!,pg_mth_m45_q5_img.webp,pg_mth_m45_q5_prompt.mp3,1,,,,,,,,🎉 Party Hat,Triangle 🔺,🚪 Door,Not Triangle,🛑 Road Sign,Triangle 🔺
+sorting,Triangle Mountain Quest,Quest time! Sort the triangles!,pg_mth_m45_q6_img.webp,pg_mth_m45_q6_prompt.mp3,1,,,,,,,,🔺 Red Triangle,Triangle 🔺,⬛ Square,Not Triangle,🏔️ Mountain,Triangle 🔺

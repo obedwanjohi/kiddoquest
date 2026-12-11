@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,The Good Samaritan Neighbor Love,Who is our neighbor that we should love and help?,sam_q1.webp,audio_q1.mp3,1,💖,Only friends,Nobody,,,1,,,,,,,
-speak_repeat,The Good Samaritan Neighbor Love,Say out loud clearly: LOVE YOUR NEIGHBOR AS YOURSELF!,sam_speak.webp,audio_q2.mp3,1,Love Your Neighbor As Yourself,,,,,,Love Your Neighbor As Yourself,,,,,,
-matching,The Good Samaritan Neighbor Love,Match Good Samaritan!,,,1,,,,,,Samaritan 💖,Helped Hurt Man,🤕,Cared For,Neighbor 🏘️,Everyone in Need,,
+multiple_choice,The Good Samaritan Neighbor Love,Who stopped on the road to help the hurt traveler bandaging his wounds?,p2_cre_m8_q1_img.webp,p2_cre_m8_q1_prompt.mp3,1,The Good Samaritan,The Priest,The Levite,A robber,,,,,,,,,,
+multiple_choice,The Good Samaritan Neighbor Love,What does Jesus teach us through the parable of the Good Samaritan?,p2_cre_m8_q2_img.webp,p2_cre_m8_q2_prompt.mp3,2,To ignore others,To love and help everyone as our neighbor,To run away,To keep money,,,,,,,,,,
+multiple_choice,The Good Samaritan Neighbor Love,Where did the Samaritan take the hurt traveler to care for him?,p2_cre_m8_q3_img.webp,p2_cre_m8_q3_prompt.mp3,1,To an inn,To a cave,To the river,To a palace,,,,,,,,,,
+sorting,The Good Samaritan Neighbor Love,Sort Good Samaritan story characters!,p2_cre_m8_q4_img.webp,p2_cre_m8_q4_prompt.mp3,1,,,,,,,,🩹 Hurt Traveler,Injured Person 🩹,🤝 Good Samaritan,Kind Neighbor 🤝,🏨 Innkeeper,Care Helper 🏨
+sorting,The Good Samaritan Neighbor Love,Sort acts of kindness in story!,p2_cre_m8_q5_img.webp,p2_cre_m8_q5_prompt.mp3,1,,,,,,,,🩹 Bandaging Wounds,First Aid 🩹,🫏 Riding Donkey,Transport Care 🫏,🪙 Paying Coins,Inn Lodging 🪙
+sorting,The Good Samaritan Neighbor Love,Sort Christian values!,p2_cre_m8_q6_img.webp,p2_cre_m8_q6_prompt.mp3,1,,,,,,,,❤️ LOVE NEIGHBOR,Key Commandment ❤️,🤝 COMPASSION,Caring Heart 🤝,🤲 HELPING HANDS,Active Love 🤲

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Space Alien 3D Prism Pyramid Search 41,Which space building is shaped like a PYRAMID?,pyr_q1.webp,audio_q1.mp3,1,🔺,📦,🪐,,,1,,,,,,,
-speak_repeat,Space Alien 3D Prism Pyramid Search 41,Say out loud: SPACE PYRAMID HAS THREE TRIANGLES!,pyr_speak.webp,audio_q2.mp3,1,Space Pyramid Has Three Triangles,,,,,,Space Pyramid Has Three Triangles,,,,,,
-matching,Space Alien 3D Prism Pyramid Search 41,Match space 3D shapes!,,,1,,,,,,Pyramid 🔺,Triangle Top,Prism 📦,Box Station,Sphere 🪐,Round Planet,,
+count_and_tap,Underwater Fish Counting 41 to 60,Count the reef fish swimming past the giant corals! How many fish?,p2m41_q1.webp,p2m41_q1.mp3,4,47,48,49,50,🐟,50,Fish,,,,,,
+count_and_tap,Underwater Fish Counting 41 to 60,Count the fish near the first coral! How many fish?,p2m41_q2.webp,p2m41_q2.mp3,2,43,44,45,46,🐟,45,Fish,,,,,,
+count_and_tap,Underwater Fish Counting 41 to 60,Count the fish in the whole school! How many fish?,p2m41_q3.webp,p2m41_q3.mp3,3,46,47,48,49,🐟,48,Fish,,,,,,
+multiple_choice,Underwater Fish Counting 41 to 60,Which number comes after 49?,p2m41_q4.webp,p2m41_q4.mp3,3,4️⃣8️⃣,5️⃣1️⃣,5️⃣0️⃣,4️⃣0️⃣,,,,,,,,,
+multiple_choice,Underwater Fish Counting 41 to 60,Which number comes after 59?,p2m41_q5.webp,p2m41_q5.mp3,3,5️⃣8️⃣,6️⃣1️⃣,6️⃣0️⃣,5️⃣0️⃣,,,,,,,,,
+multiple_choice,Underwater Fish Counting 41 to 60,Which is the biggest number?,p2m41_q6.webp,p2m41_q6.mp3,3,4️⃣5️⃣,5️⃣0️⃣,5️⃣5️⃣,4️⃣8️⃣,,,,,,,,,

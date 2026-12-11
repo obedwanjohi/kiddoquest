@@ -1,9 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Farm Animal Sounds,Which farm animal goes MOO MOO?,farm_cow.webp,audio_q1.mp3,1,Cow,Sheep,Duck,,,1,,,,,,,
-multiple_choice,Farm Animal Sounds,Which farm animal goes BAA BAA?,farm_sheep.webp,audio_q2.mp3,1,Sheep,Cow,Dog,,,1,,,,,,,
-multiple_choice,Farm Animal Sounds,Which farm animal goes QUACK QUACK?,farm_duck.webp,audio_q3.mp3,1,Duck,Cat,Cow,,,1,,,,,,,
-multiple_choice,Farm Animal Sounds,Touch the friendly cow on the farm!,cow_picture.webp,audio_q4.mp3,1,Cow,Lion,Monkey,,,1,,,,,,,
-speak_repeat,Farm Animal Sounds,Say out loud: THE COW SAYS MOO!,speak_cow_moo.webp,audio_q5.mp3,1,The Cow Says Moo,,,,,,The Cow Says Moo,,,,,,
-speak_repeat,Farm Animal Sounds,Say out loud: FARM ANIMALS!,speak_farm_animals.webp,audio_q6.mp3,1,Farm Animals,,,,,,Farm Animals,,,,,,
-matching,Farm Animal Sounds,Match farm animals to their sounds!,,,1,,,,,,,,Cow,Moo,Sheep,Baa,Duck,Quack
-matching,Farm Animal Sounds,Match farm animals to names!,,,1,,,,,,,,Cow,Cow,Sheep,Sheep,Duck,Duck
+multiple_choice,Farm Animal Sounds — Cow Sheep & Duck,What does the cow say?,pg_eng_m41_q1_img.webp,pg_eng_m41_q1_prompt.mp3,2,🐱 Meow Meow,🐮 Moo Moo,🐶 Woof Woof,🦆 Quack,,,,,,,,,,
+multiple_choice,Farm Animal Sounds — Cow Sheep & Duck,What does the duck say?,pg_eng_m41_q2_img.webp,pg_eng_m41_q2_prompt.mp3,3,🐑 Baa Baa,🐮 Moo,🦆 Quack Quack,🦁 Roar,,,,,,,,,,
+multiple_choice,Farm Animal Sounds — Cow Sheep & Duck,Which animal says Baa Baa?,pg_eng_m41_q3_img.webp,pg_eng_m41_q3_prompt.mp3,4,🦆 Duck,🐮 Cow,🐷 Pig,🐑 Sheep,,,,,,,,,,
+sorting,Farm Animal Sounds — Cow Sheep & Duck,Sort the farm animals!,pg_eng_m41_q4_img.webp,pg_eng_m41_q4_prompt.mp3,1,,,,,,,,🐮 Cow,Farm Animals 🚜,🐑 Sheep,Farm Animals 🚜,🦁 Lion,Not Farm
+sorting,Farm Animal Sounds — Cow Sheep & Duck,Sort the farm animals and pets!,pg_eng_m41_q5_img.webp,pg_eng_m41_q5_prompt.mp3,1,,,,,,,,🐮 Cow,Farm Animals 🚜,🐑 Sheep,Farm Animals 🚜,🐶 Dog,Pets 🏠
+sorting,Farm Animal Sounds — Cow Sheep & Duck,Sort where the farm animals live!,pg_eng_m41_q6_img.webp,pg_eng_m41_q6_prompt.mp3,1,,,,,,,,🐄 Cow,On The Farm 🚜,🦆 Duck,On The Pond 🏞️,🐑 Sheep,On The Farm 🚜

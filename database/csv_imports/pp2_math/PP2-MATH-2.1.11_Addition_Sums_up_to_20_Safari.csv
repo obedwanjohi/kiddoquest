@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Addition Sums up to 20 Safari,12 Lions + 5 Lions = ?,lion_q1.webp,audio_q1.mp3,1,17,16,18,,,1,,,,,,,
-speak_repeat,Addition Sums up to 20 Safari,Say out loud clearly: TWELVE PLUS FIVE IS SEVENTEEN!,lion_speak.webp,audio_q2.mp3,1,Twelve Plus Five Is Seventeen,,,,,,Twelve Plus Five Is Seventeen,,,,,,
-matching,Addition Sums up to 20 Safari,Match sum up to 20!,,,1,,,,,,12 + 5,17,10,20,15,18,,
+multiple_choice,Addition Sums up to 20 Safari,What is 12 + 5 = ?,p2_mth_m11_q1_img.webp,p2_mth_m11_q1_prompt.mp3,3,16,18,17,15,,,,,,,,,
+multiple_choice,Addition Sums up to 20 Safari,What is 10 + 10 = ?,p2_mth_m11_q2_img.webp,p2_mth_m11_q2_prompt.mp3,4,19,21,12,20,,,,,,,,,
+multiple_choice,Addition Sums up to 20 Safari,12 lions and 5 more lions makes...?,p2_mth_m11_q3_img.webp,p2_mth_m11_q3_prompt.mp3,4,16 Lions,18 Lions,15 Lions,17 Lions,,,,,,,,,
+sorting,Addition Sums up to 20 Safari,Sort the addition equations to their sums!,p2_mth_m11_q4_img.webp,p2_mth_m11_q4_prompt.mp3,1,,,,,,,,🦁 12 + 5,Sum 17 🦁,🦁 10 + 10,Sum 20 🦁,🦁 15 + 3,Sum 18 🦁
+sorting,Addition Sums up to 20 Safari,Sort safari addition steps!,p2_mth_m11_q5_img.webp,p2_mth_m11_q5_prompt.mp3,1,,,,,,,,🦁 11 Lions,First Group 🦁,➕ 6 More Lions,Adding Group ➕,🦁 17 Total Lions,Total Sum 🦁
+sorting,Addition Sums up to 20 Safari,Sort addition sums in order!,p2_mth_m11_q6_img.webp,p2_mth_m11_q6_prompt.mp3,1,,,,,,,,➕ 10 + 5,Sum 15 ➕,➕ 12 + 5,Sum 17 ➕,➕ 10 + 10,Sum 20 ➕

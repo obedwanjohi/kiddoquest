@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Grammar Plural Nouns Adding S,What is the plural of CAT when there are 3 of them?,cats.webp,audio_q1.mp3,1,CATS 🐱🐱🐱,CAT,CATES,,,1,,,,,,,
-speak_repeat,Grammar Plural Nouns Adding S,Say out loud clearly: ONE CAT THREE CATS!,cats_speak.webp,audio_q2.mp3,1,One Cat Three Cats,,,,,,One Cat Three Cats,,,,,,
-matching,Grammar Plural Nouns Adding S,Match singular and plural!,,,1,,,,,,CAT 🐱,CATS 🐱🐱,DOG 🐕,DOGS 🐕🐕,BALL ⚽,BALLS ⚽⚽,,
+multiple_choice,Grammar Plural Nouns Adding S,What is the plural of 1 Cat when you have 3 of them?,p2_eng_m13_q1_img.webp,p2_eng_m13_q1_prompt.mp3,1,Cats,Cates,Catos,Catting,,,,,,,,,
+multiple_choice,Grammar Plural Nouns Adding S,What is the plural of 1 Dog when you have 4 of them?,p2_eng_m13_q2_img.webp,p2_eng_m13_q2_prompt.mp3,2,Dog,Dogs,Doges,Dogging,,,,,,,,,
+multiple_choice,Grammar Plural Nouns Adding S,What is the plural of 1 Book when you have 5 of them?,p2_eng_m13_q3_img.webp,p2_eng_m13_q3_prompt.mp3,3,Book,Bookes,Books,Bookie,,,,,,,,,
+sorting,Grammar Plural Nouns Adding S,Sort singular nouns to their plural matches by adding -S!,p2_eng_m13_q4_img.webp,p2_eng_m13_q4_prompt.mp3,1,,,,,,,,🐱 1 Cat,3 Cats 🐱,🐕 1 Dog,4 Dogs 🐕,📚 1 Book,5 Books 📚
+sorting,Grammar Plural Nouns Adding S,Sort words into Singular (1 item) vs Plural (More than 1)!,p2_eng_m13_q5_img.webp,p2_eng_m13_q5_prompt.mp3,1,,,,,,,,🍎 Apple,Singular (1) 🍎,🍎🍎 Apples,Plural (Many) 🍎🍎,⚽ Ball,Singular (1) ⚽
+sorting,Grammar Plural Nouns Adding S,Sort the rule steps for making plural nouns!,p2_eng_m13_q6_img.webp,p2_eng_m13_q6_prompt.mp3,1,,,,,,,,🔤 Start with Singular Noun,Step 1 🔤,🔤 Add Letter -S to end,Step 2 🔤,🔤 Read Plural Word,Step 3 🔤

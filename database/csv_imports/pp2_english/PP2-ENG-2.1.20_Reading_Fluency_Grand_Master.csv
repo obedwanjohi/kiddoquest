@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Reading Fluency Grand Master,Tap the GOLDEN READING TROPHY for mastering CVC Reading & Grammar!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Reading Fluency Grand Master,Say out loud: I AM A FLUENT PP2 READER!,read_speak.webp,audio_q2.mp3,1,I Am A Fluent PP2 Reader,,,,,,I Am A Fluent PP2 Reader,,,,,,
-matching,Reading Fluency Grand Master,Match reading summary!,,,1,,,,,,Phonics,Digraphs & Blends,Grammar,Pronouns & Prepositions,Stories,Reading Fluency,,
+multiple_choice,Reading Fluency Grand Master,Read the fluent sentence: "The big cat sat on a mat." Where did the cat sit?,p2_eng_m20_q1_img.webp,p2_eng_m20_q1_prompt.mp3,1,On a mat,On a chair,On a bed,On a hat,,,,,,,,,
+multiple_choice,Reading Fluency Grand Master,Read the fluent sentence: "A red van ran up the hill." What ran up the hill?,p2_eng_m20_q2_img.webp,p2_eng_m20_q2_prompt.mp3,2,A blue car,A red van,A yellow bus,A green bike,,,,,,,,,
+multiple_choice,Reading Fluency Grand Master,Read the fluent sentence: "He has a pet dog in his house." What pet does he have?,p2_eng_m20_q3_img.webp,p2_eng_m20_q3_prompt.mp3,3,A bird,A fish,A dog,A rabbit,,,,,,,,,
+sorting,Reading Fluency Grand Master,Sort sentence building blocks for fluent reading!,p2_eng_m20_q4_img.webp,p2_eng_m20_q4_prompt.mp3,1,,,,,,,,📖 The big cat,Subject Phrase 📖,📖 sat on,Verb Phrase 📖,📖 a mat.,Object Phrase 📖
+sorting,Reading Fluency Grand Master,Match fluent sentences to picture stories!,p2_eng_m20_q5_img.webp,p2_eng_m20_q5_prompt.mp3,1,,,,,,,,🐱 Cat on mat,"The big cat sat on a mat" 🐱,🚐 Red van on hill,"A red van ran up the hill" 🚐,🐶 Dog in house,"He has a pet dog in his house" 🐶
+sorting,Reading Fluency Grand Master,Sort fluency reading steps in order!,p2_eng_m20_q6_img.webp,p2_eng_m20_q6_prompt.mp3,1,,,,,,,,🔤 Sound out CVC words,Step 1 🔤,🗣️ Read sight words smoothly,Step 2 🗣️,📚 Read full sentence aloud,Step 3 📚

@@ -1,6 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Circus Carnival Numbers 11 to 15,Which circus tent shows Number 18?,tent18.webp,audio_q1.mp3,1,18,17,19,,,18,,,,,,,
-multiple_choice,Circus Carnival Numbers 11 to 15,Tap Number 20 on the grand circus balloon!,balloon20.webp,audio_q2.mp3,1,20,19,18,,,20,,,,,,,
-count_objects,Circus Carnival Numbers 11 to 15,How many popcorn boxes are at the stand?,popcorn18.webp,audio_q3.mp3,1,18,17,19,,🍿,18,,,,,,,
-speak_repeat,Circus Carnival Numbers 11 to 15,Say out loud: TWENTY BALLOONS!,twenty_speak.webp,audio_q4.mp3,1,Twenty Balloons,,,,,,Twenty Balloons,,,,,,
-matching,Circus Carnival Numbers 11 to 15,Match circus balloons to numbers 16-20!,,,1,,,,,,ops,16 Balloons 🎈,16,18,18,20,20,
+multiple_choice,Circus Carnival Numbers 11 to 15,Count the popcorn boxes at the carnival stand! How many boxes?,p1_mth_m4_q1_img.webp,p1_mth_m4_q1_prompt.mp3,3,10,11,12,13,,,,,,,,,,
+multiple_choice,Circus Carnival Numbers 11 to 15,Count the balloons soaring under the Big Top tent! How many balloons?,p1_mth_m4_q2_img.webp,p1_mth_m4_q2_prompt.mp3,3,12,13,14,15,,,,,,,,,,
+multiple_choice,Circus Carnival Numbers 11 to 15,Count the circus hats resting on the shelf! How many hats?,p1_mth_m4_q3_img.webp,p1_mth_m4_q3_prompt.mp3,3,13,14,15,16,,,,,,,,,,
+sorting,Circus Carnival Numbers 11 to 15,Sort circus item counts!,p1_mth_m4_q4_img.webp,p1_mth_m4_q4_prompt.mp3,1,,,,,,,,🍿 12 Popcorn Boxes,Count 12 🍿,🎈 14 Balloons,Count 14 🎈,🎩 15 Circus Hats,Count 15 🎩
+sorting,Circus Carnival Numbers 11 to 15,Sort carnival numbers!,p1_mth_m4_q5_img.webp,p1_mth_m4_q5_prompt.mp3,1,,,,,,,,1️⃣2️⃣ Number 12,Numbers 11-15 🎪,1️⃣5️⃣ Number 15,Numbers 11-15 🎪,4️⃣ Number 4,Small Numbers 🔢
+sorting,Circus Carnival Numbers 11 to 15,Sort carnival treats and acrobats!,p1_mth_m4_q6_img.webp,p1_mth_m4_q6_prompt.mp3,1,,,,,,,,🍿 Popcorn Box,Carnival Snack 🍿,🎈 Helium Balloon,Tent Decor 🎈,🎩 Top Hat,Clown Gear 🎩

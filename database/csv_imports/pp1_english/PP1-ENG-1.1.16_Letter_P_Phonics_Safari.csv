@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter P Phonics Safari,Which picture starts with the /p/ sound?,pig_q1.webp,audio_q1.mp3,1,🐷,Queen 👑,Rose 🌹,,,1,,,,,,,
-multiple_choice,Letter P Phonics Safari,Tap the uppercase letter P!,letterP.webp,audio_q2.mp3,1,P,O,Q,,,1,,,,,,,
-speak_repeat,Letter P Phonics Safari,Say out loud clearly: /p/ /p/ PIG!,pig_speak.webp,audio_q3.mp3,1,/p/ /p/ Pig,,,,,,/p/ /p/ Pig,,,,,,
-matching,Letter P Phonics Safari,Match Uppercase P to Lowercase p!,,,1,,,,,,P,p,O,o,Q,q,,
+multiple_choice,Letter P Phonics Safari,Which word starts with the /p/ sound like in Penguin?,p1_eng_m16_q1_img.webp,p1_eng_m16_q1_prompt.mp3,2,Owl,Penguin,Queen,Rabbit,,,,,,,,,,
+multiple_choice,Letter P Phonics Safari,Which uppercase letter is P?,p1_eng_m16_q2_img.webp,p1_eng_m16_q2_prompt.mp3,1,P,Q,R,S,,,,,,,,,,
+multiple_choice,Letter P Phonics Safari,Which writing tool starts with letter P?,p1_eng_m16_q3_img.webp,p1_eng_m16_q3_prompt.mp3,2,Book,Pencil,Eraser,Ruler,,,,,,,,,,
+sorting,Letter P Phonics Safari,Sort letter P words and non-P words!,p1_eng_m16_q4_img.webp,p1_eng_m16_q4_prompt.mp3,1,,,,,,,,🐧 Penguin,Letter P Word 🄿,✏️ Pencil,Letter P Word 🄿,🦉 Owl,Letter O Word 🄾
+sorting,Letter P Phonics Safari,Sort uppercase P and lowercase p!,p1_eng_m16_q5_img.webp,p1_eng_m16_q5_prompt.mp3,1,,,,,,,,🄿 Capital P,Uppercase 🄿,ⓟ Small p,Lowercase ⓟ,🄾 Capital O,Letter O 🄾
+sorting,Letter P Phonics Safari,Sort P phonics objects!,p1_eng_m16_q6_img.webp,p1_eng_m16_q6_prompt.mp3,1,,,,,,,,🍕 Pizza,P Sound 🍕,🐖 Pig,P Sound 🐖,⚽ Ball,B Sound ⚽

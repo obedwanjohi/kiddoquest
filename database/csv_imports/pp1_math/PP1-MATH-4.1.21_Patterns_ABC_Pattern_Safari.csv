@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Patterns ABC Pattern Safari,Which shape comes next in ABC pattern: Red Blue Yellow Red Blue _?,pat_q1.webp,audio_q1.mp3,1,Yellow 💛,Red ❤️,Blue 💙,,,,,,,,,,
-complete_pattern,Patterns ABC Pattern Safari,Complete ABC pattern: 🍎 🍌 🍊 🍎 🍌 _?,pat_q2.webp,audio_q2.mp3,1,Orange 🍊,Apple 🍎,Banana 🍌,,,,,,,,,,
-speak_repeat,Patterns ABC Pattern Safari,Say out loud: RED BLUE YELLOW PATTERN!,abc_speak.webp,audio_q3.mp3,1,Red Blue Yellow Pattern,,,,,,Red Blue Yellow Pattern,,,,,,
-matching,Patterns ABC Pattern Safari,Match ABC patterns!,,,1,,,,,,Red Blue Yellow,ABC Pattern,Apple Banana Orange,ABC Pattern,Star Circle Square,ABC Pattern,,
+multiple_choice,Patterns ABC Pattern Safari,"Look at the ABC pattern: Lion, Elephant, Zebra, Lion, Elephant, __? What animal comes next?",p1_mth_m21_q1_img.webp,p1_mth_m21_q1_prompt.mp3,3,Lion,Elephant,Zebra,Giraffe,,,,,,,,,
+multiple_choice,Patterns ABC Pattern Safari,"Look at the pattern: Red, Yellow, Blue, Red, Yellow, __? What color comes next?",p1_mth_m21_q2_img.webp,p1_mth_m21_q2_prompt.mp3,3,Red,Yellow,Blue,Green,,,,,,,,,
+multiple_choice,Patterns ABC Pattern Safari,"Look at the pattern: 1, 2, 3, 1, 2, __? What number completes the pattern?",p1_mth_m21_q3_img.webp,p1_mth_m21_q3_prompt.mp3,3,1,2,3,4,,,,,,,,,
+sorting,Patterns ABC Pattern Safari,Sort ABC repeating pattern elements!,p1_mth_m21_q4_img.webp,p1_mth_m21_q4_prompt.mp3,1,,,,,,,,🦁 First Unit,Position A 🦁,🐘 Second Unit,Position B 🐘,🦓 Third Unit,Position C 🦓
+sorting,Patterns ABC Pattern Safari,Sort ABC pattern types!,p1_mth_m21_q5_img.webp,p1_mth_m21_q5_prompt.mp3,1,,,,,,,,🦁🐘🦓 Lion Elephant Zebra,Animal ABC Pattern 🦁,🔴🟡🔵 Red Yellow Blue,Color ABC Pattern 🔴,1️⃣2️⃣3️⃣ One Two Three,Number ABC Pattern 🔢
+sorting,Patterns ABC Pattern Safari,Sort pattern lengths!,p1_mth_m21_q6_img.webp,p1_mth_m21_q6_prompt.mp3,1,,,,,,,,🦁🐘 AB Pattern,2 Items Repeat 🔁,🦁🐘🦓 ABC Pattern,3 Items Repeat 🔁,🦁🦁🐘🐘 AABB Pattern,Double Items Repeat 🔁

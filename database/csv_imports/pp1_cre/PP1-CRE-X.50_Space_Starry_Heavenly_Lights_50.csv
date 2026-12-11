@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Space Starry Heavenly Lights 50,Who placed the sun and stars in space?,sun_q1.webp,audio_q1.mp3,1,🙏,Astronauts,Rockets,,,1,,,,,,,
-speak_repeat,Space Starry Heavenly Lights 50,Say out loud: GOD CREATED THE HEAVENS!,heav_speak.webp,audio_q2.mp3,1,God Created The Heavens,,,,,,God Created The Heavens,,,,,,
-matching,Space Starry Heavenly Lights 50,Match heavenly lights!,,,1,,,,,,Sun ☀️,Day,Moon 🌙,Night,Stars ⭐,Sparkle,,
+multiple_choice,Space Starry Heavenly Lights,Who created the heavens?,p1_cre_m50_q1_img.webp,p1_cre_m50_q1_prompt.mp3,1,🙏 God,🚀 Rocket,🤖 Robot,👽 Alien,,,,,,,,,
+multiple_choice,Space Starry Heavenly Lights,What warms the Earth by day?,p1_cre_m50_q2_img.webp,p1_cre_m50_q2_prompt.mp3,2,🌙 Moon,☀️ The Sun,⭐ Stars,❄️ Snow,,,,,,,,,
+multiple_choice,Space Starry Heavenly Lights,What do the heavens declare every day?,p1_cre_m50_q3_img.webp,p1_cre_m50_q3_prompt.mp3,3,😴 Nothing,🌧️ Weather,🙏 The Glory Of God,🎆 Fireworks,,,,,,,,,
+sorting,Space Starry Heavenly Lights,Sort the day lights and night lights!,p1_cre_m50_q4_img.webp,p1_cre_m50_q4_prompt.mp3,1,,,,,,,,☀️ Sun,Day Light ☀️,🌙 Moon,Night Light 🌙,⭐ Stars,Night Light 🌙
+sorting,Space Starry Heavenly Lights,Sort what is in the heavens!,p1_cre_m50_q5_img.webp,p1_cre_m50_q5_prompt.mp3,1,,,,,,,,🪐 Planets,In The Heavens 🌌,🌟 Sparkling Stars,In The Heavens 🌌,🌻 Flowers,On Earth 🌍
+sorting,Space Starry Heavenly Lights,Sort the praise responses!,p1_cre_m50_q6_img.webp,p1_cre_m50_q6_prompt.mp3,1,,,,,,,,👆 Point To The Stars,Praise God 🙏,🙌 Declare His Glory,Praise God 🙏,😠 Ignore The Sky,Not Praise

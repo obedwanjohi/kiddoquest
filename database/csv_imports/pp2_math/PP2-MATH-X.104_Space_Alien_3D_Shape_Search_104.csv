@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Space Alien 3D Shape Search 104,Which satellite is shaped like a RECTANGULAR PRISM?,sat_q1.webp,audio_q1.mp3,1,📦,Pyramid 🔺,Sphere 🪐,,,1,,,,,,,
-speak_repeat,Space Alien 3D Shape Search 104,Say out loud: PRISM SATELLITE HAS SIX FACES!,sat_speak.webp,audio_q2.mp3,1,Prism Satellite Has Six Faces,,,,,,Prism Satellite Has Six Faces,,,,,,
-matching,Space Alien 3D Shape Search 104,Match space 3D!,,,1,,,,,,Prism 📦,Rectangle Faces,Pyramid 🔺,Triangle Faces,Sphere 🪐,Round Surface,,
+multiple_choice,Space Alien 3D Shape Search,Which 3D shape looks like a space rocket booster cylinder?,p2_mth_m40_q1_img.webp,p2_mth_m40_q1_prompt.mp3,1,Cylinder,Cube,Sphere,Pyramid,,,,,,,,,
+multiple_choice,Space Alien 3D Shape Search,Which 3D shape looks like an alien space moon sphere?,p2_mth_m40_q2_img.webp,p2_mth_m40_q2_prompt.mp3,2,Cube,Sphere,Cone,Cylinder,,,,,,,,,
+multiple_choice,Space Alien 3D Shape Search,Which 3D shape looks like a alien pyramid temple?,p2_mth_m40_q3_img.webp,p2_mth_m40_q3_prompt.mp3,3,Sphere,Cylinder,Pyramid,Cube,,,,,,,,,
+sorting,Space Alien 3D Shape Search,Sort the 3D space shapes to their descriptions!,p2_mth_m40_q4_img.webp,p2_mth_m40_q4_prompt.mp3,1,,,,,,,,🚀 Cylinder,Can Roll and Stack 🚀,⚽ Sphere,Can Roll set Free ⚽,📦 Cube,Flat Square Sides 📦
+sorting,Space Alien 3D Shape Search,Match the alien object to its 3D shape!,p2_mth_m40_q5_img.webp,p2_mth_m40_q5_prompt.mp3,1,,,,,,,,🪐 Planet,Sphere 🪐,⛽ Fuel Tank,Cylinder ⛽,🧊 Space Ice Block,Cube 🧊
+sorting,Space Alien 3D Shape Search,Sort 3D shapes by number of flat faces!,p2_mth_m40_q6_img.webp,p2_mth_m40_q6_prompt.mp3,1,,,,,,,,⚽ Sphere,0 Flat Faces ⚽,⛽ Cylinder,2 Flat Circular Faces ⛽,📦 Cube,6 Flat Square Faces 📦

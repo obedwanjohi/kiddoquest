@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Noah and the Great Ark Safari,How many pairs of each animal kind did Noah take into the Ark?,noah_q1.webp,audio_q1.mp3,1,🦒,Ten,One,,,1,,,,,,,
-speak_repeat,Noah and the Great Ark Safari,Say out loud: NOAH OBEYED GOD IN ALL THINGS!,noah_speak.webp,audio_q2.mp3,1,Noah Obeyed God In All Things,,,,,,Noah Obeyed God In All Things,,,,,,
-matching,Noah and the Great Ark Safari,Match Ark facts!,,,1,,,,,,Noah ⛵,Built Ark,Pairs 🦒🦒,Two by Two,Rainbow 🌈,Promise,,
+multiple_choice,Noah and the Great Ark Safari,Who built the great wooden Ark?,p2_cre_m22_q1_img.webp,p2_cre_m22_q1_prompt.mp3,2,🦒 A Giraffe,⛵ Noah,🤖 A Robot,👑 A King,,,,,,,,,
+multiple_choice,Noah and the Great Ark Safari,How did the animals board the Ark?,p2_cre_m22_q2_img.webp,p2_cre_m22_q2_prompt.mp3,3,🦒 All Alone,😱 Running Wild,🦒🦒 Two By Two,🙈 Hiding,,,,,,,,,
+multiple_choice,Noah and the Great Ark Safari,How did Noah obey God's instructions?,p2_cre_m22_q3_img.webp,p2_cre_m22_q3_prompt.mp3,4,😐 Sometimes,😠 His Own Way,😴 Rarely,🙏 Obeyed Every Instruction,,,,,,,,,
+sorting,Noah and the Great Ark Safari,Sort Noah's safari ark story!,p2_cre_m22_q4_img.webp,p2_cre_m22_q4_prompt.mp3,1,,,,,,,,⛵ Wooden Ark,Noah's Vessel ⛵,🦒 Animal Pairs,Two By Two 🦒,🌈 Rainbow Sign,God's Promise 🌈
+sorting,Noah and the Great Ark Safari,Sort the flood and the promise!,p2_cre_m22_q5_img.webp,p2_cre_m22_q5_prompt.mp3,1,,,,,,,,🌧️ Falling Rain,Stormy Waters 🌧️,🕊️ Flying Dove,Olive Leaf 🕊️,🌈 Sky Rainbow,Covenant Promise 🌈
+sorting,Noah and the Great Ark Safari,Sort the ark's safe journey!,p2_cre_m22_q6_img.webp,p2_cre_m22_q6_prompt.mp3,1,,,,,,,,🌊 Flood Waters,Rising Sea 🌊,⛵ Floating Ark,Safe Shelter ⛵,🏔️ Mountain Rest,Dry Land 🏔️

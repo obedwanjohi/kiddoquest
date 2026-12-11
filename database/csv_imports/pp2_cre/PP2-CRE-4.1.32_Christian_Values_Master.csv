@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Christian Values Master,Tap the GOLDEN VALUES TROPHY for practicing Love & Kindness!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Christian Values Master,Say out loud: I LIVE MY CHRISTIAN VALUES!,val_speak.webp,audio_q2.mp3,1,I Live My Christian Values,,,,,,I Live My Christian Values,,,,,,
-matching,Christian Values Master,Match Christian values!,,,1,,,,,,Love ❤️,God & People,Prayer 🙏,Daily Talk,Sharing 🤝,Generous,,
+multiple_choice,Christian Values Master,What does Jesus teach us to do for one another?,p2_cre_m32_q1_img.webp,p2_cre_m32_q1_prompt.mp3,3,⚔️ Fight Others,🙈 Ignore Others,💖 Love One Another,💬 Gossip About Others,,,,,,,,,
+multiple_choice,Christian Values Master,What should our mouths always speak?,p2_cre_m32_q2_img.webp,p2_cre_m32_q2_prompt.mp3,1,🗣️ The Truth,🎭 Silly Stories,🤥 Lies,🤐 Secrets,,,,,,,,,
+multiple_choice,Christian Values Master,What do we show when we help at home?,p2_cre_m32_q3_img.webp,p2_cre_m32_q3_prompt.mp3,2,💤 Laziness,🙏 Honor To Mommy And Daddy,😡 Anger,🎮 Love Of Games,,,,,,,,,
+sorting,Christian Values Master,Sort the value to its action!,p2_cre_m32_q4_img.webp,p2_cre_m32_q4_prompt.mp3,1,,,,,,,,❤️ Love Value,Care For Others ❤️,🙏 Prayer Value,Talk To God 🙏,🤝 Sharing Value,Give To Friends 🤝
+sorting,Christian Values Master,Sort more values we live!,p2_cre_m32_q5_img.webp,p2_cre_m32_q5_prompt.mp3,1,,,,,,,,🗣️ Honesty Value,Speak Truth 🗣️,⛪ Church Value,Worship Sunday ⛪,🧹 Helping Value,Honor Parents 🧹
+sorting,Christian Values Master,Sort the champion's faith!,p2_cre_m32_q6_img.webp,p2_cre_m32_q6_prompt.mp3,1,,,,,,,,✝️ Jesus Savior,Perfect Example ✝️,📖 Holy Bible,God's Guidance 📖,🏆 Values Champion,Live Like Jesus 🏆

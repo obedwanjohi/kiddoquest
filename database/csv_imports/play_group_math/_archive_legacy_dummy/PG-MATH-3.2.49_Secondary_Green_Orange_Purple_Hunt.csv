@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Secondary Green Orange Purple Hunt,What color are garden leaves?,pg_mth_m49_q1_img.webp,pg_mth_m49_q1_prompt.mp3,2,❤️ Red,💚 Green,💙 Blue,💛 Yellow,,,,,,,,,
+multiple_choice,Secondary Green Orange Purple Hunt,What color is a crunchy carrot?,pg_mth_m49_q2_img.webp,pg_mth_m49_q2_prompt.mp3,3,💚 Green,💜 Purple,🧡 Orange,💛 Yellow,,,,,,,,,
+multiple_choice,Secondary Green Orange Purple Hunt,What color are sweet grapes?,pg_mth_m49_q3_img.webp,pg_mth_m49_q3_prompt.mp3,4,🧡 Orange,💚 Green,❤️ Red,💜 Purple,,,,,,,,,
+sorting,Secondary Green Orange Purple Hunt,Sort the garden colors!,pg_mth_m49_q4_img.webp,pg_mth_m49_q4_prompt.mp3,1,,,,,,,,🍃 Leaf,Green 💚,🐸 Frog,Green 💚,🥕 Carrot,Orange 🧡
+sorting,Secondary Green Orange Purple Hunt,Sort the orange and purple things!,pg_mth_m49_q5_img.webp,pg_mth_m49_q5_prompt.mp3,1,,,,,,,,🎃 Pumpkin,Orange 🧡,🍇 Grapes,Purple 💜,🍊 Orange Fruit,Orange 🧡
+sorting,Secondary Green Orange Purple Hunt,Garden hunt! Sort what you find!,pg_mth_m49_q6_img.webp,pg_mth_m49_q6_prompt.mp3,1,,,,,,,,🍆 Eggplant,Purple 💜,🐢 Turtle,Green 💚,🫐 Plum,Purple 💜

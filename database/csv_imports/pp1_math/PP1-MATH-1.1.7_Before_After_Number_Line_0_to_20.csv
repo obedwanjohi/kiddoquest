@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Before After Number Line 0 to 20,Which number comes AFTER 7 on the number line: 6 7 _ 9?,seq_q1.webp,audio_q1.mp3,1,8,7,9,,,,,,,,,,
-complete_pattern,Before After Number Line 0 to 20,Which number comes BEFORE 15: _ 15 16 17?,seq_q2.webp,audio_q2.mp3,1,14,15,13,,,,,,,,,,
-speak_repeat,Before After Number Line 0 to 20,Say out loud: BEFORE AND AFTER!,before_speak.webp,audio_q3.mp3,1,Before and After,,,,,,Before and After,,,,,,
-matching,Before After Number Line 0 to 20,Match numbers to what comes next!,,,1,,,,,,ops,4,5,9,10,14,15,
+multiple_choice,Before After Number Line 0 to 20,Which number comes directly after 14 on the number line?,p1_mth_m7_q1_img.webp,p1_mth_m7_q1_prompt.mp3,3,13,14,15,16,,,,,,,,,,
+multiple_choice,Before After Number Line 0 to 20,Which number comes directly before 10 on the number line?,p1_mth_m7_q2_img.webp,p1_mth_m7_q2_prompt.mp3,2,8,9,10,11,,,,,,,,,,
+multiple_choice,Before After Number Line 0 to 20,Which number sits between 18 and 20 on the number line?,p1_mth_m7_q3_img.webp,p1_mth_m7_q3_prompt.mp3,3,17,18,19,20,,,,,,,,,,
+sorting,Before After Number Line 0 to 20,Sort before and after numbers!,p1_mth_m7_q4_img.webp,p1_mth_m7_q4_prompt.mp3,1,,,,,,,,9️⃣ Before 10,Comes Before ⬅️,1️⃣1️⃣ After 10,Comes After ➡️,1️⃣5️⃣ After 14,Comes After ➡️
+sorting,Before After Number Line 0 to 20,Sort number positions on the line!,p1_mth_m7_q5_img.webp,p1_mth_m7_q5_prompt.mp3,1,,,,,,,,0️⃣ Start,Start of Line 🏁,1️⃣0️⃣ Middle,Middle of Line 📍,2️⃣0️⃣ End,End of Line 🎯
+sorting,Before After Number Line 0 to 20,Sort numbers by order!,p1_mth_m7_q6_img.webp,p1_mth_m7_q6_prompt.mp3,1,,,,,,,,5️⃣ Five,Small Position 🔢,1️⃣2️⃣ Twelve,Middle Position 🔢,1️⃣9️⃣ Nineteen,High Position 🔢

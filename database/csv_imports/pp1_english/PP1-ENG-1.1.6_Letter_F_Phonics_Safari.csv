@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter F Phonics Safari,Which picture starts with the /f/ sound?,fish_q1.webp,audio_q1.mp3,1,🐟,Goat 🐐,Hippo 🦛,,,1,,,,,,,
-multiple_choice,Letter F Phonics Safari,Tap the uppercase letter F!,letterF.webp,audio_q2.mp3,1,F,E,G,,,1,,,,,,,
-speak_repeat,Letter F Phonics Safari,Say out loud clearly: /f/ /f/ FISH!,fish_speak.webp,audio_q3.mp3,1,/f/ /f/ Fish,,,,,,/f/ /f/ Fish,,,,,,
-matching,Letter F Phonics Safari,Match Uppercase F to Lowercase f!,,,1,,,,,,F,f,E,e,G,g,,
+multiple_choice,Letter F Phonics Safari,Which word starts with the /f/ sound like in Fish?,p1_eng_m6_q1_img.webp,p1_eng_m6_q1_prompt.mp3,2,Elephant,Fish,Goat,Hat,,,,,,,,,,
+multiple_choice,Letter F Phonics Safari,Which uppercase letter is F?,p1_eng_m6_q2_img.webp,p1_eng_m6_q2_prompt.mp3,2,E,F,G,H,,,,,,,,,,
+multiple_choice,Letter F Phonics Safari,Which jumping amphibian starts with letter F?,p1_eng_m6_q3_img.webp,p1_eng_m6_q3_prompt.mp3,2,Duck,Frog,Goat,Hat,,,,,,,,,,
+sorting,Letter F Phonics Safari,Sort letter F words and non-F words!,p1_eng_m6_q4_img.webp,p1_eng_m6_q4_prompt.mp3,1,,,,,,,,🐟 Fish,Letter F Word 🄵,🐸 Frog,Letter F Word 🄵,🐘 Elephant,Letter E Word 🄴
+sorting,Letter F Phonics Safari,Sort uppercase F and lowercase f!,p1_eng_m6_q5_img.webp,p1_eng_m6_q5_prompt.mp3,1,,,,,,,,🄵 Capital F,Uppercase 🄵,ⓕ Small f,Lowercase ⓕ,🄴 Capital E,Letter E 🄴
+sorting,Letter F Phonics Safari,Sort F phonics objects!,p1_eng_m6_q6_img.webp,p1_eng_m6_q6_prompt.mp3,1,,,,,,,,🚩 Flag,F Sound 🚩,🦊 Fox,F Sound 🦊,🐱 Cat,C Sound 🐱

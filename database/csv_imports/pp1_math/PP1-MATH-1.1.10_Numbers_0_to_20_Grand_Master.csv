@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Numbers 0 to 20 Grand Master,Tap the GOLDEN NUMBER TROPHY for mastering Numbers 0 to 20!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Numbers 0 to 20 Grand Master,Say out loud: I CAN COUNT TO TWENTY!,master_speak.webp,audio_q2.mp3,1,I Can Count To Twenty,,,,,,I Can Count To Twenty,,,,,,
-matching,Numbers 0 to 20 Grand Master,Match numbers 0-20 summary!,,,1,,,,,,ops,0,Zero,10,Ten,20,Twenty,
+multiple_choice,Numbers 0 to 20 Grand Master,Which number comes after 19?,p1_mth_m10_q1_img.webp,p1_mth_m10_q1_prompt.mp3,3,18,19,20,21,,,,,,,,,,
+multiple_choice,Numbers 0 to 20 Grand Master,Which number comes just before 15?,p1_mth_m10_q2_img.webp,p1_mth_m10_q2_prompt.mp3,2,13,14,15,16,,,,,,,,,,
+multiple_choice,Numbers 0 to 20 Grand Master,Count all 20 golden stars! How many stars total?,p1_mth_m10_q3_img.webp,p1_mth_m10_q3_prompt.mp3,3,18,19,20,21,,,,,,,,,,
+sorting,Numbers 0 to 20 Grand Master,Sort number milestones 0 to 20!,p1_mth_m10_q4_img.webp,p1_mth_m10_q4_prompt.mp3,1,,,,,,,,0️⃣ Zero,Starting Point 🏁,1️⃣0️⃣ Ten,Midpoint 📍,2️⃣0️⃣ Twenty,Grand Master End 🏆
+sorting,Numbers 0 to 20 Grand Master,Sort single-digit and double-digit numbers!,p1_mth_m10_q5_img.webp,p1_mth_m10_q5_prompt.mp3,1,,,,,,,,5️⃣ Five,Single Digit 🔢,1️⃣5️⃣ Fifteen,Double Digit 🔢,2️⃣0️⃣ Twenty,Double Digit 🔢
+sorting,Numbers 0 to 20 Grand Master,Sort master counts!,p1_mth_m10_q6_img.webp,p1_mth_m10_q6_prompt.mp3,1,,,,,,,,🦕 5 Dinos,Group 0-5 🦕,🪙 10 Coins,Group 6-10 🪙,⭐ 20 Stars,Group 11-20 ⭐

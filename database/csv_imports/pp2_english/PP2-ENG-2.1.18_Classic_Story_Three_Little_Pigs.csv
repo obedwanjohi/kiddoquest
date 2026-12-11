@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Classic Story Three Little Pigs,Which house was strong and could not be blown down by the wolf?,brick_q1.webp,audio_q1.mp3,1,🧱,🌾,🪵,,,1,,,,,,,
-speak_repeat,Classic Story Three Little Pigs,Say out loud clearly: BRICK HOUSE IS STRONG!,pig_speak.webp,audio_q2.mp3,1,Brick House Is Strong,,,,,,Brick House Is Strong,,,,,,
-matching,Classic Story Three Little Pigs,Match pig houses!,,,1,,,,,,Straw House 🌾,Blew Down,🪵,Blew Down,🧱,Safe & Strong,,
+multiple_choice,Classic Story Three Little Pigs,Which house material could NOT be blown down by the wolf?,p2_eng_m18_q1_img.webp,p2_eng_m18_q1_prompt.mp3,1,Brick House,Straw House,Stick House,Paper House,,,,,,,,,
+multiple_choice,Classic Story Three Little Pigs,Which animal huffed and puffed to blow houses down?,p2_eng_m18_q2_img.webp,p2_eng_m18_q2_prompt.mp3,2,Big Bear,Big Bad Wolf,Big Fox,Big Lion,,,,,,,,,
+multiple_choice,Classic Story Three Little Pigs,How many little pigs are in the story?,p2_eng_m18_q3_img.webp,p2_eng_m18_q3_prompt.mp3,3,1 Pig,2 Pigs,3 Pigs,4 Pigs,,,,,,,,,
+sorting,Classic Story Three Little Pigs,Sort the houses by strength from weakest to strongest!,p2_eng_m18_q4_img.webp,p2_eng_m18_q4_prompt.mp3,1,,,,,,,,🌾 Straw House,Weakest 🌾,🪵 Stick House,Medium 🪵,🧱 Brick House,Strongest 🧱
+sorting,Classic Story Three Little Pigs,Match pigs to their house building material!,p2_eng_m18_q5_img.webp,p2_eng_m18_q5_prompt.mp3,1,,,,,,,,🐷 1st Little Pig,Straw 🌾,🐷 2nd Little Pig,Sticks 🪵,🐷 3rd Little Pig,Bricks 🧱
+sorting,Classic Story Three Little Pigs,Sort story sequence steps!,p2_eng_m18_q6_img.webp,p2_eng_m18_q6_prompt.mp3,1,,,,,,,,🏠 Build Houses,1st Step 🏠,🐺 Wolf Huffs and Puffs,2nd Step 🐺,🎉 Pigs Safe in Brick House,3rd Step 🎉

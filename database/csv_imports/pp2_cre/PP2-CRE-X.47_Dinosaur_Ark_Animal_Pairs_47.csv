@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Ark Animal Pairs 47,Who obeyed God to build the Ark for animals?,noah_q1.webp,audio_q1.mp3,1,Noah ⛵,Peter,Paul,,,1,,,,,,,
-speak_repeat,Dinosaur Ark Animal Pairs 47,Say out loud: GOD SAVED NOAH AND ANIMALS!,noah_speak.webp,audio_q2.mp3,1,God Saved Noah and Animals,,,,,,God Saved Noah and Animals,,,,,,
-matching,Dinosaur Ark Animal Pairs 47,Match Ark animals!,,,1,,,,,,Noah ⛵,Built Ark,Pairs 🦕🦕,Two by Two,Rainbow 🌈,Promise,,
+multiple_choice,Dinosaur Ark Animal Pairs,What did Noah build in obedience?,p2_cre_m47_q1_img.webp,p2_cre_m47_q1_prompt.mp3,4,🏰 A Castle,🏠 A Small Hut,🗼 A Tower,⛵ The Mighty Ark,,,,,,,,,
+multiple_choice,Dinosaur Ark Animal Pairs,How did the animal pairs enter the Ark?,p2_cre_m47_q2_img.webp,p2_cre_m47_q2_prompt.mp3,3,🦕 All Alone,🏃 Racing Wildly,🦕🦕 Two By Two,🙈 Hiding,,,,,,,,,
+multiple_choice,Dinosaur Ark Animal Pairs,What is the sign of God's holy promise?,p2_cre_m47_q3_img.webp,p2_cre_m47_q3_prompt.mp3,1,🌈 The Rainbow,⚡ Lightning,☁️ A Dark Cloud,🌪️ A Tornado,,,,,,,,,
+sorting,Dinosaur Ark Animal Pairs,Sort the animal pairs!,p2_cre_m47_q4_img.webp,p2_cre_m47_q4_prompt.mp3,1,,,,,,,,🦕 Dino Pair,Two By Two ⛵,🐘 Elephant Pair,Two By Two ⛵,🦒 Giraffe Pair,Two By Two ⛵
+sorting,Dinosaur Ark Animal Pairs,Sort who was safe inside!,p2_cre_m47_q5_img.webp,p2_cre_m47_q5_prompt.mp3,1,,,,,,,,👨‍👩‍👧 Noah's Family,Safe Inside ⛵,🦒 Animal Pairs,Safe Inside ⛵,⛵ Wooden Ark,God's Shelter ⛵
+sorting,Dinosaur Ark Animal Pairs,Sort God's promise truths!,p2_cre_m47_q6_img.webp,p2_cre_m47_q6_prompt.mp3,1,,,,,,,,🌈 Sky Rainbow,God's Promise 🌈,🛡️ Divine Protection,God's Promise 🛡️,🕊️ White Dove,Peace Branch 🕊️

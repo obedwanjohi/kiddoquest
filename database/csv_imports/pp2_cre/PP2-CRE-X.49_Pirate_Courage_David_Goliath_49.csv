@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Pirate Courage David Goliath 49,How did young David defeat giant Goliath?,dave_q1.webp,audio_q1.mp3,1,🙏,SWORD,Armor,,,1,,,,,,,
-speak_repeat,Pirate Courage David Goliath 49,Say out loud: GOD GIVES ME COURAGE!,cour_speak.webp,audio_q2.mp3,1,God Gives Me Courage,,,,,,God Gives Me Courage,,,,,,
-matching,Pirate Courage David Goliath 49,Match David courage!,,,1,,,,,,David 👦,Faith,Goliath 👹,Giant,Victory 🏆,Gods Power,,
+multiple_choice,Pirate Courage David Goliath,David faced Goliath with...?,p2_cre_m49_q1_img.webp,p2_cre_m49_q1_prompt.mp3,2,🛡️ Giant Weapons,🙏 Unshakeable Faith,⚔️ Big Swords,💪 Muscles,,,,,,,,,
+multiple_choice,Pirate Courage David Goliath,What does God give when we call on Him?,p2_cre_m49_q2_img.webp,p2_cre_m49_q2_prompt.mp3,4,😴 Sleepiness,🍕 Snacks,🏃 Speed,💪 Brave Courage,,,,,,,,,
+multiple_choice,Pirate Courage David Goliath,David's victory came from...?,p2_cre_m49_q3_img.webp,p2_cre_m49_q3_prompt.mp3,1,🙏 God's Power,🍀 Luck,🎯 Skill Only,😂 Chance,,,,,,,,,
+sorting,Pirate Courage David Goliath,Sort the faith choices!,p2_cre_m49_q4_img.webp,p2_cre_m49_q4_prompt.mp3,1,,,,,,,,👦 David Faced Giant,Unshaken Faith 👦,🙏 Prayed To God,Unshaken Faith 🙏,🪨 Smooth River Stone,Victory Weapon 🪨
+sorting,Pirate Courage David Goliath,Sort the bold moves!,p2_cre_m49_q5_img.webp,p2_cre_m49_q5_prompt.mp3,1,,,,,,,,🗣️ Speak Boldly,God's Courage 🗣️,🪨 Stand Strong,God's Courage 🪨,💪 Trust God's Power,God's Courage 💪
+sorting,Pirate Courage David Goliath,Sort the victory!,p2_cre_m49_q6_img.webp,p2_cre_m49_q6_prompt.mp3,1,,,,,,,,🏆 God Gives Victory,Courage Wins 🏆,💪 Stand Brave,Courage Wins 💪,🎉 Praise The Lord,Courage Wins 🎉

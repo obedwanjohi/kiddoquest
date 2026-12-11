@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Singing Praise Songs,What do we do with our hands when we sing praise?,pg_cre_m32_q1_img.webp,pg_cre_m32_q1_prompt.mp3,1,👏 Clap Hands,🙈 Hide Eyes,😴 Go Sleep,🙊 Stay Quiet,,,,,,,,,,
+multiple_choice,Singing Praise Songs,What instrument does Leo play in church?,pg_cre_m32_q2_img.webp,pg_cre_m32_q2_prompt.mp3,2,🥁 Drum,🎹 Piano,🎸 Guitar,🎺 Trumpet,,,,,,,,,,
+multiple_choice,Singing Praise Songs,What kind of noise do we make for God?,pg_cre_m32_q3_img.webp,pg_cre_m32_q3_prompt.mp3,3,😢 Sad Noise,😡 Angry Noise,🎵 Joyful Noise,😴 Sleepy Noise,,,,,,,,,,
+sorting,Singing Praise Songs,Sort the ways we praise God!,pg_cre_m32_q4_img.webp,pg_cre_m32_q4_prompt.mp3,1,,,,,,,,🎤 Sing A Song,We Praise 🎶,😡 Angry Shout,Not Praise 😠,👏 Clap Hands,We Praise 🎶
+sorting,Singing Praise Songs,Sort the joyful sounds!,pg_cre_m32_q5_img.webp,pg_cre_m32_q5_prompt.mp3,1,,,,,,,,🎵 Singing Praise,Joyful Noise 🎵,😢 Crying Loud,Not Joyful 😢,🎶 Happy Music,Joyful Noise 🎵
+sorting,Singing Praise Songs,Sort the praise time and play time!,pg_cre_m32_q6_img.webp,pg_cre_m32_q6_prompt.mp3,1,,,,,,,,🎹 Play Piano,Praise Time 🎶,🧸 Play With Toys,Play Time 🧸,👏 Clap And Sing,Praise Time 🎶

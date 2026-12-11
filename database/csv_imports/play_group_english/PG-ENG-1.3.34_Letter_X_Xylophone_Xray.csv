@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter X Box,Which letter makes the /ks/ sound in X X X - /ks/ /ks/ /ks/ - Box Box?,letter_x_card.webp,audio_q1.mp3,1,X,W,Y,,,1,,,,,,,
-multiple_choice,Letter X Box,Touch the gift box with the /ks/ sound for letter X!,box_x.webp,audio_q2.mp3,1,Box,Watch,Yo-yo,,,1,,,,,,,
-multiple_choice,Letter X Box,Listen to the song: X X X - /ks/ /ks/ /ks/ - Box!,box_song.webp,audio_q3.mp3,1,Box,Van,Train,,,1,,,,,,,
-speak_repeat,Letter X Box,Say the phonics song chant: X X X - BOX!,speak_box_x.webp,audio_q4.mp3,1,Box,,,,,,Box,,,,,,
-speak_repeat,Letter X Box,Say out loud clearly: LETTER X!,speak_letter_x.webp,audio_q5.mp3,1,Letter X,,,,,,Letter X,,,,,,
-matching,Letter X Box,Match letter X to Box!,,,1,,,,,,,,X,X,Box,Box,sound /ks/,Box
-matching,Letter X Box,Match letter X sound /ks/!,,,1,,,,,,,,X,X,/ks/ /ks/ /ks/,Box,Box,Box
+multiple_choice,Letter X — Xylophone & X-Ray,Which letter makes the /ks/ sound as in Xylophone?,pg_eng_m34_q1_img.webp,pg_eng_m34_q1_prompt.mp3,1,🔤 X,🔤 Y,🔤 Z,🔤 W,,,,,,,,,,
+multiple_choice,Letter X — Xylophone & X-Ray,Which musical instrument starts with the letter X?,pg_eng_m34_q2_img.webp,pg_eng_m34_q2_prompt.mp3,1,🎹 Xylophone,🐷 Pig,🌹 Rose,⭐ Star,,,,,,,,,,
+multiple_choice,Letter X — Xylophone & X-Ray,X is for X-Ray! What bone picture starts with letter X?,pg_eng_m34_q3_img.webp,pg_eng_m34_q3_prompt.mp3,3,🍕 Pizza,🎈 Balloon,🦴 Bone X-Ray,🧸 Teddy,,,,,,,,,,
+sorting,Letter X — Xylophone & X-Ray,Sort the words! Which ones start with the letter X?,pg_eng_m34_q4_img.webp,pg_eng_m34_q4_prompt.mp3,1,,,,,,,,🎹 Xylophone,Letter X Words 🎼,🐱 Cat,Other Words,🦴 X-Ray,Letter X Words 🎼
+sorting,Letter X — Xylophone & X-Ray,Sort the music room words!,pg_eng_m34_q5_img.webp,pg_eng_m34_q5_prompt.mp3,1,,,,,,,,🎹 Xylophone,Letter X Words 🎼,🥁 Drum,Other Words,🦴 X-Ray Picture,Letter X Words 🎼
+sorting,Letter X — Xylophone & X-Ray,Sort the sounds! Which ones say /ks/?,pg_eng_m34_q6_img.webp,pg_eng_m34_q6_prompt.mp3,1,,,,,,,,🗣️ /ks/ /ks/ X,X Sound 👂,🗣️ /s/ /s/ S,Other Sound,🗣️ /ks/ Xylophone,X Sound 👂

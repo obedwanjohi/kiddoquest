@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Phonics Mastery CVC Words 36,Blend /p/ /i/ /g/. What animal is it?,pig_q1.webp,audio_q1.mp3,1,PIG 🐷,DOG 🐕,CAT 🐱,,,1,,,,,,,
-speak_repeat,Phonics Mastery CVC Words 36,Say out loud: /p/ /i/ /g/ PIG!,pig_speak.webp,audio_q2.mp3,1,Pig,,,,,,Pig,,,,,,
-matching,Phonics Mastery CVC Words 36,Match CVC words!,,,1,,,,,,PIG,🐷,DOG,🐕,CAT,🐱,,
+multiple_choice,Phonics Mastery CVC Words 36,Which CVC word matches the bright yellow sky star: S - U - N?,p2_eng_m36_q1_img.webp,p2_eng_m36_q1_prompt.mp3,1,Sun,Bun,Run,Fun,,,,,,,,,
+multiple_choice,Phonics Mastery CVC Words 36,Which CVC word matches writing ink tool: P - E - N?,p2_eng_m36_q2_img.webp,p2_eng_m36_q2_prompt.mp3,2,Sun,Pen,Ten,Hen,,,,,,,,,
+multiple_choice,Phonics Mastery CVC Words 36,Which CVC word matches water bucket cup: J - U - G?,p2_eng_m36_q3_img.webp,p2_eng_m36_q3_prompt.mp3,3,Sun,Pen,Jug,Mug,,,,,,,,,
+sorting,Phonics Mastery CVC Words 36,Sort letters to spell master word SUN!,p2_eng_m36_q4_img.webp,p2_eng_m36_q4_prompt.mp3,1,,,,,,,,🔤 S,Start 🔤,🔤 U,Vowel 🔤,🔤 N,End 🔤
+sorting,Phonics Mastery CVC Words 36,Match master CVC words to picture clues!,p2_eng_m36_q5_img.webp,p2_eng_m36_q5_prompt.mp3,1,,,,,,,,☀️ SUN,Golden Sun ☀️,🖊️ PEN,Ink Pen 🖊️,🏺 JUG,Water Jug 🏺
+sorting,Phonics Mastery CVC Words 36,"Sort master CVC words by vowel sound (E, U)!",p2_eng_m36_q6_img.webp,p2_eng_m36_q6_prompt.mp3,1,,,,,,,,🖊️ PEN,Short E Vowel 🖊️,☀️ SUN,Short U Vowel ☀️,🏺 JUG,Short U Vowel (Alphabetical) 🏺

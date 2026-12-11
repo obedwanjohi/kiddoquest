@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Sight Words In On Under,Where is the cat in the picture: IN the box or UNDER it?,box_q1.webp,audio_q1.mp3,1,📦,UNDER the box,ON the box,,,1,,,,,,,
-speak_repeat,Sight Words In On Under,Say out loud clearly: CAT IS IN THE BOX!,box_speak.webp,audio_q2.mp3,1,Cat Is In The Box,,,,,,Cat Is In The Box,,,,,,
-matching,Sight Words In On Under,Match prepositions!,,,1,,,,,,IN 📦,Inside,ON 🪑,Top,UNDER 🛋️,Below,,
+multiple_choice,Sight Words In On Under,The cat is __ the box (inside). Which preposition sight word is it?,p1_eng_m34_q1_img.webp,p1_eng_m34_q1_prompt.mp3,1,In,On,Under,At,,,,,,,,,,
+multiple_choice,Sight Words In On Under,The book is __ the table (resting on top). Which sight word is it?,p1_eng_m34_q2_img.webp,p1_eng_m34_q2_prompt.mp3,2,In,On,Under,By,,,,,,,,,,
+multiple_choice,Sight Words In On Under,The dog is __ the bed (beneath). Which sight word is it?,p1_eng_m34_q3_img.webp,p1_eng_m34_q3_prompt.mp3,3,In,On,Under,Over,,,,,,,,,,
+sorting,Sight Words In On Under,Sort spatial sight words!,p1_eng_m34_q4_img.webp,p1_eng_m34_q4_prompt.mp3,1,,,,,,,,📥 IN,Interior Position 📥,🔝 ON,Surface Position 🔝,⏬ UNDER,Below Position ⏬
+sorting,Sight Words In On Under,Sort preposition phrases!,p1_eng_m34_q5_img.webp,p1_eng_m34_q5_prompt.mp3,1,,,,,,,,📦 IN THE BOX,Inside Position 📦,🪑 ON THE CHAIR,Top Surface 🪑,🛌 UNDER THE BED,Beneath Position 🛌
+sorting,Sight Words In On Under,Sort spatial sight word cards!,p1_eng_m34_q6_img.webp,p1_eng_m34_q6_prompt.mp3,1,,,,,,,,🪪 IN,Preposition Card 🪪,🪪 ON,Preposition Card 🪪,🪪 UNDER,Preposition Card 🪪

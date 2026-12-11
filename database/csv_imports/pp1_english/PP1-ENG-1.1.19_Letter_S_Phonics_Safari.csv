@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter S Phonics Safari,Which picture starts with the /s/ sound?,sun_q1.webp,audio_q1.mp3,1,☀️,Tree 🌳,Turtle 🐢,,,1,,,,,,,
-multiple_choice,Letter S Phonics Safari,Tap the uppercase letter S!,letterS.webp,audio_q2.mp3,1,S,R,T,,,1,,,,,,,
-speak_repeat,Letter S Phonics Safari,Say out loud clearly: /s/ /s/ SUN!,sun_speak.webp,audio_q3.mp3,1,/s/ /s/ Sun,,,,,,/s/ /s/ Sun,,,,,,
-matching,Letter S Phonics Safari,Match Uppercase S to Lowercase s!,,,1,,,,,,S,s,R,r,T,t,,
+multiple_choice,Letter S Phonics Safari,Which word starts with the /s/ sound like in Sun?,p1_eng_m19_q1_img.webp,p1_eng_m19_q1_prompt.mp3,2,Rabbit,Sun,Tiger,Umbrella,,,,,,,,,,
+multiple_choice,Letter S Phonics Safari,Which uppercase letter is S?,p1_eng_m19_q2_img.webp,p1_eng_m19_q2_prompt.mp3,4,P,Q,R,S,,,,,,,,,,
+multiple_choice,Letter S Phonics Safari,Which slithering reptile starts with letter S?,p1_eng_m19_q3_img.webp,p1_eng_m19_q3_prompt.mp3,2,Lizard,Snake,Frog,Turtle,,,,,,,,,,
+sorting,Letter S Phonics Safari,Sort letter S words and non-S words!,p1_eng_m19_q4_img.webp,p1_eng_m19_q4_prompt.mp3,1,,,,,,,,☀️ Yellow Sun,Letter S Word 🅂,🐍 Slithering Snake,Letter S Word 🅂,🐰 Bunny Rabbit,Letter R Word 🅁
+sorting,Letter S Phonics Safari,Sort uppercase S and lowercase s!,p1_eng_m19_q5_img.webp,p1_eng_m19_q5_prompt.mp3,1,,,,,,,,🅂 Capital S,Uppercase 🅂,ⓢ Small s,Lowercase ⓢ,🅁 Capital R,Letter R 🅁
+sorting,Letter S Phonics Safari,Sort S phonics objects!,p1_eng_m19_q6_img.webp,p1_eng_m19_q6_prompt.mp3,1,,,,,,,,⭐ Golden Star,S Sound ⭐,🧦 Pair of Socks,S Sound 🧦,⚽ Ball,B Sound ⚽

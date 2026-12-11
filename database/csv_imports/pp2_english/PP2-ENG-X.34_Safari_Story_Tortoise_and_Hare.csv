@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Safari Story Tortoise and Hare 34,Who won the safari race by moving slow and steady?,tort_q1.webp,audio_q1.mp3,1,🐢,🐇,Lion 🦁,,,1,,,,,,,
-speak_repeat,Safari Story Tortoise and Hare 34,Say out loud: TORTOISE WON THE SAFARI RACE!,tort_speak.webp,audio_q2.mp3,1,Tortoise Won The Safari Race,,,,,,Tortoise Won The Safari Race,,,,,,
-matching,Safari Story Tortoise and Hare 34,Match safari story!,,,1,,,,,,Tortoise 🐢,Winner,Hare 🐇,Slept,Moral 🏆,Keep Going,,
+multiple_choice,Safari Story Tortoise and Hare,"On safari, who ran very fast at first: Hare or Tortoise?",p2_eng_m34_q1_img.webp,p2_eng_m34_q1_prompt.mp3,1,Hare,Tortoise,Lion,Elephant,,,,,,,,,
+multiple_choice,Safari Story Tortoise and Hare,Where did Hare take a rest on safari?,p2_eng_m34_q2_img.webp,p2_eng_m34_q2_prompt.mp3,2,In river,Under tree,In car,On rock,,,,,,,,,
+multiple_choice,Safari Story Tortoise and Hare,Who won the safari race overall?,p2_eng_m34_q3_img.webp,p2_eng_m34_q3_prompt.mp3,3,Hare,Cheetah,Tortoise,Zebra,,,,,,,,,
+sorting,Safari Story Tortoise and Hare,Sort safari race steps in order!,p2_eng_m34_q4_img.webp,p2_eng_m34_q4_prompt.mp3,1,,,,,,,,🚩 Start Line,Step 1 🚩,💤 Hare Naps,Step 2 💤,🏆 Tortoise Wins,Step 3 🏆
+sorting,Safari Story Tortoise and Hare,Match safari characters to speed traits!,p2_eng_m34_q5_img.webp,p2_eng_m34_q5_prompt.mp3,1,,,,,,,,🐇 Hare,Fast Runner 🐇,🐢 Tortoise,Slow Walker 🐢,🌳 Tree,Shady Spot 🌳
+sorting,Safari Story Tortoise and Hare,Sort safari story words alphabetically!,p2_eng_m34_q6_img.webp,p2_eng_m34_q6_prompt.mp3,1,,,,,,,,🐇 Hare,First (H) 🐇,🏁 Race,Second (R) 🏁,🐢 Tortoise,Third (T) 🐢

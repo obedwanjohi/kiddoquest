@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter D Phonics Safari,Which picture starts with the /d/ sound?,dog_q1.webp,audio_q1.mp3,1,🐶,Elephant 🐘,Fish 🐟,,,1,,,,,,,
-multiple_choice,Letter D Phonics Safari,Tap the uppercase letter D!,letterD.webp,audio_q2.mp3,1,D,C,B,,,1,,,,,,,
-speak_repeat,Letter D Phonics Safari,Say out loud clearly: /d/ /d/ DOG!,dog_speak.webp,audio_q3.mp3,1,/d/ /d/ Dog,,,,,,/d/ /d/ Dog,,,,,,
-matching,Letter D Phonics Safari,Match Uppercase D to Lowercase d!,,,1,,,,,,D,d,C,c,B,b,,
+multiple_choice,Letter D Phonics Safari,Which word starts with the /d/ sound like in Dog?,p1_eng_m4_q1_img.webp,p1_eng_m4_q1_prompt.mp3,2,Cat,Dog,Elephant,Fish,,,,,,,,,,
+multiple_choice,Letter D Phonics Safari,Which uppercase letter is D?,p1_eng_m4_q2_img.webp,p1_eng_m4_q2_prompt.mp3,4,A,B,C,D,,,,,,,,,,
+multiple_choice,Letter D Phonics Safari,Which bird quacks and starts with letter D?,p1_eng_m4_q3_img.webp,p1_eng_m4_q3_prompt.mp3,2,Cat,Duck,Fish,Goat,,,,,,,,,,
+sorting,Letter D Phonics Safari,Sort letter D words and non-D words!,p1_eng_m4_q4_img.webp,p1_eng_m4_q4_prompt.mp3,1,,,,,,,,🐶 Dog,Letter D Word 🄳,🦆 Duck,Letter D Word 🄳,🐱 Cat,Letter C Word 🄲
+sorting,Letter D Phonics Safari,Sort uppercase D and lowercase d!,p1_eng_m4_q5_img.webp,p1_eng_m4_q5_prompt.mp3,1,,,,,,,,🄳 Capital D,Uppercase 🄳,ⓓ Small d,Lowercase ⓓ,🄲 Capital C,Letter C 🄲
+sorting,Letter D Phonics Safari,Sort D phonics objects!,p1_eng_m4_q6_img.webp,p1_eng_m4_q6_prompt.mp3,1,,,,,,,,🥁 Drum,D Sound 🥁,🐬 Dolphin,D Sound 🐬,🍎 Apple,A Sound 🍎

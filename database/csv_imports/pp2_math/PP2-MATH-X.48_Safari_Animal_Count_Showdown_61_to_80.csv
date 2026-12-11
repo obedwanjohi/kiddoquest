@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-count_objects,Safari Animal Count Showdown 61 to 80 48,Count all 70 zebras running on the savannah!,zebra70.webp,audio_q1.mp3,1,70,65,75,,🦓,70,,,,,,,
-speak_repeat,Safari Animal Count Showdown 61 to 80 48,Say out loud: SEVENTY ZEBRAS ON SAFARI!,zeb_speak.webp,audio_q2.mp3,1,Seventy Zebras On Safari,,,,,,Seventy Zebras On Safari,,,,,,
-matching,Safari Animal Count Showdown 61 to 80 48,Match zebra counts!,,,1,,,,,,65 Zebras 🦓,65,70,70,75,75,,
+multiple_choice,3D Shape Prism Pyramid Detective,The faces of a rectangular prism are...?,p2m48_q1.webp,p2m48_q1.mp3,2,🔺 Triangles,▭ Rectangles,⚪ Circles,⭐ Stars,,,,,,,,,
+multiple_choice,3D Shape Prism Pyramid Detective,The side faces of a pyramid are...?,p2m48_q2.webp,p2m48_q2.mp3,1,🔺 Triangles,▭ Rectangles,⚪ Circles,⭐ Stars,,,,,,,,,
+multiple_choice,3D Shape Prism Pyramid Detective,Which one is shaped like a prism?,p2m48_q3.webp,p2m48_q3.mp3,2,⚽ Ball,📦 Cereal Box,🍦 Ice Cream Cone,🔺 Pyramid,,,,,,,,,
+sorting,3D Shape Prism Pyramid Detective,Sort the prisms and not!,p2m48_q4.webp,p2m48_q4.mp3,1,,,,,,,,📦 Cereal Box,Prisms 📦,🧱 Brick,Prisms 📦,⚽ Ball,Not A Prism
+sorting,3D Shape Prism Pyramid Detective,Sort more boxes!,p2m48_q5.webp,p2m48_q5.mp3,1,,,,,,,,📦 Shoe Box,Prisms 📦,🔺 Pyramid,Not A Prism,📦 Gift Box,Prisms 📦
+sorting,3D Shape Prism Pyramid Detective,Detective hunt! Sort the shapes!,p2m48_q6.webp,p2m48_q6.mp3,1,,,,,,,,📚 Thick Book,Prisms 📦,🍦 Ice Cream Cone,Not A Prism,📦 Toy Box,Prisms 📦

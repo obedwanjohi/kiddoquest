@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Heavy vs Light Kg,Which unit measures heavy weight: KILOGRAM (Kg) or Gram?,kg_q1.webp,audio_q1.mp3,1,⚖️,Gram,Centimeter,,,1,,,,,,,
-speak_repeat,Measurement Heavy vs Light Kg,Say out loud clearly: KILOGRAM MEASURES WEIGHT!,kg_speak.webp,audio_q2.mp3,1,Kilogram Measures Weight,,,,,,Kilogram Measures Weight,,,,,,
-matching,Measurement Heavy vs Light Kg,Match weight units!,,,1,,,,,,Sugar Bag 🛍️,Kilograms (Kg),Feather 🪶,Light Grams,Scale ⚖️,Balance Weight,,
+multiple_choice,Measurement Heavy vs Light Kg,Which unit measures how heavy an object is?,p2_mth_m29_q1_img.webp,p2_mth_m29_q1_prompt.mp3,1,Kilogram (kg),Meter (m),Liter (l),Hour (h),,,,,,,,,
+multiple_choice,Measurement Heavy vs Light Kg,Which object is HEAVIER than a feather?,p2_mth_m29_q2_img.webp,p2_mth_m29_q2_prompt.mp3,4,Air,Dust,Bubble,Bag of Rice (5kg),,,,,,,,,
+multiple_choice,Measurement Heavy vs Light Kg,Which tool measures mass in kilograms?,p2_mth_m29_q3_img.webp,p2_mth_m29_q3_prompt.mp3,2,Ruler,Weighing Balance Scale,Clock,Thermometer,,,,,,,,,
+sorting,Measurement Heavy vs Light Kg,Sort items by weight from lightest to heaviest!,p2_mth_m29_q4_img.webp,p2_mth_m29_q4_prompt.mp3,1,,,,,,,,🪶 Bird Feather,Lightest 🪶,🍎 Red Apple,Medium Weight 🍎,🐘 Sack of Rice,Heaviest 🐘
+sorting,Measurement Heavy vs Light Kg,Sort weighing tools and units!,p2_mth_m29_q5_img.webp,p2_mth_m29_q5_prompt.mp3,1,,,,,,,,⚖️ Balance Scale,Weighing Tool ⚖️,📦 Kilogram (kg),Weight Unit 📦,🪶 Light Feather,Low Mass 🪶
+sorting,Measurement Heavy vs Light Kg,Sort weight comparison terms!,p2_mth_m29_q6_img.webp,p2_mth_m29_q6_prompt.mp3,1,,,,,,,,🪶 Light,Easy To Lift 🪶,🍎 Medium,Balanced 🍎,🏋️ Heavy,Takes More Force 🏋️

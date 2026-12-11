@@ -1,0 +1,9 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Letter A Recognition,Which picture starts with the letter A sound?,letter_a_q1.webp,letter_a_q1.mp3,1,🍎,🐶,🚗,🎈,1,,,,,,,
+matching,Shapes and Colors,Match the shape with its color name!,,,1,,,,,,🔴,Red Circle,🟦,Blue Square,⭐,Yellow Star,,
+count_and_tap,Counting Animals,Count the happy lions in the meadow!,count_lions.webp,count_lions.mp3,3,1,2,3,4,🦁,3,Lions,,,,,
+pattern_completion,Color Pattern Fun,What color comes next in the pattern: Red Blue Red Blue...?,pattern_q1.webp,pattern_q1.mp3,1,🔴,🟦,🟡,🟢,1,,,,,,,
+sorting,Shape Drag and Drop Sorting,Sort the red shapes into the red basket and blue shapes into the blue basket!,sort_q1.webp,sort_q1.mp3,1,,,,,,,,,🔴 Circle,Red Basket 🧺,🟦 Square,Blue Basket 🧺,🔴 Star,Red Basket 🧺
+drag_sequence,Number Order 1 to 4,Drag and arrange the numbers in the correct sequence from 1 to 4!,seq_q1.webp,seq_q1.mp3,1,1,2,3,4,1,,,,,,,
+fill_in_blank,Phonics Word Completion,Fill in the missing letter to complete the word: C _ T (Cat),cat_q1.webp,cat_q1.mp3,1,A,E,O,U,1,,,,,,,
+multiple_choice,Little David Faith,Who gave young David courage to face Goliath?,david_q1.webp,david_q1.mp3,1,🙏,Nobody,Aliens,,,1,,,,,,,

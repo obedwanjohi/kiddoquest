@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter X Phonics Safari,Which picture has the /x/ sound like Xylophone?,xylo_q1.webp,audio_q1.mp3,1,Xylophone 🎼,Yak 🐂,Zebra 🦓,,,1,,,,,,,
-multiple_choice,Letter X Phonics Safari,Tap the uppercase letter X!,letterX.webp,audio_q2.mp3,1,X,W,Y,,,1,,,,,,,
-speak_repeat,Letter X Phonics Safari,Say out loud clearly: /x/ /x/ XYLOPHONE!,xylo_speak.webp,audio_q3.mp3,1,/x/ /x/ Xylophone,,,,,,/x/ /x/ Xylophone,,,,,,
-matching,Letter X Phonics Safari,Match Uppercase X to Lowercase x!,,,1,,,,,,X,x,W,w,Y,y,,
+multiple_choice,Letter X Phonics Safari,Which instrument starts with letter X sound /z/ or /ks/?,p1_eng_m24_q1_img.webp,p1_eng_m24_q1_prompt.mp3,2,Violin,Xylophone,Yak,Zebra,,,,,,,,,,
+multiple_choice,Letter X Phonics Safari,Which uppercase letter is X?,p1_eng_m24_q2_img.webp,p1_eng_m24_q2_prompt.mp3,2,W,X,Y,Z,,,,,,,,,,
+multiple_choice,Letter X Phonics Safari,Which bone picture starts with letter X?,p1_eng_m24_q3_img.webp,p1_eng_m24_q3_prompt.mp3,2,Bone,X-ray,Scan,Photo,,,,,,,,,,
+sorting,Letter X Phonics Safari,Sort letter X words and non-X words!,p1_eng_m24_q4_img.webp,p1_eng_m24_q4_prompt.mp3,1,,,,,,,,🪘 Xylophone,Letter X Word 🅍,🩻 Medical X-ray,Letter X Word 🅍,🐳 Whale,Letter W Word 7
+sorting,Letter X Phonics Safari,Sort uppercase X and lowercase x!,p1_eng_m24_q5_img.webp,p1_eng_m24_q5_prompt.mp3,1,,,,,,,,🅍 Capital X,Uppercase 🅍,ⓧ Small x,Lowercase ⓧ,7 Capital W,Letter W 7
+sorting,Letter X Phonics Safari,Sort X ending sound words!,p1_eng_m24_q6_img.webp,p1_eng_m24_q6_prompt.mp3,1,,,,,,,,📦 Box,X Ending Sound 📦,🦊 Fox,X Ending Sound 🦊,🐱 Cat,C Sound 🐱

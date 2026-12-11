@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Addition Combining 3 Numbers,Add 3 numbers: 2 + 3 + 5 = ?,three_q1.webp,audio_q1.mp3,1,10,9,11,,,1,,,,,,,
-speak_repeat,Addition Combining 3 Numbers,Say out loud clearly: TWO PLUS THREE PLUS FIVE IS TEN!,three_speak.webp,audio_q2.mp3,1,Two Plus Three Plus Five Is Ten,,,,,,Two Plus Three Plus Five Is Ten,,,,,,
-matching,Addition Combining 3 Numbers,Match 3-number sums!,,,1,,,,,,2 + 3 + 5,10,4,10,1,10,,
+multiple_choice,Addition Combining 3 Numbers,What is 2 + 3 + 5 = ?,p2_mth_m13_q1_img.webp,p2_mth_m13_q1_prompt.mp3,3,9,11,10,8,,,,,,,,,
+multiple_choice,Addition Combining 3 Numbers,What is 4 + 1 + 5 = ?,p2_mth_m13_q2_img.webp,p2_mth_m13_q2_prompt.mp3,4,9,11,8,10,,,,,,,,,
+multiple_choice,Addition Combining 3 Numbers,2 blue + 3 yellow + 5 red blocks makes...?,p2_mth_m13_q3_img.webp,p2_mth_m13_q3_prompt.mp3,4,9 Blocks,11 Blocks,8 Blocks,10 Blocks,,,,,,,,,
+sorting,Addition Combining 3 Numbers,Sort 3-number additions to their sums!,p2_mth_m13_q4_img.webp,p2_mth_m13_q4_prompt.mp3,1,,,,,,,,🟦 2 + 3 + 5,Sum 10 🟦,🟨 4 + 1 + 5,Sum 10 🟨,🟥 3 + 2 + 4,Sum 9 🟥
+sorting,Addition Combining 3 Numbers,Sort steps to add 3 numbers!,p2_mth_m13_q5_img.webp,p2_mth_m13_q5_prompt.mp3,1,,,,,,,,1️⃣ Add First Two,2 + 3 = 5 1️⃣,2️⃣ Add Third,5 + 5 = 10 2️⃣,✅ Final Sum,Total 10 ✅
+sorting,Addition Combining 3 Numbers,Sort triple addition sums!,p2_mth_m13_q6_img.webp,p2_mth_m13_q6_prompt.mp3,1,,,,,,,,➕ 1 + 2 + 3,Sum 6 ➕,➕ 3 + 2 + 4,Sum 9 ➕,➕ 2 + 3 + 5,Sum 10 ➕

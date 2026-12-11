@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Sentence Mastery Prepositions 37,"Which preposition completes: ""The bird is ___ the nest""?",in_q1.webp,audio_q1.mp3,1,IN 🪺,ON,UNDER,,,1,,,,,,,
-speak_repeat,Sentence Mastery Prepositions 37,Say out loud: THE BIRD IS IN THE NEST!,bird_speak.webp,audio_q2.mp3,1,The Bird Is In The Nest,,,,,,The Bird Is In The Nest,,,,,,
-matching,Sentence Mastery Prepositions 37,Match prepositions!,,,1,,,,,,IN 🪺,Inside Nest,ON 🌳,On Branch,UNDER 🍂,Below Leaves,,
+multiple_choice,Sentence Mastery Prepositions 37,The ball is resting ___ top of the chair. Which preposition is correct?,p2_eng_m37_q1_img.webp,p2_eng_m37_q1_prompt.mp3,1,on,in,under,above,,,,,,,,,
+multiple_choice,Sentence Mastery Prepositions 37,The pencil is inside the pencil case. Which preposition is correct?,p2_eng_m37_q2_img.webp,p2_eng_m37_q2_prompt.mp3,2,on,in,under,behind,,,,,,,,,
+multiple_choice,Sentence Mastery Prepositions 37,The shoes are resting below the bed. Which preposition is correct?,p2_eng_m37_q3_img.webp,p2_eng_m37_q3_prompt.mp3,3,on,in,under,next to,,,, collection,,,,
+sorting,Sentence Mastery Prepositions 37,Sort preposition sentences to position pictures!,p2_eng_m37_q4_img.webp,p2_eng_m37_q4_prompt.mp3,1,,,,,,,,🪑 Ball ON chair,ON 🪑,✏️ Pencil IN case,IN ✏️,👟 Shoes UNDER bed,UNDER 👟
+sorting,Sentence Mastery Prepositions 37,Match prepositions to position definitions!,p2_eng_m37_q5_img.webp,p2_eng_m37_q5_prompt.mp3,1,,,,,,,,📥 IN,Inside 📥,🔝 ON,On Top 🔝,⏬ UNDER,Below ⏬
+sorting,Sentence Mastery Prepositions 37,Sort preposition words alphabetically!,p2_eng_m37_q6_img.webp,p2_eng_m37_q6_prompt.mp3,1,,,,,,,,📥 IN,First (I) 📥,🔝 ON,Second (O) 🔝,⏬ UNDER,Third (U) ⏬

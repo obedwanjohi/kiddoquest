@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Data Sort Shapes by Size 100,Which box holds the HUGE triangles?,tri_q1.webp,audio_q1.mp3,1,📦,BOX,BOX,,,1,,,,,,,
-speak_repeat,Data Sort Shapes by Size 100,Say out loud: HUGE TRIANGLES IN HUGE BOX!,tri_speak.webp,audio_q2.mp3,1,Huge Triangles In Huge Box,,,,,,Huge Triangles In Huge Box,,,,,,
-matching,Data Sort Shapes by Size 100,Match size sorting!,,,1,,,,,,Huge Triangle 🔺,Huge Box,🔺,BOX,🔺,BOX,,
+multiple_choice,Data Sort Shapes by Size,"When sorting shapes by size, we group them into...?",p2_mth_m36_q1_img.webp,p2_mth_m36_q1_prompt.mp3,1,Small Medium and Large,Colors Only,Numbers Only,Weights Only,,,,,,,,,
+multiple_choice,Data Sort Shapes by Size,Which shape is LARGEST in the set?,p2_mth_m36_q2_img.webp,p2_mth_m36_q2_prompt.mp3,3,Tiny Circle,Medium Circle,Big Giant Circle,Micro Circle,,,,,,,,,
+multiple_choice,Data Sort Shapes by Size,Sorting shapes into categories helps us organize...?,p2_mth_m36_q3_img.webp,p2_mth_m36_q3_prompt.mp3,2,Alphabet,Data And Objects,Water,Time,,,,,,,,,
+sorting,Data Sort Shapes by Size,Sort circles by size from smallest to largest!,p2_mth_m36_q4_img.webp,p2_mth_m36_q4_prompt.mp3,1,,,,,,,,🔴 Small Circle,Tiny Size 🔴,🔴 Medium Circle,Mid Size 🔴,🔴 Large Circle,Big Size 🔴
+sorting,Data Sort Shapes by Size,Sort squares by size!,p2_mth_m36_q5_img.webp,p2_mth_m36_q5_prompt.mp3,1,,,,,,,,⬛ Small Square,Smallest ⬛,⬛ Medium Square,Middle ⬛,⬛ Large Square,Largest ⬛
+sorting,Data Sort Shapes by Size,Sort size sorting steps!,p2_mth_m36_q6_img.webp,p2_mth_m36_q6_prompt.mp3,1,,,,,,,,1️⃣ Observe Shapes,Compare Sizes 1️⃣,2️⃣ Group By Size,Small Mid Large 2️⃣,✅ Count Each Group,Data Table ✅

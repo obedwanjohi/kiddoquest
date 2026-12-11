@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter T Phonics Safari,Which picture starts with the /t/ sound?,tree_q1.webp,audio_q1.mp3,1,🌳,Umbrella ☂️,Van 🚐,,,1,,,,,,,
-multiple_choice,Letter T Phonics Safari,Tap the uppercase letter T!,letterT.webp,audio_q2.mp3,1,T,S,U,,,1,,,,,,,
-speak_repeat,Letter T Phonics Safari,Say out loud clearly: /t/ /t/ TREE!,tree_speak.webp,audio_q3.mp3,1,/t/ /t/ Tree,,,,,,/t/ /t/ Tree,,,,,,
-matching,Letter T Phonics Safari,Match Uppercase T to Lowercase t!,,,1,,,,,,T,t,S,s,U,u,,
+multiple_choice,Letter T Phonics Safari,Which word starts with the /t/ sound like in Tiger?,p1_eng_m20_q1_img.webp,p1_eng_m20_q1_prompt.mp3,2,Sun,Tiger,Umbrella,Van,,,,,,,,,,
+multiple_choice,Letter T Phonics Safari,Which uppercase letter is T?,p1_eng_m20_q2_img.webp,p1_eng_m20_q2_prompt.mp3,1,T,U,V,W,,,,,,,,,,
+multiple_choice,Letter T Phonics Safari,Which green plant starts with letter T?,p1_eng_m20_q3_img.webp,p1_eng_m20_q3_prompt.mp3,2,Flower,Tree,Grass,Bush,,,,,,,,,,
+sorting,Letter T Phonics Safari,Sort letter T words and non-T words!,p1_eng_m20_q4_img.webp,p1_eng_m20_q4_prompt.mp3,1,,,,,,,,🐯 Striped Tiger,Letter T Word 🅃,🌳 Tall Tree,Letter T Word 🅃,☀️ Yellow Sun,Letter S Word 🅂
+sorting,Letter T Phonics Safari,Sort uppercase T and lowercase t!,p1_eng_m20_q5_img.webp,p1_eng_m20_q5_prompt.mp3,1,,,,,,,,🅃 Capital T,Uppercase 🅃,ⓣ Small t,Lowercase ⓣ,🅂 Capital S,Letter S 🅂
+sorting,Letter T Phonics Safari,Sort T phonics objects!,p1_eng_m20_q6_img.webp,p1_eng_m20_q6_prompt.mp3,1,,,,,,,,🍅 Red Tomato,T Sound 🍅,🐢 Slow Turtle,T Sound 🐢,🐶 Dog,D Sound 🐶

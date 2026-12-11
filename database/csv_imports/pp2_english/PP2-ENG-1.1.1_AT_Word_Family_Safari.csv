@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,AT Word Family Safari,Blend the sounds: /c/ /a/ /t/. What word does it make?,cat.webp,audio_q1.mp3,1,CAT 🐱,DOG 🐶,SUN ☀️,,,1,,,,,,,
-speak_repeat,AT Word Family Safari,Say out loud clearly: /c/ /a/ /t/ CAT!,cat_speak.webp,audio_q2.mp3,1,Cat,,,,,,Cat,,,,,,
-matching,AT Word Family Safari,Match CVC words to pictures!,,,1,,,,,,CAT,🐱,HAT,🧢,MAT,🦶,,
+multiple_choice,AT Word Family Safari,Which word matches the sleeping pet animal: C - A - T?,p2_eng_m1_q1_img.webp,p2_eng_m1_q1_prompt.mp3,1,Cat,Bat,Rat,Mat,,,,,,,,,
+multiple_choice,AT Word Family Safari,Which word matches the flying night creature: B - A - T?,p2_eng_m1_q2_img.webp,p2_eng_m1_q2_prompt.mp3,2,Cat,Bat,Hat,Rat,,,,,,,,,
+multiple_choice,AT Word Family Safari,Which word matches something you wear on your head: H - A - T?,p2_eng_m1_q3_img.webp,p2_eng_m1_q3_prompt.mp3,3,Rat,Bat,Hat,Mat,,,,,,,,,
+sorting,AT Word Family Safari,Sort the letters to spell CAT!,p2_eng_m1_q4_img.webp,p2_eng_m1_q4_prompt.mp3,1,,,,,,,,🔤 C,First Letter 🔤,🔤 A,Middle Letter 🔤,🔤 T,Last Letter 🔤
+sorting,AT Word Family Safari,Match the -AT family words to picture clues!,p2_eng_m1_q5_img.webp,p2_eng_m1_q5_prompt.mp3,1,,,,,,,,🐱 Cat,Feline Pet 🐱,🦇 Bat,Flying Mammal 🦇,🎩 Hat,Headwear 🎩
+sorting,AT Word Family Safari,Sort the -AT rhyming words in alphabetical order!,p2_eng_m1_q6_img.webp,p2_eng_m1_q6_prompt.mp3,1,,,,,,,,🦇 Bat,First (B) 🦇,🐱 Cat,Second (C) 🐱,🎩 Hat,Third (H) 🎩

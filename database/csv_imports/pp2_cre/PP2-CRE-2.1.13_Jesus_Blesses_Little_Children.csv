@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Jesus Blesses Little Children,What did Jesus say when disciples tried to stop children?,child_q1.webp,audio_q1.mp3,1,👦,Send them away,Be quiet,,,1,,,,,,,
-speak_repeat,Jesus Blesses Little Children,Say out loud clearly: JESUS LOVES ALL THE CHILDREN!,child_speak.webp,audio_q2.mp3,1,Jesus Loves All The Children,,,,,,Jesus Loves All The Children,,,,,,
-matching,Jesus Blesses Little Children,Match Jesus love!,,,1,,,,,,Jesus ✝️,Welcomed Children,Children 🧒,Blessed,Love ❤️,Unlimited,,
+multiple_choice,Jesus Blesses Little Children,What did Jesus say about the children?,p2_cre_m13_q1_img.webp,p2_cre_m13_q1_prompt.mp3,3,😠 Send Them Away,🚫 Keep Them Out,👧👦 Let The Children Come To Me,😴 Keep Quiet,,,,,,,,,
+multiple_choice,Jesus Blesses Little Children,How did Jesus bless the children?,p2_cre_m13_q2_img.webp,p2_cre_m13_q2_prompt.mp3,1,🙌 Laid His Hands And Blessed,🎁 Gave Them Toys,🍭 Gave Sweets,📖 Read A Story,,,,,,,,,
+multiple_choice,Jesus Blesses Little Children,Who does the Kingdom of Heaven belong to?,p2_cre_m13_q3_img.webp,p2_cre_m13_q3_prompt.mp3,4,👑 Only Kings,🧑 Only Adults,🦁 Only Lions,👧👦 Such As These Children,,,,,,,,,
+sorting,Jesus Blesses Little Children,Sort the truths about Jesus' love!,p2_cre_m13_q4_img.webp,p2_cre_m13_q4_prompt.mp3,1,,,,,,,,🤗 Welcoming Arms,Jesus' Love 🤗,👧 Every Child Special,God's Kingdom 👧,🙌 Laid Hands Blessing,Holy Blessing 🙌
+sorting,Jesus Blesses Little Children,Sort how loved you are!,p2_cre_m13_q5_img.webp,p2_cre_m13_q5_prompt.mp3,1,,,,,,,,💖 Jesus Loves You,Every Day 💖,🙏 Jesus Blesses,All Children 🙏,👑 Kingdom Belongs,To Children 👑
+sorting,Jesus Blesses Little Children,Sort Jesus' way with children!,p2_cre_m13_q6_img.webp,p2_cre_m13_q6_prompt.mp3,1,,,,,,,,🤗 Gathering Children,Warm Welcome 🤗,🙌 Hands On Heads,Gentle Blessing 🙌,💖 Loving Smile,Savior's Grace 💖

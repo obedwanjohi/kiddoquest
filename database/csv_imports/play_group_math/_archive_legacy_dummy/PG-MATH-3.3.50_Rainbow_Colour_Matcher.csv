@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Rainbow Colour Matcher,How many colors shine in the rainbow?,pg_mth_m50_q1_img.webp,pg_mth_m50_q1_prompt.mp3,3,3️⃣,5️⃣,7️⃣,🔟,,,,,,,,,
+multiple_choice,Rainbow Colour Matcher,Which fruit is yellow?,pg_mth_m50_q2_img.webp,pg_mth_m50_q2_prompt.mp3,2,🍎 Apple,🍌 Banana,🍇 Grapes,🍓 Strawberry,,,,,,,,,
+multiple_choice,Rainbow Colour Matcher,Which one is purple?,pg_mth_m50_q3_img.webp,pg_mth_m50_q3_prompt.mp3,4,🍊 Orange,🍎 Apple,🍌 Banana,🍇 Grapes,,,,,,,,,
+sorting,Rainbow Colour Matcher,Match the fruit to its rainbow color!,pg_mth_m50_q4_img.webp,pg_mth_m50_q4_prompt.mp3,1,,,,,,,,🍎 Apple,Red ❤️,🍌 Banana,Yellow 💛,🫐 Blueberries,Blue 💙
+sorting,Rainbow Colour Matcher,Match the garden things to their colors!,pg_mth_m50_q5_img.webp,pg_mth_m50_q5_prompt.mp3,1,,,,,,,,🍃 Leaf,Green 💚,🥕 Carrot,Orange 🧡,🍇 Grapes,Purple 💜
+sorting,Rainbow Colour Matcher,Match the world around us to its color!,pg_mth_m50_q6_img.webp,pg_mth_m50_q6_prompt.mp3,1,,,,,,,,🚒 Fire Truck,Red ❤️,🌊 Ocean,Blue 💙,☀️ Sun,Yellow 💛

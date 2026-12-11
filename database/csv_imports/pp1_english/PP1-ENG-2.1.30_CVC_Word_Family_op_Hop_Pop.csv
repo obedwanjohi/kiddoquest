@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,CVC Word Family op Hop Pop,Combine sounds /h/ + /o/ + /p/! What word does it make?,hop_cvc.webp,audio_q1.mp3,1,HOP 🐇,PIG,MAN,,,1,,,,,,,
-speak_repeat,CVC Word Family op Hop Pop,Say out loud clearly: H-O-P SPELLS HOP!,hop_speak.webp,audio_q2.mp3,1,H-O-P Spells Hop,,,,,,H-O-P Spells Hop,,,,,,
-matching,CVC Word Family op Hop Pop,Match -op family words!,,,1,,,,,,H-O-P,Hop 🐇,P-O-P,Pop 🍿,M-O-P,Mop 🧹,,
+multiple_choice,CVC Word Family op Hop Pop,Which jump action belongs to the -op family: H + OP = ?,p1_eng_m30_q1_img.webp,p1_eng_m30_q1_prompt.mp3,1,Hop,Run,Dig,Sit,,,,,,,,,,
+multiple_choice,CVC Word Family op Hop Pop,Which balloon burst sound belongs to the -op family: P + OP = ?,p1_eng_m30_q2_img.webp,p1_eng_m30_q2_prompt.mp3,2,Bang,Pop,Snap,Clap,,,,,,,,,,
+multiple_choice,CVC Word Family op Hop Pop,Which cleaning tool belongs to the -op family: M + OP = ?,p1_eng_m30_q3_img.webp,p1_eng_m30_q3_prompt.mp3,2,Broom,Mop,Brush,Bucket,,,,,,,,,,
+sorting,CVC Word Family op Hop Pop,Sort -op family words and non-op words!,p1_eng_m30_q4_img.webp,p1_eng_m30_q4_prompt.mp3,1,,,,,,,,🦘 HOP,-op Family Word 🦘,🎈 POP,-op Family Word 🎈,🐖 PIG,-ig Family Word 🐖
+sorting,CVC Word Family op Hop Pop,Sort -op rhyming pairs!,p1_eng_m30_q5_img.webp,p1_eng_m30_q5_prompt.mp3,1,,,,,,,,🦘 HOP & 🎈 POP,-op Rhyme Pair 🎶,🧹 MOP & 🛑 TOP,-op Rhyme Pair 🎶,🚓 COP & 🦘 HOP,-op Rhyme Pair 🎶
+sorting,CVC Word Family op Hop Pop,Sort -op CVC actions!,p1_eng_m30_q6_img.webp,p1_eng_m30_q6_prompt.mp3,1,,,,,,,,🦘 HOP,Bunny Jump Action 🦘,🎈 POP,Balloon Burst Sound 🎈,🧹 MOP,Floor Cleaning Tool 🧹

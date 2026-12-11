@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Baby Animals,Touch the tiny baby cat (Kitten)!,baby_kitten.webp,audio_q1.mp3,1,Kitten,Puppy,Calf,,,1,,,,,,,
-multiple_choice,Baby Animals,Touch the playful baby dog (Puppy)!,baby_puppy.webp,audio_q2.mp3,1,Puppy,Kitten,Duckling,,,1,,,,,,,
-multiple_choice,Baby Animals,Touch the cute baby cow (Calf)!,baby_calf.webp,audio_q3.mp3,1,Calf,Puppy,Kitten,,,1,,,,,,,
-speak_repeat,Baby Animals,Say out loud clearly: BABY KITTEN!,speak_baby_kitten.webp,audio_q4.mp3,1,Baby Kitten,,,,,,Baby Kitten,,,,,,
-speak_repeat,Baby Animals,Say out loud: BABY PUPPY!,speak_baby_puppy.webp,audio_q5.mp3,1,Baby Puppy,,,,,,Baby Puppy,,,,,,
-matching,Baby Animals,Match mommy animals to baby animals!,,,1,,,,,,,,Cat,Kitten,Dog,Puppy,Cow,Calf
-matching,Baby Animals,Match baby animals to names!,,,1,,,,,,,,Kitten,Kitten,Puppy,Puppy,Calf,Calf
+multiple_choice,Baby Animals — Kitten Puppy & Calf,What is a baby cat called?,pg_eng_m44_q1_img.webp,pg_eng_m44_q1_prompt.mp3,1,🐱 Kitten,🐶 Puppy,🐮 Calf,🐰 Bunny,,,,,,,,,,
+multiple_choice,Baby Animals — Kitten Puppy & Calf,What is a baby dog called?,pg_eng_m44_q2_img.webp,pg_eng_m44_q2_prompt.mp3,2,🐮 Calf,🐶 Puppy,🐱 Kitten,🐣 Chick,,,,,,,,,,
+multiple_choice,Baby Animals — Kitten Puppy & Calf,What is a baby cow called?,pg_eng_m44_q3_img.webp,pg_eng_m44_q3_prompt.mp3,3,🐶 Puppy,🐱 Kitten,🐮 Calf,🐷 Piglet,,,,,,,,,,
+sorting,Baby Animals — Kitten Puppy & Calf,Sort the mommy animals and baby animals!,pg_eng_m44_q4_img.webp,pg_eng_m44_q4_prompt.mp3,1,,,,,,,,🐱 Kitten,Baby Animals 🍼,🐶 Puppy,Baby Animals 🍼,🐄 Mommy Cow,Mommy Animals 🤱
+sorting,Baby Animals — Kitten Puppy & Calf,Sort the baby pets and farm babies!,pg_eng_m44_q5_img.webp,pg_eng_m44_q5_prompt.mp3,1,,,,,,,,🐱 Kitten,Baby Pets 🏠,🐶 Puppy,Baby Pets 🏠,🐮 Calf,Farm Babies 🌾
+sorting,Baby Animals — Kitten Puppy & Calf,Sort the cute baby animal names!,pg_eng_m44_q6_img.webp,pg_eng_m44_q6_prompt.mp3,1,,,,,,,,🐱 Fluffy Kitten,Baby Names 💕,🐶 Cute Puppy,Baby Names 💕,🚗 Toy Car,Not An Animal

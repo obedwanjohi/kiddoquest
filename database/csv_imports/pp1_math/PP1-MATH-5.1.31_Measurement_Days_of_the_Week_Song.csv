@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Days of the Week Song,How many days are in one full week?,week_q1.webp,audio_q1.mp3,1,7,5,10,,,1,,,,,,,
-speak_repeat,Measurement Days of the Week Song,Say out loud clearly: SEVEN DAYS IN A WEEK!,week_speak.webp,audio_q2.mp3,1,Seven Days In A Week,,,,,,Seven Days In A Week,,,,,,
-matching,Measurement Days of the Week Song,Match week days!,,,1,,,,,,ops,Monday 📅,Day 1,Friday 📅,Day 5,Sunday 📅,Day 7,
+multiple_choice,Measurement Days of the Week Song,How many days are in 1 full week?,p1_mth_m31_q1_img.webp,p1_mth_m31_q1_prompt.mp3,3,5,6,7,8,,,,,,,,,,
+multiple_choice,Measurement Days of the Week Song,Which day comes directly after Monday?,p1_mth_m31_q2_img.webp,p1_mth_m31_q2_prompt.mp3,3,Sunday,Monday,Tuesday,Wednesday,,,,,,,,,,
+multiple_choice,Measurement Days of the Week Song,Which day starts the weekend after Friday?,p1_mth_m31_q3_img.webp,p1_mth_m31_q3_prompt.mp3,3,Thursday,Friday,Saturday,Sunday,,,,,,,,,,
+sorting,Measurement Days of the Week Song,Sort days of the week in order!,p1_mth_m31_q4_img.webp,p1_mth_m31_q4_prompt.mp3,1,,,,,,,,🗓️ Monday,Day 1 🗓️,🗓️ Tuesday,Day 2 🗓️,🗓️ Wednesday,Day 3 🗓️
+sorting,Measurement Days of the Week Song,Sort weekdays and weekend days!,p1_mth_m31_q5_img.webp,p1_mth_m31_q5_prompt.mp3,1,,,,,,,,🏫 Monday to Friday,School Weekdays 🏫,🎈 Saturday,Weekend Day 🎈,⛪ Sunday,Weekend Day ⛪
+sorting,Measurement Days of the Week Song,Sort calendar terms!,p1_mth_m31_q6_img.webp,p1_mth_m31_q6_prompt.mp3,1,,,,,,,,☀️ TODAY,Present Day 📍,🌅 YESTERDAY,Past Day ⬅️,🌄 TOMORROW,Next Day ➡️

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Circus Plural Nouns Adding S 28,What is the plural of CLOWN when there are 4 of them?,clown_q1.webp,audio_q1.mp3,1,CLOWNS 🎪,CLOWN,CLOWNES,,,1,,,,,,,
-speak_repeat,Circus Plural Nouns Adding S 28,Say out loud: ONE CLOWN FOUR CLOWNS!,clown_speak.webp,audio_q2.mp3,1,One Clown Four Clowns,,,,,,One Clown Four Clowns,,,,,,
-matching,Circus Plural Nouns Adding S 28,Match circus plurals!,,,1,,,,,,CLOWN,CLOWNS,BALL,BALLS,LION,LIONS,,
+multiple_choice,Circus Plural Nouns Adding S,What is the plural of 1 Clown when there are 3 performing?,p2_eng_m28_q1_img.webp,p2_eng_m28_q1_prompt.mp3,1,Clowns,Clownes,Clownies,Clowning,,,,,,,,,
+multiple_choice,Circus Plural Nouns Adding S,What is the plural of 1 Lion when there are 4 in the circus ring?,p2_eng_m28_q2_img.webp,p2_eng_m28_q2_prompt.mp3,2,Lion,Lions,Liones,Lioning,,,,,,,,,
+multiple_choice,Circus Plural Nouns Adding S,What is the plural of 1 Balloon when there are 5 overhead?,p2_eng_m28_q3_img.webp,p2_eng_m28_q3_prompt.mp3,3,Balloon,Balloones,Balloons,Balloonies,,,,,,,,,
+sorting,Circus Plural Nouns Adding S,Sort circus singular nouns to plural matches by adding -S!,p2_eng_m28_q4_img.webp,p2_eng_m28_q4_prompt.mp3,1,,,,,,,,🤡 1 Clown,3 Clowns 🤡,🦁 1 Lion,4 Lions 🦁,🎈 1 Balloon,5 Balloons 🎈
+sorting,Circus Plural Nouns Adding S,Sort circus words into Singular (1) vs Plural (Many)!,p2_eng_m28_q5_img.webp,p2_eng_m28_q5_prompt.mp3,1,,,,,,,,🤡 Clown,Singular (1) 🤡,🤡🤡 Clowns,Plural (Many) 🤡🤡,🎈 Balloon,Singular (1) 🎈
+sorting,Circus Plural Nouns Adding S,Sort plural building steps in the circus ring!,p2_eng_m28_q6_img.webp,p2_eng_m28_q6_prompt.mp3,1,,,,,,,,🎪 Singular Noun,1st Step 🎪,🎪 Add Letter -S,2nd Step 🎪,🎪 Plural Noun,3rd Step 🎪

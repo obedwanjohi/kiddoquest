@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Underwater Reef Gods Fish 43,Who created all the colorful sea creatures swimming in the ocean?,fish_q1.webp,audio_q1.mp3,1,🙏,Submarine,Nobody,,,1,,,,,,,
-speak_repeat,Underwater Reef Gods Fish 43,Say out loud: GOD MADE THE SEA CREATURES!,sea_speak.webp,audio_q2.mp3,1,God Made The Sea Creatures,,,,,,God Made The Sea Creatures,,,,,,
-matching,Underwater Reef Gods Fish 43,Match sea creations!,,,1,,,,,,Fish 🐟,Ocean,Whale 🐋,SEA,Pearls 🦪,Reef,,
+multiple_choice,Underwater Reef God's Fish,Who filled the oceans with millions of sea creatures?,p2_cre_m43_q1_img.webp,p2_cre_m43_q1_prompt.mp3,1,🙏 God,🤿 A Scuba Diver,🚢 A Big Ship,🤖 A Sea Robot,,,,,,,,,
+multiple_choice,Underwater Reef God's Fish,Which giant friend swims in the deep blue sea?,p2_cre_m43_q2_img.webp,p2_cre_m43_q2_prompt.mp3,2,🐘 An Elephant,🐋 The Great Blue Whale,🐒 A Monkey,🦒 A Giraffe,,,,,,,,,
+multiple_choice,Underwater Reef God's Fish,What do all the sea creatures do for God?,p2_cre_m43_q3_img.webp,p2_cre_m43_q3_prompt.mp3,3,😴 They Sleep All Day,😠 They Fight Each Other,🎶 They Sing Glory To God,🏃 They Run Away,,,,,,,,,
+sorting,Underwater Reef God's Fish,Sort God's reef friends!,p2_cre_m43_q4_img.webp,p2_cre_m43_q4_prompt.mp3,1,,,,,,,,🐠 Colorful Clownfish,Coral Reef 🐠,🐢 Gentle Sea Turtle,Ocean Glider 🐢,🐋 Great Blue Whale,Deep Sea Giant 🐋
+sorting,Underwater Reef God's Fish,Sort the reef wonders!,p2_cre_m43_q5_img.webp,p2_cre_m43_q5_prompt.mp3,1,,,,,,,,🦪 Pearl Oyster,Shiny Treasure 🦪,🪸 Vibrant Coral,Reef Garden 🪸,🐟 Glowing Fish,Starry Swimmer 🐟
+sorting,Underwater Reef God's Fish,Sort the ocean praise!,p2_cre_m43_q6_img.webp,p2_cre_m43_q6_prompt.mp3,1,,,,,,,,🤿 Ocean Explorer,Reef Guide 🤿,☀️ Sunlight Waves,Blue Ocean ☀️,🙏 Praise Creator,Glorify God 🙏

@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Noah and the Ark,What giant wooden boat did Noah build to stay safe?,cre_noah_ark.webp,audio_q1.mp3,1,ARK,BOAT,Car,,,1,,,,,,,
-multiple_choice,Noah and the Ark,How did the animals enter Noah's ark?,cre_animals_two_by_two.webp,audio_q2.mp3,1,Two By Two,One By One,All Alone,,,1,,,,,,,
-multiple_choice,Noah and the Ark,What promise sign did God place in the sky after the rain?,cre_god_rainbow.webp,audio_q3.mp3,1,RAINBOW,CLOUD,Thunder,,,1,,,,,,,
-speak_repeat,Noah and the Ark,Say out loud clearly: NOAH AND THE ARK!,speak_noah_ark.webp,audio_q4.mp3,1,Noah and the Ark,,,,,,Noah and the Ark,,,,,,
-speak_repeat,Noah and the Ark,Say out loud: GOD'S RAINBOW PROMISE!,speak_rainbow_promise.webp,audio_q5.mp3,1,God's Rainbow Promise,,,,,,God's Rainbow Promise,,,,,,
-matching,Noah and the Ark,Match Noah story elements!,,,1,,,,,,,,Boat,ARK,Animals,Two by Two,Promise,Rainbow Arc
-matching,Noah and the Ark,Match Noah pictures!,,,1,,,,,,,,Ark,ARK,Animals,Animals Two by Two,Rainbow,RAINBOW
+multiple_choice,Noah and the Ark,What did Noah build?,pg_cre_m41_q1_img.webp,pg_cre_m41_q1_prompt.mp3,3,🏰 Castle,🚗 Car,⛵ Big Ark,🌳 Tree House,,,,,,,,,,
+multiple_choice,Noah and the Ark,How did the animals walk into the ark?,pg_cre_m41_q2_img.webp,pg_cre_m41_q2_prompt.mp3,1,🐘🐘 Two By Two,🐘 All Alone,😱 Running Wild,🙈 Hiding,,,,,,,,,,
+multiple_choice,Noah and the Ark,What did God put in the sky as a promise?,pg_cre_m41_q3_img.webp,pg_cre_m41_q3_prompt.mp3,2,☁️ Grey Cloud,🌈 Rainbow,⚡ Lightning,🌬️ Wind,,,,,,,,,,
+sorting,Noah and the Ark,Sort who went on the ark!,pg_cre_m41_q4_img.webp,pg_cre_m41_q4_prompt.mp3,1,,,,,,,,🦒 Giraffe,On The Ark ⛵,🐟 Fish,Stay In The Sea 🌊,🐘 Elephant,On The Ark ⛵
+sorting,Noah and the Ark,Sort God's rainbow promise!,pg_cre_m41_q5_img.webp,pg_cre_m41_q5_prompt.mp3,1,,,,,,,,🌈 Rainbow,God's Promise 🌈,⛈️ Scary Storm,Not A Promise 😠,💖 God's Love,God's Promise 🌈
+sorting,Noah and the Ark,Sort the animal pairs!,pg_cre_m41_q6_img.webp,pg_cre_m41_q6_prompt.mp3,1,,,,,,,,🐘🐘 Elephant Pair,Two By Two 🐘,🐘 One Elephant,Not A Pair,🦜🦜 Dove Pair,Two By Two 🐘

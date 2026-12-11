@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Pattern Master Rule Breaker 113,Complete AABB pattern: 🟦🟦 🟥🟥 🟦🟦 _?,pat_q1.webp,audio_q1.mp3,1,🟥🟥 (2 Red Squares),🟦🟦 (2 Blue Squares),🟩🟩 (2 Green Squares),,,,,,,,,,
-speak_repeat,Pattern Master Rule Breaker 113,Say out loud: BLUE BLUE RED RED AABB PATTERN!,pat_speak.webp,audio_q2.mp3,1,Blue Blue Red Red AABB Pattern,,,,,,Blue Blue Red Red AABB Pattern,,,,,,
-matching,Pattern Master Rule Breaker 113,Match AABB patterns!,,,1,,,,,,🟦🟦🟥🟥,AABB Pattern,🟦🟥🟦🟥,AB Pattern,🟦🟥🟩🟦,ABC Pattern,,
+multiple_choice,Pattern Master Rule Breaker,"Which item breaks the rule in: Red, Red, Blue, Red, Red, Green?",p2_mth_m49_q1_img.webp,p2_mth_m49_q1_prompt.mp3,1,Green,Red,Blue,Yellow,,,,,,,,,
+multiple_choice,Pattern Master Rule Breaker,"Which number breaks the count-by-2s rule: 2, 4, 6, 7, 10?",p2_mth_m49_q2_img.webp,p2_mth_m49_q2_prompt.mp3,2,6,7,10,4,,,,,,,,,
+multiple_choice,Pattern Master Rule Breaker,"Which number breaks the count-by-5s rule: 5, 10, 14, 20, 25?",p2_mth_m49_q3_img.webp,p2_mth_m49_q3_prompt.mp3,3,10,20,14,25,,,,,,,,,
+sorting,Pattern Master Rule Breaker,Sort the rule breaker out of each sequence!,p2_mth_m49_q4_img.webp,p2_mth_m49_q4_prompt.mp3,1,,,,,,,,"❌ 7 in 2, 4, 6, 7",Rule Breaker ❌,"❌ 14 in 5, 10, 14, 20",Rule Breaker ❌,"❌ 22 in 10, 20, 22, 40",Rule Breaker ❌
+sorting,Pattern Master Rule Breaker,Match the correct rule to the pattern sequence!,p2_mth_m49_q5_img.webp,p2_mth_m49_q5_prompt.mp3,1,,,,,,,,"🧩 2, 4, 6, 8",Count by 2s 🧩,"🧩 5, 10, 15, 20",Count by 5s 🧩,"🧩 10, 20, 30, 40",Count by 10s 🧩
+sorting,Pattern Master Rule Breaker,Sort shape pattern sequences by their rule type!,p2_mth_m49_q6_img.webp,p2_mth_m49_q6_prompt.mp3,1,,,,,,,,🔴🔵🔴🔵,AB Pattern 🔴🔵,🔺🔺🔵🔺🔺🔵,AAB Pattern 🔺,⭐🔵🔴⭐🔵🔴,ABC Pattern ⭐

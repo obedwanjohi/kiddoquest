@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Circus Popcorn Count 61 to 80,Which bucket has 70 bags of popcorn?,pop70.webp,audio_q1.mp3,1,70,65,75,,,70,,,,,,,
-count_objects,Circus Popcorn Count 61 to 80,Count all 70 popcorn bags at the carnival!,carn70.webp,audio_q2.mp3,1,70,68,72,,🍿,70,,,,,,,
-matching,Circus Popcorn Count 61 to 80,Match popcorn counts!,,,1,,,,,,65 Popcorns,65,70,70,75,75,,
+multiple_choice,Circus Popcorn Count 61 to 80,How many popcorn bags are in the carnival booth?,p2_mth_m4_q1_img.webp,p2_mth_m4_q1_prompt.mp3,4,67 Bags,68 Bags,69 Bags,70 Bags,,,,,,,,,
+multiple_choice,Circus Popcorn Count 61 to 80,Which number comes after 69?,p2_mth_m4_q2_img.webp,p2_mth_m4_q2_prompt.mp3,3,68,71,70,60,,,,,,,,,
+multiple_choice,Circus Popcorn Count 61 to 80,65 popcorn bags plus 5 more makes...?,p2_mth_m4_q3_img.webp,p2_mth_m4_q3_prompt.mp3,2,69 Bags,70 Bags,71 Bags,75 Bags,,,,,,,,,
+sorting,Circus Popcorn Count 61 to 80,Sort the popcorn bag counts in order!,p2_mth_m4_q4_img.webp,p2_mth_m4_q4_prompt.mp3,1,,,,,,,,🍿 68 Bags,Small Stand 🍿,🍿 69 Bags,Medium Stand 🍿,🍿 70 Bags,Large Stand 🍿
+sorting,Circus Popcorn Count 61 to 80,Sort small to large popcorn groups!,p2_mth_m4_q5_img.webp,p2_mth_m4_q5_prompt.mp3,1,,,,,,,,🍿 61 Bags,Small Group 🍿,🍿 65 Bags,Middle Group 🍿,🍿 70 Bags,Large Group 🍿
+sorting,Circus Popcorn Count 61 to 80,Sort carnival popcorn numbers!,p2_mth_m4_q6_img.webp,p2_mth_m4_q6_prompt.mp3,1,,,,,,,,🍿 65 Bags,Lowest Count 🍿,🍿 68 Bags,Middle Count 🍿,🍿 70 Bags,Highest Count 🍿

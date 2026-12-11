@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Nursery Rhyme CVC Song 35,Sing: Baa Baa Black Sheep Have You Any Wool? Yes sir, yes sir, 3 ___ full!,bag_q1.webp,audio_q1.mp3,1,BAGS 🛍️,HATS,MATS,,,1,,,,,
-speak_repeat,Nursery Rhyme CVC Song 35,Say out loud: THREE BAGS FULL!,bag_speak.webp,audio_q2.mp3,1,Three Bags Full,,,,,,Three Bags Full,,,,,,
-matching,Nursery Rhyme CVC Song 35,Match song CVC!,,,1,,,,,,BAG,🛍️,CAT,🐱,HAT,🧢,,
+multiple_choice,Nursery Rhyme CVC Song 35,Which CVC word rhymes with CAT in the nursery rhyme: H - A - T?,p2_eng_m35_q1_img.webp,p2_eng_m35_q1_prompt.mp3,1,Hat,Dog,Pig,Bug,,,,,,,,,
+multiple_choice,Nursery Rhyme CVC Song 35,Which CVC word rhymes with DOG in the nursery rhyme: L - O - G?,p2_eng_m35_q2_img.webp,p2_eng_m35_q2_prompt.mp3,2,Hat,Log,Sun,Pin,,,,,,,,,
+multiple_choice,Nursery Rhyme CVC Song 35,Which CVC word rhymes with BUG in the nursery rhyme: R - U - G?,p2_eng_m35_q3_img.webp,p2_eng_m35_q3_prompt.mp3,3,Hat,Log,Rug,Mop,,,,,,,,,
+sorting,Nursery Rhyme CVC Song 35,Sort rhyming CVC word pairs!,p2_eng_m35_q4_img.webp,p2_eng_m35_q4_prompt.mp3,1,,,,,,,,🐱 Cat & Hat,-AT Rhyme 🐱,🐶 Dog & Log,-OG Rhyme 🐶,🐞 Bug & Rug,-UG Rhyme 🐞
+sorting,Nursery Rhyme CVC Song 35,Match nursery rhyme CVC words to pictures!,p2_eng_m35_q5_img.webp,p2_eng_m35_q5_prompt.mp3,1,,,,,,,,🎩 Hat,Rhyme Hat 🎩,🪵 Log,Wood Log 🪵,🧺 Rug,Cozy Rug 🧺
+sorting,Nursery Rhyme CVC Song 35,Sort CVC words by rhyme family!,p2_eng_m35_q6_img.webp,p2_eng_m35_q6_prompt.mp3,1,,,,,,,,🎩 HAT,-AT Family 🎩,🪵 LOG,-OG Family 🪵,🧺 RUG,-UG Family 🧺

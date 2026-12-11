@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter Z Phonics Safari,Which safari animal starts with the /z/ sound?,zebra_q1.webp,audio_q1.mp3,1,🦓,Apple 🍎,Ball ⚽,,,1,,,,,,,
-multiple_choice,Letter Z Phonics Safari,Tap the uppercase letter Z!,letterZ.webp,audio_q2.mp3,1,Z,Y,X,,,1,,,,,,,
-speak_repeat,Letter Z Phonics Safari,Say out loud clearly: /z/ /z/ ZEBRA!,zebra_speak.webp,audio_q3.mp3,1,/z/ /z/ Zebra,,,,,,/z/ /z/ Zebra,,,,,,
-matching,Letter Z Phonics Safari,Match Uppercase Z to Lowercase z!,,,1,,,,,,Z,z,Y,y,X,x,,
+multiple_choice,Letter Z Phonics Safari,Which word starts with the /z/ sound like in Zebra?,p1_eng_m26_q1_img.webp,p1_eng_m26_q1_prompt.mp3,2,Yak,Zebra,Apple,Ball,,,,,,,,,,
+multiple_choice,Letter Z Phonics Safari,Which uppercase letter is Z?,p1_eng_m26_q2_img.webp,p1_eng_m26_q2_prompt.mp3,4,W,X,Y,Z,,,,,,,,,,
+multiple_choice,Letter Z Phonics Safari,Which fastener on a jacket starts with letter Z?,p1_eng_m26_q3_img.webp,p1_eng_m26_q3_prompt.mp3,2,Button,Zipper,Snap,Lace,,,,,,,,,,
+sorting,Letter Z Phonics Safari,Sort letter Z words and non-Z words!,p1_eng_m26_q4_img.webp,p1_eng_m26_q4_prompt.mp3,1,,,,,,,,🦓 Striped Zebra,Letter Z Word 🅌,🤐 Jacket Zipper,Letter Z Word 🅌,🦬 Mountain Yak,Letter Y Word 🅈
+sorting,Letter Z Phonics Safari,Sort uppercase Z and lowercase z!,p1_eng_m26_q5_img.webp,p1_eng_m26_q5_prompt.mp3,1,,,,,,,,🅌 Capital Z,Uppercase 🅌,ⓩ Small z,Lowercase ⓩ,🅈 Capital Y,Letter Y 🅈
+sorting,Letter Z Phonics Safari,Sort Z phonics items!,p1_eng_m26_q6_img.webp,p1_eng_m26_q6_prompt.mp3,1,,,,,,,,0️⃣ Zero Number,Z Sound 0️⃣,🦁 Zoo Park,Z Sound 🦁,🐱 Cat,C Sound 🐱

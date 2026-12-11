@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Long Rectangle Explorer,How many sides does a rectangle have?,pg_mth_m46_q1_img.webp,pg_mth_m46_q1_prompt.mp3,2,3️⃣ Three,4️⃣ Four,5️⃣ Five,6️⃣ Six,,,,,,,,,
+multiple_choice,Long Rectangle Explorer,A rectangle has 2 long sides and...?,pg_mth_m46_q2_img.webp,pg_mth_m46_q2_prompt.mp3,3,4️⃣ Four More Long Sides,0️⃣ None,2️⃣ Two Short Sides,6️⃣ Six,,,,,,,,,
+multiple_choice,Long Rectangle Explorer,Which one is a long rectangle?,pg_mth_m46_q3_img.webp,pg_mth_m46_q3_prompt.mp3,1,🚪 Tall Door,⚽ Ball,🥚 Egg,🍕 Pizza Slice,,,,,,,,,
+sorting,Long Rectangle Explorer,Sort the rectangle things!,pg_mth_m46_q4_img.webp,pg_mth_m46_q4_prompt.mp3,1,,,,,,,,🚪 Door,Rectangle 🟧,⚫ Circle,Not Rectangle,📋 Clipboard,Rectangle 🟧
+sorting,Long Rectangle Explorer,Sort more rectangle things!,pg_mth_m46_q5_img.webp,pg_mth_m46_q5_prompt.mp3,1,,,,,,,,🚌 Bus,Rectangle 🟧,🎈 Balloon,Not Rectangle,📱 Phone,Rectangle 🟧
+sorting,Long Rectangle Explorer,Explorer hunt! Sort the rectangles!,pg_mth_m46_q6_img.webp,pg_mth_m46_q6_prompt.mp3,1,,,,,,,,🥣 Cereal Box,Rectangle 🟧,🔺 Triangle,Not Rectangle,🪟 Window,Rectangle 🟧

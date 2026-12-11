@@ -1,0 +1,5 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Sort by Size,Where does the BIG teddy go?,pgm2_q1_m5.webp,pgm2_q1_m5.mp3,1,The big box,The small box,The bin,,,,,,,,,,
+multiple_choice,Sort by Size,Where does the SMALL teddy go?,pgm2_q2_m5.webp,pgm2_q2_m5.mp3,3,The big box,The shelf only,The small box,,,,,,,,,,
+sorting,Sort by Size,Sort by size!,pgm2_q3_m5.webp,pgm2_q3_m5.mp3,1,,,,,,,,obj_big_elephant_toy.webp,obj_big_box.webp,obj_small_mouse_toy.webp,obj_small_box.webp,obj_big_bear.webp,obj_big_box.webp
+sorting,Sort by Size,Sort the toys!,pgm2_q4_m5.webp,pgm2_q4_m5.mp3,1,,,,,,,,obj_big_ball.webp,obj_big_box.webp,obj_tiny_dice.webp,obj_small_box.webp,,

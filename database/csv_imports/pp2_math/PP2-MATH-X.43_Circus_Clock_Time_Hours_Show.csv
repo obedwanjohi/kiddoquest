@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Circus Clock Time Hours Show 43,The circus show starts when the clock shows 5 O'Clock. Which clock is that?,clk5.webp,audio_q1.mp3,1,5,3,12,,,1,,,,,,,
-speak_repeat,Circus Clock Time Hours Show 43,Say out loud: CIRCUS SHOW AT FIVE OCLOCK!,clk_speak.webp,audio_q2.mp3,1,Circus Show At Five OClock,,,,,,Circus Show At Five OClock,,,,,,
-matching,Circus Clock Time Hours Show 43,Match circus times!,,,1,,,,,,5 OClock 🕔,5:00,6,6:00,7,7:00,,
+count_and_tap,Safari Animal Count Showdown 61 to 80,Count the zebras galloping across the savannah! How many zebras?,p2m43_q1.webp,p2m43_q1.mp3,4,67,68,69,70,🦓,70,Zebras,,,,,,
+count_and_tap,Safari Animal Count Showdown 61 to 80,Count the zebras in the first herd! How many zebras?,p2m43_q2.webp,p2m43_q2.mp3,2,63,64,65,66,🦓,65,Zebras,,,,,,
+count_and_tap,Safari Animal Count Showdown 61 to 80,Count the zebras near the acacia trees! How many zebras?,p2m43_q3.webp,p2m43_q3.mp3,1,60,61,62,63,🦓,61,Zebras,,,,,,
+multiple_choice,Safari Animal Count Showdown 61 to 80,Which number comes after 69?,p2m43_q4.webp,p2m43_q4.mp3,3,6️⃣8️⃣,7️⃣1️⃣,7️⃣0️⃣,6️⃣0️⃣,,,,,,,,,
+multiple_choice,Safari Animal Count Showdown 61 to 80,Which number comes after 79?,p2m43_q5.webp,p2m43_q5.mp3,3,7️⃣8️⃣,8️⃣1️⃣,8️⃣0️⃣,7️⃣0️⃣,,,,,,,,,
+multiple_choice,Safari Animal Count Showdown 61 to 80,Which is the biggest number?,p2m43_q6.webp,p2m43_q6.mp3,3,6️⃣5️⃣,7️⃣0️⃣,7️⃣5️⃣,6️⃣1️⃣,,,,,,,,,

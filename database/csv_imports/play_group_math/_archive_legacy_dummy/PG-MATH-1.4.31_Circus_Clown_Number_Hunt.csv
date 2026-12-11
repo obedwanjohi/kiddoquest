@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Circus Clown Number Hunt,Which circus balloon holds the number 4?,pg_mth_m31_q1_img.webp,pg_mth_m31_q1_prompt.mp3,1,4️⃣ Balloon 4,3️⃣ Balloon 3,2️⃣ Balloon 2,5️⃣ Balloon 5,,,,,,,,,,
+multiple_choice,Circus Clown Number Hunt,Count the circus juggling balls! How many balls?,pg_mth_m31_q2_img.webp,pg_mth_m31_q2_prompt.mp3,1,🔴🟡🔵 3 Balls,🔴🟡 2 Balls,🔴 1 Ball,🔴🟡🔵🟢 4 Balls,,,,,,,,,,
+multiple_choice,Circus Clown Number Hunt,Which hat is printed with number 5?,pg_mth_m31_q3_img.webp,pg_mth_m31_q3_prompt.mp3,2,3️⃣ Hat 3,5️⃣ Hat 5,4️⃣ Hat 4,2️⃣ Hat 2,,,,,,,,,,
+sorting,Circus Clown Number Hunt,Sort the circus balloon numbers!,pg_mth_m31_q4_img.webp,pg_mth_m31_q4_prompt.mp3,1,,,,,,,,4️⃣ Balloon 4,Circus Balloons 🎈,2️⃣ Balloon 2,Circus Balloons 🎈,🍿 Popcorn,Circus Snacks 🍿
+sorting,Circus Clown Number Hunt,Sort juggling balls and numbers!,pg_mth_m31_q5_img.webp,pg_mth_m31_q5_prompt.mp3,1,,,,,,,,🤹 Juggling Ball,Juggling Gear 🎪,3️⃣ Number 3,Numbers 🔢,🎪 Circus Tent,Circus Gear 🎪
+sorting,Circus Clown Number Hunt,Sort clown hat numbers 1 to 5!,pg_mth_m31_q6_img.webp,pg_mth_m31_q6_prompt.mp3,1,,,,,,,,1️⃣ Hat 1,Low Numbers 🔢,5️⃣ Hat 5,High Numbers 🔢,2️⃣ Hat 2,Low Numbers 🔢

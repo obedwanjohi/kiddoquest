@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Operations Grand Master,Tap the GOLDEN MATH OPERATIONS TROPHY for mastering Addition & Subtraction!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Operations Grand Master,Say out loud: I AM AN ADDITION AND SUBTRACTION MASTER!,op_speak.webp,audio_q2.mp3,1,I Am An Addition and Subtraction Master,,,,,,I Am An Addition and Subtraction Master,,,,,,
-matching,Operations Grand Master,Match operation summary!,,,1,,,,,,Addition ➕,Sums up to 20,Subtraction ➖,Take away to 20,Friends of 20,Number Bonds,,
+multiple_choice,Operations Grand Master,What is 15 + 5 = ?,p2_mth_m20_q1_img.webp,p2_mth_m20_q1_prompt.mp3,4,18,19,21,20,,,,,,,,,
+multiple_choice,Operations Grand Master,What is 20 - 5 = ?,p2_mth_m20_q2_img.webp,p2_mth_m20_q2_prompt.mp3,2,14,15,16,10,,,,,,,,,
+multiple_choice,Operations Grand Master,What is 2 + 3 + 5 = ?,p2_mth_m20_q3_img.webp,p2_mth_m20_q3_prompt.mp3,3,8,9,10,11,,,,,,,,,
+sorting,Operations Grand Master,Sort operations to their results!,p2_mth_m20_q4_img.webp,p2_mth_m20_q4_prompt.mp3,1,,,,,,,,➕ 15 + 5,Sum 20 ➕,➖ 20 - 5,Difference 15 ➖,➕ 2 + 3 + 5,Sum 10 ➕
+sorting,Operations Grand Master,Sort operation categories!,p2_mth_m20_q5_img.webp,p2_mth_m20_q5_prompt.mp3,1,,,,,,,,➕ Addition,Putting Together ➕,➖ Subtraction,Taking Away ➖,🟰 Equations,Balanced Math 🟰
+sorting,Operations Grand Master,Sort grand master operations by answer!,p2_mth_m20_q6_img.webp,p2_mth_m20_q6_prompt.mp3,1,,,,,,,,➕ 2 + 3 + 5,Answer 10 ➕,➖ 20 - 5,Answer 15 ➖,➕ 15 + 5,Answer 20 ➕

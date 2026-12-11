@@ -154,7 +154,8 @@ function quizEngine(config) {
 
             // Initialize Count Objects state
             if (this.currentQuestion.type === 'count-objects' || this.currentQuestion.type === 'count_objects') {
-                const count = this.currentQuestion.scoring_config?.count || 5;
+                // CSV importer stores the target as scoring_config.target_count; legacy rows use .count
+                const count = this.currentQuestion.scoring_config?.count || this.currentQuestion.scoring_config?.target_count || 5;
                 this.countObjectsTapped = Array(count).fill(false);
             }
 

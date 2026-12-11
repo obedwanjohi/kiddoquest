@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Addition Sums to 20 37,14 Dino Eggs + 6 Dino Eggs = ?,egg_q1.webp,audio_q1.mp3,1,20,18,19,,,1,,,,,,,
-speak_repeat,Dinosaur Addition Sums to 20 37,Say out loud: FOURTEEN PLUS SIX IS TWENTY!,egg_speak.webp,audio_q2.mp3,1,Fourteen Plus Six Is Twenty,,,,,,Fourteen Plus Six Is Twenty,,,,,,
-matching,Dinosaur Addition Sums to 20 37,Match dino addition!,,,1,,,,,,14 + 6,20,15,20,12,20,,
+fill_in_blank,Dinosaur Addition Sums to 20,Fill in the answer: 14 + 6 = _,p2m37_q1.webp,p2m37_q1.mp3,3,1️⃣8️⃣,1️⃣9️⃣,2️⃣0️⃣,1️⃣5️⃣,,,,,,,,,
+fill_in_blank,Dinosaur Addition Sums to 20,Fill in the answer: 15 + 5 = _,p2m37_q2.webp,p2m37_q2.mp3,3,1️⃣9️⃣,2️⃣1️⃣,2️⃣0️⃣,1️⃣0️⃣,,,,,,,,,
+fill_in_blank,Dinosaur Addition Sums to 20,Fill in the answer: 12 + 8 = _,p2m37_q3.webp,p2m37_q3.mp3,4,1️⃣9️⃣,2️⃣1️⃣,1️⃣8️⃣,2️⃣0️⃣,,,,,,,,,
+multiple_choice,Dinosaur Addition Sums to 20,14 dino eggs plus 6 more eggs makes...?,p2m37_q4.webp,p2m37_q4.mp3,4,1️⃣8️⃣,1️⃣9️⃣,1️⃣5️⃣,2️⃣0️⃣,,,,,,,,,
+multiple_choice,Dinosaur Addition Sums to 20,Which pair makes 20?,p2m37_q5.webp,p2m37_q5.mp3,2,11 + 8,12 + 8,13 + 6,14 + 5,,,,,,,,,
+multiple_choice,Dinosaur Addition Sums to 20,13 + 7 = ?,p2m37_q6.webp,p2m37_q6.mp3,2,1️⃣9️⃣,2️⃣0️⃣,2️⃣1️⃣,1️⃣8️⃣,,,,,,,,,

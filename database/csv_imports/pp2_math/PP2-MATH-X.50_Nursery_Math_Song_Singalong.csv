@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Nursery Math Song Singalong 50,Sing: 5 Little Ducks Went Out One Day... How many came back?,duck_q1.webp,audio_q1.mp3,1,4,5,3,,,1,,,,,,,
-speak_repeat,Nursery Math Song Singalong 50,Say out loud: FOUR LITTLE DUCKS CAME BACK!,duck_speak.webp,audio_q2.mp3,1,Four Little Ducks Came Back,,,,,,Four Little Ducks Came Back,,,,,,
-matching,Nursery Math Song Singalong 50,Match song math!,,,1,,,,,,5 Ducks,Start,4,Subtracted 1,0,None Came Back,,
+multiple_choice,Measurement Clock Time Hours,Short hand on 9 and long hand on 12 shows what time?,p2m50_q1.webp,p2m50_q1.mp3,1,🕘 9 OClock,3 OClock,12 OClock,6 OClock,,,,,,,,,
+multiple_choice,Measurement Clock Time Hours,9 oclock at night is...?,p2m50_q2.webp,p2m50_q2.mp3,2,🍽️ Lunch Time,🛌 Bedtime,⚽ Play Time,🏫 School Time,,,,,,,,,
+multiple_choice,Measurement Clock Time Hours,At exactly 9 oclock the long hand points to...?,p2m50_q3.webp,p2m50_q3.mp3,3,9️⃣,6️⃣,1️⃣2️⃣,3️⃣,,,,,,,,,
+matching,Measurement Clock Time Hours,Match the night times!,p2m50_q4.webp,p2m50_q4.mp3,1,,,,,,,,🕖 7:00,Seven OClock,🕗 8:00,Eight OClock,🕘 9:00,Nine OClock
+matching,Measurement Clock Time Hours,Match the day and night!,p2m50_q5.webp,p2m50_q5.mp3,1,,,,,,,,🌙 Night,Sleep Time,☀️ Morning,Wake Up,🛌 Bedtime,9 OClock
+matching,Measurement Clock Time Hours,Match the bedtime clock!,p2m50_q6.webp,p2m50_q6.mp3,1,,,,,,,,🕘 Long Hand,Points To 12,🕘 Short Hand,Points To 9,😴 Sleep,Sweet Dreams

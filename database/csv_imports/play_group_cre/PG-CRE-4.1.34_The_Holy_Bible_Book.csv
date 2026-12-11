@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,The Holy Bible Book,What special book contains God's words and promises?,cre_holy_bible.webp,audio_q1.mp3,1,The Holy Bible,A Comic Book,NOTEBOOK,,,1,,,,,,,
-multiple_choice,The Holy Bible Book,Touch the golden cross on the cover of the Holy Bible!,cre_bible_cross.webp,audio_q2.mp3,1,CROSS,BALL,Star,,,1,,,,,,,
-multiple_choice,The Holy Bible Book,Touch Leo holding the Holy Bible with reverence!,cre_leo_bible.webp,audio_q3.mp3,1,Leo Holding Bible,Sleeping Cat,Running Dog,,,1,,,,,,,
-speak_repeat,The Holy Bible Book,Say out loud clearly: THE HOLY BIBLE IS GOD'S WORD!,speak_bible_gods_word.webp,audio_q4.mp3,1,The Holy Bible Is God's Word,,,,,,The Holy Bible Is God's Word,,,,,,
-speak_repeat,The Holy Bible Book,Say out loud: HOLY BIBLE!,speak_holy_bible.webp,audio_q5.mp3,1,Holy Bible,,,,,,Holy Bible,,,,,,
-matching,The Holy Bible Book,Match Bible features!,,,1,,,,,,,,Book,BIBLE,Cover,CROSS,Content,God's Words
-matching,The Holy Bible Book,Match Bible pictures!,,,1,,,,,,,,Bible,BIBLE,Cross,CROSS,Leo,Leo Holding Bible
+multiple_choice,The Holy Bible Book,What is the Holy Bible?,pg_cre_m34_q1_img.webp,pg_cre_m34_q1_prompt.mp3,2,🎪 Comic Book,📖 God's Word,📚 Car Stories,🗞️ Newspaper,,,,,,,,,,
+multiple_choice,The Holy Bible Book,What shines on the Bible cover?,pg_cre_m34_q2_img.webp,pg_cre_m34_q2_prompt.mp3,1,✝️ Golden Cross,🌟 Star,🎈 Balloon,🐱 Cat,,,,,,,,,,
+multiple_choice,The Holy Bible Book,How do we hold the Holy Bible?,pg_cre_m34_q3_img.webp,pg_cre_m34_q3_prompt.mp3,3,😡 Throw It,👣 Step On It,🤲 With Gentle Love,✂️ Tear It,,,,,,,,,,
+sorting,The Holy Bible Book,Sort how we treat the Bible!,pg_cre_m34_q4_img.webp,pg_cre_m34_q4_prompt.mp3,1,,,,,,,,🤲 Hold Gently,Love The Bible 💖,✂️ Tear Pages,Not Kind 😢,🤗 Hug It Close,Love The Bible 💖
+sorting,The Holy Bible Book,Sort what is on the Holy Bible!,pg_cre_m34_q5_img.webp,pg_cre_m34_q5_prompt.mp3,1,,,,,,,,✝️ Golden Cross,On The Bible ✝️,🧸 Teddy Bear,Not On The Bible,📖 Sweet Stories,On The Bible ✝️
+sorting,The Holy Bible Book,Sort the hearts we feel with God's Word!,pg_cre_m34_q6_img.webp,pg_cre_m34_q6_prompt.mp3,1,,,,,,,,💖 Love,Bible Heart 💖,😡 Anger,Not A Bible Heart 😠,🙏 Reverence,Bible Heart 💖

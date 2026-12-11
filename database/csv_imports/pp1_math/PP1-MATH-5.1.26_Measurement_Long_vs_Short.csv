@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Long vs Short,Which snake is LONGER: Snake A (10cm) or Snake B (3cm)?,long_q1.webp,audio_q1.mp3,1,🐍,Snake B (Short),Equal,,,1,,,,,,,
-speak_repeat,Measurement Long vs Short,Say out loud clearly: LONG AND SHORT!,long_speak.webp,audio_q2.mp3,1,Long and Short,,,,,,Long and Short,,,,,,
-matching,Measurement Long vs Short,Match length comparisons!,,,1,,,,,,ops,Snake A 🐍,Long,🐍,Short,Ruler 📏,Measure,
+multiple_choice,Measurement Long vs Short,Look at the two snakes: Snake A (long) and Snake B (short). Which snake is LONG?,p1_mth_m26_q1_img.webp,p1_mth_m26_q1_prompt.mp3,1,Snake A,Snake B,Both equal,Neither,,,,,,,,,,
+multiple_choice,Measurement Long vs Short,Look at the two pencils: Pencil A (short) and Pencil B (long). Which pencil is SHORT?,p1_mth_m26_q2_img.webp,p1_mth_m26_q2_prompt.mp3,1,Pencil A,Pencil B,Both equal,Neither,,,,,,,,,,
+multiple_choice,Measurement Long vs Short,Look at the ropes: Rope A (10 cm) and Rope B (3 cm). Which rope is LONGER?,p1_mth_m26_q3_img.webp,p1_mth_m26_q3_prompt.mp3,1,Rope A,Rope B,Both equal,Neither,,,,,,,,,,
+sorting,Measurement Long vs Short,Sort long objects and short objects!,p1_mth_m26_q4_img.webp,p1_mth_m26_q4_prompt.mp3,1,,,,,,,,🐍 Long Snake,Long Length 📏,✏️ Long Pencil,Long Length 📏,🐛 Short Caterpillar,Short Length 📏
+sorting,Measurement Long vs Short,Sort measurement length terms!,p1_mth_m26_q5_img.webp,p1_mth_m26_q5_prompt.mp3,1,,,,,,,,📏 LONGER,Greater Length 📈,📐 SHORTER,Smaller Length 📉,🟰 EQUAL LENGTH,Same Length ⚖️
+sorting,Measurement Long vs Short,Sort items by relative length!,p1_mth_m26_q6_img.webp,p1_mth_m26_q6_prompt.mp3,1,,,,,,,,🏎️ Long Toy Train,Very Long 🚂,🚗 Medium Toy Car,Medium Length 🚗,📌 Small Paperclip,Short Length 📌

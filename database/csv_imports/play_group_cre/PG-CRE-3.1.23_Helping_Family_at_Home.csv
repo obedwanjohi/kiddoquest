@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Helping at Home,How can we help Mommy and Daddy at home?,cre_helping_home.webp,audio_q1.mp3,1,Pick Up Toys,Make A Mess,Break Things,,,1,,,,,,,
-multiple_choice,Helping at Home,Touch the toy chest where we store clean toys!,cre_toy_chest_clean.webp,audio_q2.mp3,1,Toy Chest,Trash Can,Mud Puddle,,,1,,,,,,,
-multiple_choice,Helping at Home,Touch Leo helping to sweep the floor with Mommy!,cre_leo_sweeping.webp,audio_q3.mp3,1,Leo Sweeping,Leo Sleeping,Leo Fighting,,,1,,,,,,,
-speak_repeat,Helping at Home,Say out loud clearly: HELPING AT HOME!,speak_helping_home.webp,audio_q4.mp3,1,Helping At Home,,,,,,Helping At Home,,,,,,
-speak_repeat,Helping at Home,Say out loud: I LOVE HELPING MY FAMILY!,speak_love_helping_family.webp,audio_q5.mp3,1,I Love Helping My Family,,,,,,I Love Helping My Family,,,,,,
-matching,Helping at Home,Match helping actions!,,,1,,,,,,,,Toys,Pick Them Up,Floor,Sweep Clean,Home,Help Family
-matching,Helping at Home,Match home items!,,,1,,,,,,,,Toys,Toy Chest,Floor,Broom,Home,HOUSE
+multiple_choice,Helping Family at Home,What can we do to help Mommy and Daddy put away toys?,pg_cre_m23_q1_img.webp,pg_cre_m23_q1_prompt.mp3,1,🧺 Pack Toys in Basket,🧹 Throw Toys Around,😴 Sleep on Floor,📺 Watch TV,,,,,,,,,,
+multiple_choice,Helping Family at Home,Who wants us to love and help our family members?,pg_cre_m23_q2_img.webp,pg_cre_m23_q2_prompt.mp3,1,✝️ God,🐺 Big Bad Wolf,🧱 Brick Wall,🚗 Car,,,,,,,,,,
+multiple_choice,Helping Family at Home,How do we help baby sister or brother when they cry?,pg_cre_m23_q3_img.webp,pg_cre_m23_q3_prompt.mp3,1,🧸 Give Toy & Hug,📢 Shout Loudly,🏃 Run Away,😠 Poking,,,,,,,,,,
+sorting,Helping Family at Home,Sort helpful actions at home!,pg_cre_m23_q4_img.webp,pg_cre_m23_q4_prompt.mp3,1,,,,,,,,🧺 Packing Toys,Helping Home 🏠,🧹 Sweeping Floor,Helping Home 🏠,🗑️ Making Mess,Not Helping ❌
+sorting,Helping Family at Home,Sort how we show family love!,pg_cre_m23_q5_img.webp,pg_cre_m23_q5_prompt.mp3,1,,,,,,,,🤗 Warm Hugs,Family Love ❤️,💧 Bringing Water,Family Love ❤️,😠 Yelling,Not Love ❌
+sorting,Helping Family at Home,Sort tidy room choices!,pg_cre_m23_q6_img.webp,pg_cre_m23_q6_prompt.mp3,1,,,,,,,,🛏️ Making Bed,Clean Room ✨,🧸 Neat Toys,Clean Room ✨,👟 Dirty Shoes Bed,Messy Room ❌

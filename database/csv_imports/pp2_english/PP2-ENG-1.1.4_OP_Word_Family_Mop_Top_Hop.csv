@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,OP Word Family Mop Top Hop,Blend the sounds: /m/ /o/ /p/. What word is it?,mop.webp,audio_q1.mp3,1,MOP 🧹,TOP 🪵,HOP 🐇,,,1,,,,,,,
-speak_repeat,OP Word Family Mop Top Hop,Say out loud clearly: /m/ /o/ /p/ MOP!,mop_speak.webp,audio_q2.mp3,1,Mop,,,,,,Mop,,,,,,
-matching,OP Word Family Mop Top Hop,Match OP words!,,,1,,,,,,MOP,🧹,TOP,🪵,HOP,🐇,,
+multiple_choice,OP Word Family Mop Top Hop,Which word matches cleaning the floor tool: M - O - P?,p2_eng_m4_q1_img.webp,p2_eng_m4_q1_prompt.mp3,1,Mop,Top,Hop,Pop,,,,,,,,,
+multiple_choice,OP Word Family Mop Top Hop,Which word matches a spinning toy: T - O - P?,p2_eng_m4_q2_img.webp,p2_eng_m4_q2_prompt.mp3,2,Mop,Top,Hop,Cop,,,,,,,,,
+multiple_choice,OP Word Family Mop Top Hop,Which word matches jumping on one foot: H - O - P?,p2_eng_m4_q3_img.webp,p2_eng_m4_q3_prompt.mp3,3,Mop,Top,Hop,Pop,,,,,,,,,
+sorting,OP Word Family Mop Top Hop,Sort the letters to spell MOP!,p2_eng_m4_q4_img.webp,p2_eng_m4_q4_prompt.mp3,1,,,,,,,,🔤 M,First Letter 🔤,🔤 O,Middle Letter 🔤,🔤 P,Last Letter 🔤
+sorting,OP Word Family Mop Top Hop,Match -OP family words to picture clues!,p2_eng_m4_q5_img.webp,p2_eng_m4_q5_prompt.mp3,1,,,,,,,,🧹 Mop,Cleaning Mop 🧹,🪀 Top,Spinning Top 🪀,🦘 Hop,Jumping Bunny Hop 🦘
+sorting,OP Word Family Mop Top Hop,Sort -OP family words by starting sound!,p2_eng_m4_q6_img.webp,p2_eng_m4_q6_prompt.mp3,1,,,,,,,,🦘 Hop,H Sound 🦘,🧹 Mop,M Sound 🧹,🪀 Top,T Sound 🪀

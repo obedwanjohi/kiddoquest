@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Praying to God Everyday,When can we pray and talk to God in heaven?,pray_q1.webp,audio_q1.mp3,1,🙏,Only Sundays,Never,,,1,,,,,,,
-speak_repeat,Praying to God Everyday,Say out loud clearly: GOD HEARS EVERY PRAYER!,pray_speak.webp,audio_q2.mp3,1,God Hears Every Prayer,,,,,,God Hears Every Prayer,,,,,,
-matching,Praying to God Everyday,Match prayer times!,,,1,,,,,,Morning ☀️,Morning Prayer,Meals 🍎,Table Grace,Bedtime 🛌,Night Prayer,,
+multiple_choice,Praying to God Everyday,How do we talk to God every day?,p2_cre_m27_q1_img.webp,p2_cre_m27_q1_prompt.mp3,3,😴 Sleep All Day,📺 Watch TV,🙏 Fold Hands And Pray,🏃 Run And Hide,,,,,,,,,
+multiple_choice,Praying to God Everyday,When do we thank God for our yummy food?,p2_cre_m27_q2_img.webp,p2_cre_m27_q2_prompt.mp3,2,❄️ Never,🍎 At Mealtime,🎬 At The Movies,🛝 On The Slide,,,,,,,,,
+multiple_choice,Praying to God Everyday,What does God do when we pray to Him?,p2_cre_m27_q3_img.webp,p2_cre_m27_q3_prompt.mp3,1,👂 He Always Hears Us,🙈 He Hides From Us,🔇 He Cannot Hear,🚪 He Walks Away,,,,,,,,,
+sorting,Praying to God Everyday,Sort the day filled with prayer!,p2_cre_m27_q4_img.webp,p2_cre_m27_q4_prompt.mp3,1,,,,,,,,🌅 Morning Prayer,Sunrise Prayer 🌅,🍎 Mealtime Grace,Lunch Prayer 🍎,🌙 Bedtime Prayer,Night Prayer 🌙
+sorting,Praying to God Everyday,Sort the table grace steps!,p2_cre_m27_q5_img.webp,p2_cre_m27_q5_prompt.mp3,1,,,,,,,,🍽️ Sit At Table,Meal Prep 🍽️,🙏 Fold Hands,Say Grace 🙏,😊 Eat With Joy,Thankful Meal 😊
+sorting,Praying to God Everyday,Sort the peaceful bedtime prayer!,p2_cre_m27_q6_img.webp,p2_cre_m27_q6_prompt.mp3,1,,,,,,,,🛌 Ready For Bed,Night Time 🛌,🙏 Kneel And Pray,Bedtime Prayer 🙏,😴 Sleep Peaceful,God Guards 😴

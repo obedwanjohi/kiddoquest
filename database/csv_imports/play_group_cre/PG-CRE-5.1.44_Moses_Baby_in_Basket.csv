@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Baby Moses Basket,Where was baby Moses hidden to keep him safe?,cre_reed_basket.webp,audio_q1.mp3,1,In A Reed Basket,In A Tree,In A Cave,,,1,,,,,,,
-multiple_choice,Baby Moses Basket,Where did the reed basket float gently on the water?,cre_river_floating.webp,audio_q2.mp3,1,Down The River,In A Well,On A Slide,,,1,,,,,,,
-multiple_choice,Baby Moses Basket,Who found baby Moses floating in the basket?,cre_kind_princess.webp,audio_q3.mp3,1,Kind Princess,WOLF,LION,,,1,,,,,,,
-speak_repeat,Baby Moses Basket,Say out loud clearly: BABY MOSES IN THE BASKET!,speak_baby_moses.webp,audio_q4.mp3,1,Baby Moses In The Basket,,,,,,Baby Moses In The Basket,,,,,,
-speak_repeat,Baby Moses Basket,Say out loud: GOD PROTECTS ME!,speak_god_protects.webp,audio_q5.mp3,1,God Protects Me,,,,,,God Protects Me,,,,,,
-matching,Baby Moses Basket,Match Moses story items!,,,1,,,,,,,,Baby,Baby Moses,Basket,Reed Basket,Water,River
-matching,Baby Moses Basket,Match Moses pictures!,,,1,,,,,,,,Moses,Baby Moses,Basket,Reed Basket,Princess,Kind Princess
+multiple_choice,Moses Baby in Basket,Where did baby Moses float safely?,pg_cre_m44_q1_img.webp,pg_cre_m44_q1_prompt.mp3,1,🧺 In A Basket On The River,✈️ In An Airplane,🚂 In A Train,🚀 In A Rocket,,,,,,,,,,
+multiple_choice,Moses Baby in Basket,Who found baby Moses with love?,pg_cre_m44_q2_img.webp,pg_cre_m44_q2_prompt.mp3,2,🐘 Elephant,👸 Kind Princess,🤖 Robot,🐊 Crocodile,,,,,,,,,,
+multiple_choice,Moses Baby in Basket,Who protected baby Moses?,pg_cre_m44_q3_img.webp,pg_cre_m44_q3_prompt.mp3,3,🧱 Brick Wall,🤖 Robot,🙏 God,🎩 Magic Hat,,,,,,,,,,
+sorting,Moses Baby in Basket,Sort what belongs to Moses story!,pg_cre_m44_q4_img.webp,pg_cre_m44_q4_prompt.mp3,1,,,,,,,,🧺 Reed Basket,Moses Story 🧺,🚗 Toy Car,Not Moses Story,👶 Baby Moses,Moses Story 🧺
+sorting,Moses Baby in Basket,Sort what we find by the river!,pg_cre_m44_q5_img.webp,pg_cre_m44_q5_prompt.mp3,1,,,,,,,,🌿 Green Reeds,By The River 🏞️,🐫 Camel,Not By The River,👸 Kind Princess,By The River 🏞️
+sorting,Moses Baby in Basket,Sort how God keeps us safe!,pg_cre_m44_q6_img.webp,pg_cre_m44_q6_prompt.mp3,1,,,,,,,,🙏 God Protects Me,Safe With God 💖,😰 Alone And Scared,Not Safe 😢,👶 Baby Moses Safe,Safe With God 💖

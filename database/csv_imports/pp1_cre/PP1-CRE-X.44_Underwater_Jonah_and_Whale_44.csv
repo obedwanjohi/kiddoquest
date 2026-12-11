@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Underwater Jonah and Whale 44,Who prayed inside the big fish and obeyed God to go to Nineveh?,jonah_q1.webp,audio_q1.mp3,1,🐋,Noah,Moses,,,1,,,,,,,
-speak_repeat,Underwater Jonah and Whale 44,Say out loud: OBEY GOD RIGHT AWAY!,obey_speak.webp,audio_q2.mp3,1,Obey God Right Away,,,,,,Obey God Right Away,,,,,,
-matching,Underwater Jonah and Whale 44,Match Jonah story!,,,1,,,,,,Jonah 🧔,Prophet,🐋,Mouth Opened,Nineveh 🏙️,Obeyed God,,
+multiple_choice,Underwater Jonah and Whale,Who tried to run away from God's plan?,p1_cre_m44_q1_img.webp,p1_cre_m44_q1_prompt.mp3,2,🐋 The Whale,📣 Jonah,🤖 Robot,👑 The King,,,,,,,,,
+multiple_choice,Underwater Jonah and Whale,What did God prepare to save Jonah?,p1_cre_m44_q2_img.webp,p1_cre_m44_q2_prompt.mp3,4,⛵ A Boat,🦈 A Shark,🚀 A Rocket,🐋 A Great Fish,,,,,,,,,
+multiple_choice,Underwater Jonah and Whale,What did Jonah do inside the great fish?,p1_cre_m44_q3_img.webp,p1_cre_m44_q3_prompt.mp3,3,😴 Slept,🍕 Ate Fish,🙏 Prayed And Repented,🏃 Ran More,,,,,,,,,
+sorting,Underwater Jonah and Whale,Sort Jonah's adventure items!,p1_cre_m44_q4_img.webp,p1_cre_m44_q4_prompt.mp3,1,,,,,,,,📣 Jonah The Prophet,Jonah Story 🐋,🐋 Great Fish Swallows,Jonah Story 🐋,🚀 Space Rocket,Not Jonah Story
+sorting,Underwater Jonah and Whale,Sort Jonah's second chance!,p1_cre_m44_q5_img.webp,p1_cre_m44_q5_prompt.mp3,1,,,,,,,,🙏 Jonah Prays Inside,Second Chance ✨,😊 God Forgives Jonah,Second Chance ✨,😠 Run Away Again,Not Jonah
+sorting,Underwater Jonah and Whale,Sort obedience lessons!,p1_cre_m44_q6_img.webp,p1_cre_m44_q6_prompt.mp3,1,,,,,,,,🗣️ Go To Nineveh,God's Plan 📜,✅ Jonah Obeys God,God's Plan 📜,🙈 Hide In A Cave,Not Obedience

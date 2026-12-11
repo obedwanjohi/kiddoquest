@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Circus Clown Pattern Juggle 105,Complete pattern: 🔴 🟡 🟢 🔴 🟡 _?,jug_q1.webp,audio_q1.mp3,1,Green 🟢,Red 🔴,Yellow 🟡,,,,,,,,,,
-speak_repeat,Circus Clown Pattern Juggle 105,Say out loud: RED YELLOW GREEN CIRCUS PATTERN!,jug_speak.webp,audio_q2.mp3,1,Red Yellow Green Circus Pattern,,,,,,Red Yellow Green Circus Pattern,,,,,,
-matching,Circus Clown Pattern Juggle 105,Match circus pattern!,,,1,,,,,,🔴🟡🟢,ABC Pattern,🔴🔴🟡🟡,AABB Pattern,🔴🟡🔴🟡,AB Pattern,,
+multiple_choice,Circus Clown Pattern Juggle,"What comes next in the clown juggle pattern: Red Ball, Blue Ball, Red Ball, ___?",p2_mth_m41_q1_img.webp,p2_mth_m41_q1_prompt.mp3,1,Blue Ball,Red Ball,Green Ball,Yellow Ball,,,,,,,,,
+multiple_choice,Circus Clown Pattern Juggle,"What comes next in skip counting pattern: 5, 10, 15, 20, ___?",p2_mth_m41_q2_img.webp,p2_mth_m41_q2_prompt.mp3,2,22,25,30,16,,,,,,,,,
+multiple_choice,Circus Clown Pattern Juggle,"What comes next in skip counting pattern: 10, 20, 30, 40, ___?",p2_mth_m41_q3_img.webp,p2_mth_m41_q3_prompt.mp3,3,45,41,50,60,,,,,,,,,
+sorting,Circus Clown Pattern Juggle,Sort the juggling balls to finish the patterns!,p2_mth_m41_q4_img.webp,p2_mth_m41_q4_prompt.mp3,1,,,,,,,,🔴 Red Ball,Starts AB Pattern 🔴,🔵 Blue Ball,Follows Red Ball 🔵,🔴 Red Ball,Repeats Pattern 🔴
+sorting,Circus Clown Pattern Juggle,Match the skip counting clown sequence!,p2_mth_m41_q5_img.webp,p2_mth_m41_q5_prompt.mp3,1,,,,,,,,🤹 5,First in 5s 🤹,🤹 10,Second in 5s 🤹,🤹 15,Third in 5s 🤹
+sorting,Circus Clown Pattern Juggle,Sort the circus juggler counts by 10s!,p2_mth_m41_q6_img.webp,p2_mth_m41_q6_prompt.mp3,1,,,,,,,,🎪 10,Step One 🎪,🎪 20,Step Two 🎪,🎪 30,Step Three 🎪

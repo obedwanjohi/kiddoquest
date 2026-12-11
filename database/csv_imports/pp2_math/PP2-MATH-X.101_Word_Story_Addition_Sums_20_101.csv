@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Word Story Addition Sums 20 101,Leo has 12 apples. Mommy buys him 8 more. Total = ?,apple_q1.webp,audio_q1.mp3,1,20,18,19,,,1,,,,,,,
-speak_repeat,Word Story Addition Sums 20 101,Say out loud: TWELVE PLUS EIGHT IS TWENTY!,apple_speak.webp,audio_q2.mp3,1,Twelve Plus Eight Is Twenty,,,,,,Twelve Plus Eight Is Twenty,,,,,,
-matching,Word Story Addition Sums 20 101,Match addition stories!,,,1,,,,,,12 + 8,20 Apples 🍎,14,20,15,20,,
+multiple_choice,Word Story Addition Sums 20,Sarah collected 11 sea shells and found 6 more. How many shells in total?,p2_mth_m37_q1_img.webp,p2_mth_m37_q1_prompt.mp3,2,16 Shells,17 Shells,18 Shells,15 Shells,,,,,,,,,
+multiple_choice,Word Story Addition Sums 20,10 birds in a tree and 8 more fly in. How many birds are there now?,p2_mth_m37_q2_img.webp,p2_mth_m37_q2_prompt.mp3,3,17 Birds,19 Birds,18 Birds,20 Birds,,,,,,,,,
+multiple_choice,Word Story Addition Sums 20,14 apples plus 5 apples makes...?,p2_mth_m37_q3_img.webp,p2_mth_m37_q3_prompt.mp3,1,19 Apples,18 Apples,20 Apples,17 Apples,,,,,,,,,
+sorting,Word Story Addition Sums 20,Sort addition stories to their totals!,p2_mth_m37_q4_img.webp,p2_mth_m37_q4_prompt.mp3,1,,,,,,,,🐚 11 + 6 Shells,Total 17 🐚,🐦 10 + 8 Birds,Total 18 🐦,🍎 14 + 5 Apples,Total 19 🍎
+sorting,Word Story Addition Sums 20,Sort word problem steps!,p2_mth_m37_q5_img.webp,p2_mth_m37_q5_prompt.mp3,1,,,,,,,,1️⃣ Read Problem,Count Groups 1️⃣,2️⃣ Add Together,Combine Numbers 2️⃣,✅ Write Total,Sum Answer ✅
+sorting,Word Story Addition Sums 20,Sort addition story sums by size!,p2_mth_m37_q6_img.webp,p2_mth_m37_q6_prompt.mp3,1,,,,,,,,🐚 11 + 6,Sum 17 🐚,🐦 10 + 8,Sum 18 🐦,🍎 14 + 5,Sum 19 🍎

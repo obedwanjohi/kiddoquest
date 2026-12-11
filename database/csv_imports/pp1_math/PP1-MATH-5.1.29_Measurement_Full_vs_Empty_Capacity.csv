@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Full vs Empty Capacity,Which water bottle is FULL of water?,full_q1.webp,audio_q1.mp3,1,🥛,🫗,Half Bottle,,,1,,,,,,,
-speak_repeat,Measurement Full vs Empty Capacity,Say out loud clearly: FULL AND EMPTY!,cap_speak.webp,audio_q2.mp3,1,Full and Empty,,,,,,Full and Empty,,,,,,
-matching,Measurement Full vs Empty Capacity,Match capacity!,,,1,,,,,,ops,Full Cup 🥛,Full,🫗,Empty,Half Cup,Half,
+multiple_choice,Measurement Full vs Empty Capacity,Look at the juice cups: Cup A (filled to top) and Cup B (no juice). Which cup is FULL?,p1_mth_m29_q1_img.webp,p1_mth_m29_q1_prompt.mp3,1,Cup A,Cup B,Both equal,Neither,,,,,,,,,,
+multiple_choice,Measurement Full vs Empty Capacity,Look at the treasure chests: Chest A (empty) and Chest B (full of gold). Which chest is EMPTY?,p1_mth_m29_q2_img.webp,p1_mth_m29_q2_prompt.mp3,1,Chest A,Chest B,Both equal,Neither,,,,,,,,,,
+multiple_choice,Measurement Full vs Empty Capacity,Look at Glass C filled halfway with milk. Is it half-full?,p1_mth_m29_q3_img.webp,p1_mth_m29_q3_prompt.mp3,1,Yes,No,Completely empty,Overflowing,,,,,,,,,,
+sorting,Measurement Full vs Empty Capacity,Sort full containers and empty containers!,p1_mth_m29_q4_img.webp,p1_mth_m29_q4_prompt.mp3,1,,,,,,,,🥛 Glass of Milk,Full Container 🥛,📦 Toy Box Full,Full Container 📦,🫙 Empty Jam Jar,Empty Container 🫙
+sorting,Measurement Full vs Empty Capacity,Sort capacity levels!,p1_mth_m29_q5_img.webp,p1_mth_m29_q5_prompt.mp3,1,,,,,,,,🥤 FULL TO TOP,Maximum Liquid 🈵,🥛 HALF FULL,Middle Liquid 🟨,🫙 EMPTY,Zero Liquid 🈳
+sorting,Measurement Full vs Empty Capacity,Sort capacity containers!,p1_mth_m29_q6_img.webp,p1_mth_m29_q6_prompt.mp3,1,,,,,,,,🪣 Full Water Bucket,Full Bucket 🪣,🪹 Empty Bird Nest,Empty Nest 🪹,🫖 Half Tea Pot,Half Full Pot 🫖

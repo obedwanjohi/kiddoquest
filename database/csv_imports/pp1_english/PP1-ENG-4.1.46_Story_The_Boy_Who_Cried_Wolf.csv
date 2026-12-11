@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Story The Boy Who Cried Wolf,What moral lesson did the shepherd boy learn when nobody believed him?,wolf_q1.webp,audio_q1.mp3,1,💖,Keep Lying,Run Away,,,1,,,,,,,
-speak_repeat,Story The Boy Who Cried Wolf,Say out loud clearly: ALWAYS TELL THE TRUTH!,truth_speak.webp,audio_q2.mp3,1,Always Tell The Truth,,,,,,Always Tell The Truth,,,,,,
-matching,Story The Boy Who Cried Wolf,Match story elements!,,,1,,,,,,Boy 👦,Lied,Wolf 🐺,Came,Truth 💖,Important,,
+multiple_choice,Story The Boy Who Cried Wolf,"In the story, what animal was the shepherd boy supposed to watch?",p1_eng_m46_q1_img.webp,p1_eng_m46_q1_prompt.mp3,1,Sheep,Cows,Horses,Pigs,,,,,,,,,
+multiple_choice,Story The Boy Who Cried Wolf,What wild animal did the boy trick the villagers about?,p1_eng_m46_q2_img.webp,p1_eng_m46_q2_prompt.mp3,2,Bear,Wolf,Lion,Tiger,,,,,,,,,,
+multiple_choice,Story The Boy Who Cried Wolf,What is the lesson of the story?,p1_eng_m46_q3_img.webp,p1_eng_m46_q3_prompt.mp3,1,Always tell the truth,Never play outside,Keep sheep in house,Run fast,,,,,,,,,,
+sorting,Story The Boy Who Cried Wolf,Sort characters in The Boy Who Cried Wolf!,p1_eng_m46_q4_img.webp,p1_eng_m46_q4_prompt.mp3,1,,,,,,,,🧑‍🌾 Shepherd Boy,Main Character 🧑‍🌾,🐺 Sneaky Wolf,Forest Predator 🐺,👨‍🌾 Villagers,Town Helpers 👨‍🌾
+sorting,Story The Boy Who Cried Wolf,Sort story events in order!,p1_eng_m46_q5_img.webp,p1_eng_m46_q5_prompt.mp3,1,,,,,,,,🗣️ Boy Cries Wolf,First Event 1️⃣,🏃 Villagers Run,Second Event 2️⃣,🐺 Real Wolf Comes,Final Lesson 3️⃣
+sorting,Story The Boy Who Cried Wolf,Sort story themes!,p1_eng_m46_q6_img.webp,p1_eng_m46_q6_prompt.mp3,1,,,,,,,,🤝 TRUTH,Moral Lesson 💡,🐑 SHEEP,Farm Animals 🐑,🐺 WOLF,Wild Animal 🐺

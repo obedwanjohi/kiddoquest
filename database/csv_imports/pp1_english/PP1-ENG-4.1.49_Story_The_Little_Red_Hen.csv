@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Story The Little Red Hen,Who worked hard to plant wheat and bake bread?,hen_q1.webp,audio_q1.mp3,1,🐔,🐶,🐱,,,1,,,,,,,
-speak_repeat,Story The Little Red Hen,Say out loud: WORK HARD AND SHARE!,work_speak.webp,audio_q2.mp3,1,Work Hard and Share,,,,,,Work Hard and Share,,,,,,
-matching,Story The Little Red Hen,Match hen tasks!,,,1,,,,,,Planted,Wheat 🌾,Baked,Bread 🍞,Ate,Delicious,,
+multiple_choice,Story The Little Red Hen,Who planted the wheat seeds and worked hard to bake bread?,p1_eng_m49_q1_img.webp,p1_eng_m49_q1_prompt.mp3,1,Little Red Hen,Lazy Dog,Sleepy Cat,Noisy Duck,,,,,,,,,,
+multiple_choice,Story The Little Red Hen,Did the lazy barnyard animals help the Little Red Hen work?,p1_eng_m49_q2_img.webp,p1_eng_m49_q2_prompt.mp3,2,Yes,No,Always,Every day,,,,,,,,,,
+multiple_choice,Story The Little Red Hen,Who ate the delicious warm bread at the end of the story?,p1_eng_m49_q3_img.webp,p1_eng_m49_q3_prompt.mp3,1,Little Red Hen and her chicks,Lazy Dog,Sleepy Cat,All farm animals,,,,,,,,,,
+sorting,Story The Little Red Hen,Sort characters in Little Red Hen!,p1_eng_m49_q4_img.webp,p1_eng_m49_q4_prompt.mp3,1,,,,,,,,🐔 Little Red Hen,Hardworking Hero 🐔,🐕 Lazy Dog,Unhelpful Animal 🐕,🐱 Sleepy Cat,Unhelpful Animal 🐱
+sorting,Story The Little Red Hen,Sort bread baking steps in order!,p1_eng_m49_q5_img.webp,p1_eng_m49_q5_prompt.mp3,1,,,,,,,,🌱 Plant Wheat Seeds,Step 1 🌱,🌾 Harvest & Grind Flour,Step 2 🌾,🍞 Bake & Eat Warm Bread,Step 3 🍞
+sorting,Story The Little Red Hen,Sort story morals!,p1_eng_m49_q6_img.webp,p1_eng_m49_q6_prompt.mp3,1,,,,,,,,💪 HARD WORK,Effort Brings Rewards 💪,🍞 FRESH BREAD,Reward Outcome 🍞,🌾 WHEAT SEEDS,Hard Work Start 🌱

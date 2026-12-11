@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Kenyan Shilling Market Math 109,You buy a basket of mangos for 50 KSh and pay 100 KSh. Change = ?,mkt_q1.webp,audio_q1.mp3,1,50,40,60,,,1,,,,,,,
-speak_repeat,Kenyan Shilling Market Math 109,Say out loud: ONE HUNDRED MINUS FIFTY IS FIFTY!,mkt_speak.webp,audio_q2.mp3,1,One Hundred Minus Fifty Is Fifty,,,,,,One Hundred Minus Fifty Is Fifty,,,,,,
-matching,Kenyan Shilling Market Math 109,Match market change!,,,1,,,,,,100 - 50 KSh,50 KSh,100,60,50,30,,
+multiple_choice,Kenyan Shilling Market Math,An apple costs 20 KES. You pay with a 50 KES note. How much change do you get?,p2_mth_m45_q1_img.webp,p2_mth_m45_q1_prompt.mp3,1,30 KES,20 KES,10 KES,40 KES,,,,,,,,,
+multiple_choice,Kenyan Shilling Market Math,A pencil costs 10 KES and an eraser costs 10 KES. What is the total cost?,p2_mth_m45_q2_img.webp,p2_mth_m45_q2_prompt.mp3,2,15 KES,20 KES,30 KES,25 KES,,,,,,,,,
+multiple_choice,Kenyan Shilling Market Math,Which Kenyan Shilling note has the highest value among these choices?,p2_mth_m45_q3_img.webp,p2_mth_m45_q3_prompt.mp3,3,50 KES,100 KES,200 KES,20 KES,,,,,,,,,
+sorting,Kenyan Shilling Market Math,Sort Kenyan currency notes from lowest to highest value!,p2_mth_m45_q4_img.webp,p2_mth_m45_q4_prompt.mp3,1,,,,,,,,💵 50 KES Note,Lowest Value 💵,💵 100 KES Note,Medium Value 💵,💵 200 KES Note,Highest Value 💵
+sorting,Kenyan Shilling Market Math,Match market items to their combined prices!,p2_mth_m45_q5_img.webp,p2_mth_m45_q5_prompt.mp3,1,,,,,,,,🍎 20 KES + 30 KES,50 KES 🍎,🍌 50 KES + 50 KES,100 KES 🍌,🍊 100 KES + 100 KES,200 KES 🍊
+sorting,Kenyan Shilling Market Math,Sort change received when paying with 100 KES note!,p2_mth_m45_q6_img.webp,p2_mth_m45_q6_prompt.mp3,1,,,,,,,,🛍️ Item costs 40 KES,Change 60 KES 🛍️,🛍️ Item costs 50 KES,Change 50 KES 🛍️,🛍️ Item costs 80 KES,Change 20 KES 🛍️

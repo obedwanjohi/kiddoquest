@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Space Alien TH Digraph 45,Which space alien body part has TH: THUMB or LEG?,thumb_q1.webp,audio_q1.mp3,1,👍,LEG,ARM,,,1,,,,,,,
-speak_repeat,Space Alien TH Digraph 45,Say out loud: ALIEN THUMB HAS TH SOUND!,thumb_speak.webp,audio_q2.mp3,1,Alien Thumb Has Th Sound,,,,,,Alien Thumb Has Th Sound,,,,,,
-matching,Space Alien TH Digraph 45,Match alien TH!,,,1,,,,,,THUMB,👍,THIN,🧵,PATH,🛤️,,
+multiple_choice,Space Alien TH Digraph 45,Which space word starts with TH digraph: T - H - I - N?,p2_eng_m45_q1_img.webp,p2_eng_m45_q1_prompt.mp3,1,Thin,Shin,Pin,Chin,,,,,,,,,
+multiple_choice,Space Alien TH Digraph 45,Which space word starts with TH digraph: T - H - I - C - K?,p2_eng_m45_q2_img.webp,p2_eng_m45_q2_prompt.mp3,2,Thin,Thick,Path,Bath,,,,,,,,,
+multiple_choice,Space Alien TH Digraph 45,Which space trail word ends with TH digraph: P - A - T - H?,p2_eng_m45_q3_img.webp,p2_eng_m45_q3_prompt.mp3,3,Thin,Thick,Path,Math,,,,,,,,,
+sorting,Space Alien TH Digraph 45,Sort alien space tiles to spell THIN!,p2_eng_m45_q4_img.webp,p2_eng_m45_q4_prompt.mp3,1,,,,,,,,👽 TH,Digraph Tile 👽,👽 I,Vowel Tile 👽,👽 N,Consonant Tile 👽
+sorting,Space Alien TH Digraph 45,Match space alien items to TH words!,p2_eng_m45_q5_img.webp,p2_eng_m45_q5_prompt.mp3,1,,,,,,,,🚀 Thin Antenna,Thin 🚀,🚀 Thick Shield,Thick 🚀,🚀 Moon Path,Path 🚀
+sorting,Space Alien TH Digraph 45,Sort alien TH words by starting vs ending sound!,p2_eng_m45_q6_img.webp,p2_eng_m45_q6_prompt.mp3,1,,,,,,,,👽 Thin,TH at Start 👽,👽 Thick,TH at Start 👽,👽 Path,TH at End 👽

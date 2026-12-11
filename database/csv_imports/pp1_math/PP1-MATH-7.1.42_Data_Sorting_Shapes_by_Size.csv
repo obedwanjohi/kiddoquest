@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Data Sorting Shapes by Size,Which box holds all the BIG shapes?,size_q1.webp,audio_q1.mp3,1,📦,BOX,BOX,,,1,,,,,,,
-speak_repeat,Data Sorting Shapes by Size,Say out loud clearly: BIG AND SMALL SHAPES!,size_speak.webp,audio_q2.mp3,1,Big and Small Shapes,,,,,,Big and Small Shapes,,,,,,
-matching,Data Sorting Shapes by Size,Match sizes!,,,1,,,,,,ops,Big Circle 🔴,BOX,🔴,BOX,Big Star ⭐,BOX,
+multiple_choice,Data Sorting Shapes by Size,Look at the shapes: Huge Circle A is BIG and Tiny Circle B is SMALL. Which group does Huge Circle A belong to?,p1_mth_m42_q1_img.webp,p1_mth_m42_q1_prompt.mp3,1,Big Group,Small Group,Medium Group,Tiny Group,,,,,,,,,,
+multiple_choice,Data Sorting Shapes by Size,Look at Tiny Square B. Which size group does Tiny Square B belong to?,p1_mth_m42_q2_img.webp,p1_mth_m42_q2_prompt.mp3,2,Big Group,Small Group,Giant Group,Large Group,,,,,,,,,,
+multiple_choice,Data Sorting Shapes by Size,Does sorting items by size put big things together and small things together?,p1_mth_m42_q3_img.webp,p1_mth_m42_q3_prompt.mp3,1,Yes,No,Never,Mixes them,,,,,,,,,,
+sorting,Data Sorting Shapes by Size,Sort shapes into size groups!,p1_mth_m42_q4_img.webp,p1_mth_m42_q4_prompt.mp3,1,,,,,,,,🔴 Giant Red Circle,Big Size Group 🐘,🔲 Giant Blue Square,Big Size Group 🐘,🔘 Tiny Dot,Small Size Group 🐭
+sorting,Data Sorting Shapes by Size,Sort size sorting boxes!,p1_mth_m42_q5_img.webp,p1_mth_m42_q5_prompt.mp3,1,,,,,,,,📦 Large Storage Box,Big Group Box 📦,📮 Small Envelope Box,Small Group Box 📮,🗃️ Medium File Box,Medium Group Box 🗃️
+sorting,Data Sorting Shapes by Size,Sort size comparison words!,p1_mth_m42_q6_img.webp,p1_mth_m42_q6_prompt.mp3,1,,,,,,,,🐘 BIG,Large Dimension 📈,🐭 SMALL,Little Dimension 📉,⚖️ MEDIUM,Middle Dimension ↔️

@@ -1,9 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,My Five Senses,Which sense organ do we use to SEE?,sense_eyes.webp,audio_q1.mp3,1,Eyes,Ears,Nose,,,1,,,,,,,
-multiple_choice,My Five Senses,Which sense organ do we use to LISTEN to music?,sense_ears.webp,audio_q2.mp3,1,Ears,Eyes,Mouth,,,1,,,,,,,
-multiple_choice,My Five Senses,Which sense organ do we use to SMELL sweet flowers?,sense_nose.webp,audio_q3.mp3,1,Nose,Ears,Hands,,,1,,,,,,,
-multiple_choice,My Five Senses,Which sense organ do we use to TASTE yummy apples?,sense_mouth.webp,audio_q4.mp3,1,Mouth,Nose,Eyes,,,1,,,,,,,
-speak_repeat,My Five Senses,Say out loud clearly: I SEE WITH MY EYES!,speak_eyes_see.webp,audio_q5.mp3,1,I See With My Eyes,,,,,,I See With My Eyes,,,,,,
-speak_repeat,My Five Senses,Say out loud: I LISTEN WITH MY EARS!,speak_ears_listen.webp,audio_q6.mp3,1,I Listen With My Ears,,,,,,I Listen With My Ears,,,,,,
-matching,My Five Senses,Match senses to body parts!,,,1,,,,,,,,See,Eyes,Listen,Ears,Smell,Nose
-matching,My Five Senses,Match actions to senses!,,,1,,,,,,,,Taste,Mouth,Touch,Hands,Look,Eyes
+multiple_choice,My Five Senses — Eyes & Ears,What do we see with?,pg_eng_m38_q1_img.webp,pg_eng_m38_q1_prompt.mp3,2,👃 Nose,👀 Eyes,👅 Tongue,🖐️ Hands,,,,,,,,,,
+multiple_choice,My Five Senses — Eyes & Ears,What do we hear with?,pg_eng_m38_q2_img.webp,pg_eng_m38_q2_prompt.mp3,3,👃 Nose,👅 Tongue,👂 Ears,👀 Eyes,,,,,,,,,,
+multiple_choice,My Five Senses — Eyes & Ears,The bird sings Tweet Tweet! What do we use to hear it?,pg_eng_m38_q3_img.webp,pg_eng_m38_q3_prompt.mp3,1,👂 Ears,👃 Nose,👅 Tongue,🖐️ Hands,,,,,,,,,,
+sorting,My Five Senses — Eyes & Ears,Sort our five senses!,pg_eng_m38_q4_img.webp,pg_eng_m38_q4_prompt.mp3,1,,,,,,,,👀 Eyes,Our Senses 🖐️,👂 Ears,Our Senses 🖐️,🚗 Car,Not A Sense
+sorting,My Five Senses — Eyes & Ears,Sort what we see and what we hear!,pg_eng_m38_q5_img.webp,pg_eng_m38_q5_prompt.mp3,1,,,,,,,,🌈 Rainbow,We See 👀,🎵 Music,We Hear 👂,🐦 Bird Song,We Hear 👂
+sorting,My Five Senses — Eyes & Ears,Sort what we smell and what we taste!,pg_eng_m38_q6_img.webp,pg_eng_m38_q6_prompt.mp3,1,,,,,,,,🌹 Sweet Flower,We Smell 👃,🍎 Yummy Apple,We Taste 👅,🍌 Banana,We Taste 👅

@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Dinosaur Number Finder,Which number card shows 3 friendly dinosaurs?,pg_mth_m28_q1_img.webp,pg_mth_m28_q1_prompt.mp3,1,3️⃣ Number 3,2️⃣ Number 2,4️⃣ Number 4,1️⃣ Number 1,,,,,,,,,,
+multiple_choice,Dinosaur Number Finder,Which dinosaur egg shows the number 4?,pg_mth_m28_q2_img.webp,pg_mth_m28_q2_prompt.mp3,2,3️⃣ Number 3,4️⃣ Number 4,5️⃣ Number 5,2️⃣ Number 2,,,,,,,,,,
+multiple_choice,Dinosaur Number Finder,What number comes right after 2?,pg_mth_m28_q3_img.webp,pg_mth_m28_q3_prompt.mp3,3,1️⃣ Number 1,2️⃣ Number 2,3️⃣ Number 3,4️⃣ Number 4,,,,,,,,,,
+sorting,Dinosaur Number Finder,Sort the dinosaur egg numbers!,pg_mth_m28_q4_img.webp,pg_mth_m28_q4_prompt.mp3,1,,,,,,,,2️⃣ Egg 2,Small Numbers 🔢,4️⃣ Egg 4,Big Numbers 🔢,1️⃣ Egg 1,Small Numbers 🔢
+sorting,Dinosaur Number Finder,Sort dinosaurs and egg numbers!,pg_mth_m28_q5_img.webp,pg_mth_m28_q5_prompt.mp3,1,,,,,,,,🦖 Dinosaur,Dinosaurs 🦕,3️⃣ Number 3,Numbers 🔢,🦕 Diplodocus,Dinosaurs 🦕
+sorting,Dinosaur Number Finder,Sort the stepping stone numbers!,pg_mth_m28_q6_img.webp,pg_mth_m28_q6_prompt.mp3,1,,,,,,,,3️⃣ Stone 3,Stepping Stones 🪨,5️⃣ Stone 5,Stepping Stones 🪨,🌴 Palm Leaf,Not A Stone

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Pirate Prepositions Under 44,"Where is the treasure chest: ""The chest is ___ the palm tree""?",under_q1.webp,audio_q1.mp3,1,UNDER 🌴,ON,IN,,,1,,,,,,,
-speak_repeat,Pirate Prepositions Under 44,Say out loud: CHEST IS UNDER THE TREE!,chest_speak.webp,audio_q2.mp3,1,Chest Is Under The Tree,,,,,,Chest Is Under The Tree,,,,,,
-matching,Pirate Prepositions Under 44,Match pirate prepositions!,,,1,,,,,,UNDER 🌴,Below Tree,ON ⛵,On Ship,IN 🏴‍☠️,Inside Cave,,
+multiple_choice,Pirate Prepositions Under 44,The treasure chest is buried below the palm tree. Which preposition is correct?,p2_eng_m44_q1_img.webp,p2_eng_m44_q1_prompt.mp3,1,under,on,in,above,,,,,,,,,
+multiple_choice,Pirate Prepositions Under 44,The pirate flag is resting on top of the ship mast. Which preposition is correct?,p2_eng_m44_q2_img.webp,p2_eng_m44_q2_prompt.mp3,2,under,on,in,behind,,,,,,,,,
+multiple_choice,Pirate Prepositions Under 44,The gold coins are inside the wooden chest. Which preposition is correct?,p2_eng_m44_q3_img.webp,p2_eng_m44_q3_prompt.mp3,3,under,on,in,next to,,,,,,,,,
+sorting,Pirate Prepositions Under 44,Sort pirate prepositions to position cards!,p2_eng_m44_q4_img.webp,p2_eng_m44_q4_prompt.mp3,1,,,,,,,,🌴 Chest UNDER tree,UNDER 🌴,🏴‍☠️ Flag ON mast,ON 🏴‍☠️,🪙 Coins IN chest,IN 🪙
+sorting,Pirate Prepositions Under 44,Match pirate prepositions to sentence clues!,p2_eng_m44_q5_img.webp,p2_eng_m44_q5_prompt.mp3,1,,,,,,,,🏴‍☠️ Buried UNDER ground,UNDER 🏴‍☠️,⚓ Standing ON deck,ON ⚓,🗺️ Stored IN bag,IN 🗺️
+sorting,Pirate Prepositions Under 44,Sort pirate prepositions alphabetically!,p2_eng_m44_q6_img.webp,p2_eng_m44_q6_prompt.mp3,1,,,,,,,,📥 IN,1st (I) 📥,🔝 ON,2nd (O) 🔝,⏬ UNDER,3rd (U) ⏬

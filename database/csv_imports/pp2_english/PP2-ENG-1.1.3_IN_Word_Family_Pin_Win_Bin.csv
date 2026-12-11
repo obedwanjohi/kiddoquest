@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,IN Word Family Pin Win Bin,Blend the sounds: /p/ /i/ /n/. What word is it?,pin.webp,audio_q1.mp3,1,PIN 📌,BIN 🗑️,WIN 🏆,,,1,,,,,,,
-speak_repeat,IN Word Family Pin Win Bin,Say out loud clearly: /p/ /i/ /n/ PIN!,pin_speak.webp,audio_q2.mp3,1,Pin,,,,,,Pin,,,,,,
-matching,IN Word Family Pin Win Bin,Match IN words!,,,1,,,,,,PIN,📌,BIN,🗑️,WIN,🏆,,
+multiple_choice,IN Word Family Pin Win Bin,Which word matches a small sharp metal object: P - I - N?,p2_eng_m3_q1_img.webp,p2_eng_m3_q1_prompt.mp3,1,Pin,Bin,Win,Fin,,,,,,,,,
+multiple_choice,IN Word Family Pin Win Bin,Which word matches a trash container: B - I - N?,p2_eng_m3_q2_img.webp,p2_eng_m3_q2_prompt.mp3,2,Pin,Bin,Fin,Win,,,,,,,,,
+multiple_choice,IN Word Family Pin Win Bin,Which word matches winning a gold trophy: W - I - N?,p2_eng_m3_q3_img.webp,p2_eng_m3_q3_prompt.mp3,3,Bin,Pin,Win,Fin,,,,,,,,,
+sorting,IN Word Family Pin Win Bin,Sort the letters to spell BIN!,p2_eng_m3_q4_img.webp,p2_eng_m3_q4_prompt.mp3,1,,,,,,,,🔤 B,First Letter 🔤,🔤 I,Middle Letter 🔤,🔤 N,Last Letter 🔤
+sorting,IN Word Family Pin Win Bin,Match -IN family words to picture clues!,p2_eng_m3_q5_img.webp,p2_eng_m3_q5_prompt.mp3,1,,,,,,,,📌 Pin,Sharp Pin 📌,🗑️ Bin,Dustbin 🗑️,🏆 Win,Trophy Win 🏆
+sorting,IN Word Family Pin Win Bin,Sort -IN family words by initial consonant!,p2_eng_m3_q6_img.webp,p2_eng_m3_q6_prompt.mp3,1,,,,,,,,🗑️ Bin,B + IN 🗑️,📌 Pin,P + IN 📌,🏆 Win,W + IN 🏆

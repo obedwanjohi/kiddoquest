@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Number Train Express,Which train car comes right after car 2?,pg_mth_m33_q1_img.webp,pg_mth_m33_q1_prompt.mp3,1,3️⃣ Car 3,2️⃣ Car 2,4️⃣ Car 4,1️⃣ Car 1,,,,,,,,,,
+multiple_choice,Number Train Express,Which train car comes first in line?,pg_mth_m33_q2_img.webp,pg_mth_m33_q2_prompt.mp3,1,1️⃣ Car 1,2️⃣ Car 2,3️⃣ Car 3,5️⃣ Car 5,,,,,,,,,,
+multiple_choice,Number Train Express,What number is painted on the train engine caboose?,pg_mth_m33_q3_img.webp,pg_mth_m33_q3_prompt.mp3,3,3️⃣ Number 3,4️⃣ Number 4,5️⃣ Number 5,2️⃣ Number 2,,,,,,,,,,
+sorting,Number Train Express,Sort the train cars in order 1 to 5!,pg_mth_m33_q4_img.webp,pg_mth_m33_q4_prompt.mp3,1,,,,,,,,1️⃣ Car 1,Front Cars 🚂,2️⃣ Car 2,Front Cars 🚂,5️⃣ Car 5,Back Cars 🚂
+sorting,Number Train Express,Sort train cars and train tracks!,pg_mth_m33_q5_img.webp,pg_mth_m33_q5_prompt.mp3,1,,,,,,,,🚂 Engine,Train Cars 🚂,🛤️ Steel Track,Train Tracks 🛤️,🚃 Passenger Car,Train Cars 🚂
+sorting,Number Train Express,Sort early numbers and late numbers!,pg_mth_m33_q6_img.webp,pg_mth_m33_q6_prompt.mp3,1,,,,,,,,1️⃣ Car 1,Early Numbers 🔢,4️⃣ Car 4,Late Numbers 🔢,2️⃣ Car 2,Early Numbers 🔢

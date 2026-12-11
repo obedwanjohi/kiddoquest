@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Bible Stories Master,Tap the GOLDEN BIBLE TROPHY for learning Bible Stories!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Bible Stories Master,Say out loud: I LOVE BIBLE HEROES AND STORIES!,hero_speak.webp,audio_q2.mp3,1,I Love Bible Heroes and Stories,,,,,,I Love Bible Heroes and Stories,,,,,,
-matching,Bible Stories Master,Match Bible heroes!,,,1,,,,,,David 👦,Brave Faith,Moses 📜,10,Noah ⛵,Built Ark,,
+multiple_choice,Bible Stories Master,Which young hero had brave faith to face the giant Goliath?,p2_cre_m26_q1_img.webp,p2_cre_m26_q1_prompt.mp3,2,🧔 Daniel,👦 David,⛵ Noah,📜 Moses,,,,,,,,,
+multiple_choice,Bible Stories Master,Who received the 10 Commandments from God on stone tablets?,p2_cre_m26_q2_img.webp,p2_cre_m26_q2_prompt.mp3,4,👦 David,🐋 Jonah,🧔 Daniel,📜 Moses,,,,,,,,,
+multiple_choice,Bible Stories Master,What bright promise did God place in the sky after the great flood?,p2_cre_m26_q3_img.webp,p2_cre_m26_q3_prompt.mp3,1,🌈 A Rainbow Promise,⭐ A Shooting Star,☀️ The Bright Sun,🌙 A Silver Moon,,,,,,,,,
+sorting,Bible Stories Master,Sort the Bible hero to the story!,p2_cre_m26_q4_img.webp,p2_cre_m26_q4_prompt.mp3,1,,,,,,,,👦 David,Brave Faith Goliath 👦,🧔 Daniel,Lions Den Protection 🧔,⛵ Noah,Great Ark Safari ⛵
+sorting,Bible Stories Master,Sort God's helper to his blessing!,p2_cre_m26_q5_img.webp,p2_cre_m26_q5_prompt.mp3,1,,,,,,,,📜 Moses,10 Commandments 📜,🧺 Baby Moses,River Protection 🧺,📖 Holy Bible,God's Guidance 📖
+sorting,Bible Stories Master,Sort the story to its happy lesson!,p2_cre_m26_q6_img.webp,p2_cre_m26_q6_prompt.mp3,1,,,,,,,,🐋 Jonah,Forgiveness Lesson 🐋,🐑 Lost Sheep,Found With Joy 🐑,👀 Blind Man,Jesus Heals 👀

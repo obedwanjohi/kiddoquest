@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Data Handling Master Grand Master,Tap the GOLDEN DATA TROPHY for mastering Bar Graphs & Tally Marks!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Data Handling Master Grand Master,Say out loud: I CAN READ BAR GRAPHS AND TALLIES!,data_speak.webp,audio_q2.mp3,1,I Can Read Bar Graphs and Tallies,,,,,,I Can Read Bar Graphs and Tallies,,,,,,
-matching,Data Handling Master Grand Master,Match data summary!,,,1,,,,,,Bar Chart 📊,Tallest is Most,Tally Marks 卌,5,Pictograph 🖼️,Image Counts,,
+multiple_choice,Data Handling Master Grand Master,What chart uses rectangular bars to show data clearly?,p2_mth_m35_q1_img.webp,p2_mth_m35_q1_prompt.mp3,1,Bar Graph,Tally Table,Number Line,Clock,,,,,,,,,
+multiple_choice,Data Handling Master Grand Master,What mark is drawn across 4 vertical tallies to make 5?,p2_mth_m35_q2_img.webp,p2_mth_m35_q2_prompt.mp3,2,Horizontal Line,Diagonal Slash Line,Circle,Dot,,,,,,,,,
+multiple_choice,Data Handling Master Grand Master,Organizing items into groups to count and compare is called...?,p2_mth_m35_q3_img.webp,p2_mth_m35_q3_prompt.mp3,3,Geometry,Measurement,Data Handling,Skip Counting,,,,,,,,,
+sorting,Data Handling Master Grand Master,Sort data tools to their descriptions!,p2_mth_m35_q4_img.webp,p2_mth_m35_q4_prompt.mp3,1,,,,,,,,📊 Bar Graph,Bar Heights 📊,卌 Tally Marks,Bundles of 5 卌,📋 Data Table,Item Counts 📋
+sorting,Data Handling Master Grand Master,Sort data handling steps!,p2_mth_m35_q5_img.webp,p2_mth_m35_q5_prompt.mp3,1,,,,,,,,1️⃣ Collect Data,Count Items 1️⃣,2️⃣ Make Tally,Group In 5s 2️⃣,3️⃣ Draw Graph,Compare Bars 3️⃣
+sorting,Data Handling Master Grand Master,Sort data master concepts!,p2_mth_m35_q6_img.webp,p2_mth_m35_q6_prompt.mp3,1,,,,,,,,卌 Tally Count,Quick Counting 卌,📊 Bar Height,Visual Comparison 📊,🏆 Data Master,Smart Organizer 🏆

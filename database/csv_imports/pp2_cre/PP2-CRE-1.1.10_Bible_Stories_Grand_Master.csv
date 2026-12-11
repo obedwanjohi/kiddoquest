@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Bible Stories Grand Master,Tap the GOLDEN BIBLE TROPHY for mastering Bible Story Adventures!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Bible Stories Grand Master,Say out loud: I LOVE BIBLE HEROES AND STORIES!,hero_speak.webp,audio_q2.mp3,1,I Love Bible Heroes and Stories,,,,,,I Love Bible Heroes and Stories,,,,,,
-matching,Bible Stories Grand Master,Match Bible story summary!,,,1,,,,,,David 👦,Brave Faith,Noah ⛵,Gods Rainbow,Jonah 🐋,Forgiveness,,
+multiple_choice,Bible Stories Grand Master,Who had courageous faith against Goliath?,p2_cre_m10_q1_img.webp,p2_cre_m10_q1_prompt.mp3,1,👦 David,⛵ Noah,🐋 Jonah,🧔 Daniel,,,,,,,,,
+multiple_choice,Bible Stories Grand Master,Who was swallowed by a big sea creature?,p2_cre_m10_q2_img.webp,p2_cre_m10_q2_prompt.mp3,2,⛵ Noah,🐋 Jonah,🧔 Daniel,👦 David,,,,,,,,,
+multiple_choice,Bible Stories Grand Master,Who prayed 3 times every day?,p2_cre_m10_q3_img.webp,p2_cre_m10_q3_prompt.mp3,3,👦 David,⛵ Noah,🧔 Daniel,🐋 Jonah,,,,,,,,,
+sorting,Bible Stories Grand Master,Sort the hero to the story!,p2_cre_m10_q4_img.webp,p2_cre_m10_q4_prompt.mp3,1,,,,,,,,👦 David,Brave Faith,⛵ Noah,Rainbow Promise,🐋 Jonah,Forgiveness
+sorting,Bible Stories Grand Master,Sort more Bible heroes!,p2_cre_m10_q5_img.webp,p2_cre_m10_q5_prompt.mp3,1,,,,,,,,🧔 Daniel,Safe In Lions Den,🧺 Baby Moses,River Protection,✝️ Jesus,Calmed The Storm
+sorting,Bible Stories Grand Master,Sort the story lessons!,p2_cre_m10_q6_img.webp,p2_cre_m10_q6_prompt.mp3,1,,,,,,,,🐑 The Good Shepherd,Saves The Lost,💖 The Good Samaritan,Loves His Neighbor,🌍 Creation,God Made All Things

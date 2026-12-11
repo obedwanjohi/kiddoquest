@@ -26,3 +26,13 @@ Thumbs.db
 
 # Flutter web build served for local testing (mobile/build/web copied here)
 /public/app
+
+# Media generation working folders — raw/staging assets (GBs), not served app code.
+# Only the small per-mission files copied into public/videos and public/images/questions
+# are the actual deployed media.
+/movie docs plus csvs
+/docs/MOVIES
+
+# Stray Chrome user-data-dir profile that landed in the project root by accident
+# (ActorSafetyLists/BrowserMetrics/Crashpad/etc — not project content).
+/movie

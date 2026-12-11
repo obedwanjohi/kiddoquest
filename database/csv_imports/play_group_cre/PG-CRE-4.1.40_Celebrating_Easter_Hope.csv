@@ -1,9 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Celebrating Easter Hope,What victory do we celebrate on Easter morning?,cre_easter_victory.webp,audio_q1.mp3,1,Jesus Rose From The Dead,Rainy Storm,TIME,,,1,,,,,,,
-multiple_choice,Celebrating Easter Hope,Touch the blooming Easter lilies in the garden!,cre_easter_lilies.webp,audio_q2.mp3,1,Easter Lilies,Dry Leaves,Thorns,,,1,,,,,,,
-multiple_choice,Celebrating Easter Hope,Touch the Church and Worship Master Trophy!,master_worship_badge.webp,audio_q3.mp3,1,🏆,Toy Chest,Hat,,,1,,,,,,,
-multiple_choice,Celebrating Easter Hope,What message brings hope on Easter morning?,cre_he_is_risen_hope.webp,audio_q4.mp3,1,He Is Risen,Go Away,TIME,,,1,,,,,,,
-speak_repeat,Celebrating Easter Hope,Say out loud clearly: HAPPY EASTER JESUS IS RISEN!,speak_easter_risen.webp,audio_q5.mp3,1,Happy Easter Jesus Is Risen,,,,,,Happy Easter Jesus Is Risen,,,,,,
-speak_repeat,Celebrating Easter Hope,Say out loud: HOPE AND VICTORY!,speak_hope_victory.webp,audio_q6.mp3,1,Hope and Victory,,,,,,Hope and Victory,,,,,,
-matching,Celebrating Easter Hope,Match Easter themes!,,,1,,,,,,,,Morning,Easter Sunrise,Message,He Is Risen,Trophy,Worship Master
-matching,Celebrating Easter Hope,Match worship master items!,,,1,,,,,,,,Church,God's House,Bible,BOOK,Trophy,🏆
+multiple_choice,Celebrating Easter Hope,What do we celebrate at Easter?,pg_cre_m40_q1_img.webp,pg_cre_m40_q1_prompt.mp3,2,🐣 Eggs Only,✝️ Jesus Is Risen,🐰 Bunnies Only,🎂 Cake,,,,,,,,,,
+multiple_choice,Celebrating Easter Hope,What flower blooms in the Easter garden?,pg_cre_m40_q2_img.webp,pg_cre_m40_q2_prompt.mp3,3,🌷 Tulips,🌹 Roses,🌺 White Lilies,🌻 Sunflowers,,,,,,,,,,
+multiple_choice,Celebrating Easter Hope,What do we say on Easter morning?,pg_cre_m40_q3_img.webp,pg_cre_m40_q3_prompt.mp3,4,😴 I Am Sleepy,😢 I Am Sad,📦 I Am Lost,✝️ He Is Risen,,,,,,,,,,
+sorting,Celebrating Easter Hope,Sort what we see in the Easter garden!,pg_cre_m40_q4_img.webp,pg_cre_m40_q4_prompt.mp3,1,,,,,,,,🌺 White Lilies,Easter Garden 🌺,🧱 Brick,Not The Garden,✝️ Empty Cross,Easter Garden 🌺
+sorting,Celebrating Easter Hope,Sort the Easter hearts!,pg_cre_m40_q5_img.webp,pg_cre_m40_q5_prompt.mp3,1,,,,,,,,💖 Hope,Easter Heart 💖,😢 Sadness,Not Hope 😢,✨ Joy,Easter Heart 💖
+sorting,Celebrating Easter Hope,Sort how we celebrate the Risen Jesus!,pg_cre_m40_q6_img.webp,pg_cre_m40_q6_prompt.mp3,1,,,,,,,,✝️ Jesus Rose,We Celebrate 🎉,🌅 Sunrise Morning,We Celebrate 🎉,😠 Angry Words,We Do Not 😠

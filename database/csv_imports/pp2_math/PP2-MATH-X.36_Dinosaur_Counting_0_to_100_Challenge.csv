@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-count_objects,Dinosaur Counting 0 to 100 Challenge 36,Count all 35 dinosaur tracks on the mud trail!,track35.webp,audio_q1.mp3,1,35,30,40,,🐾,35,,,,,,,
-speak_repeat,Dinosaur Counting 0 to 100 Challenge 36,Say out loud: THIRTY-FIVE DINO TRACKS!,track_speak.webp,audio_q2.mp3,1,Thirty-Five Dino Tracks,,,,,,Thirty-Five Dino Tracks,,,,,,
-matching,Dinosaur Counting 0 to 100 Challenge 36,Match dino count!,,,1,,,,,,35 Tracks 🐾,35,40,40,45,45,,
+count_and_tap,Dinosaur Counting 0 to 100 Challenge,Count the dino footprints along the riverbank! How many tracks?,p2m36_q1.webp,p2m36_q1.mp3,4,32,33,34,35,🐾,35,Tracks,,,,,,
+count_and_tap,Dinosaur Counting 0 to 100 Challenge,Count the footprints in the first mud section! How many tracks?,p2m36_q2.webp,p2m36_q2.mp3,3,27,28,29,30,🐾,30,Tracks,,,,,,
+count_and_tap,Dinosaur Counting 0 to 100 Challenge,Count the extra tracks past the 30 mark! How many tracks?,p2m36_q3.webp,p2m36_q3.mp3,2,3,4,5,6,🐾,5,Tracks,,,,,,
+multiple_choice,Dinosaur Counting 0 to 100 Challenge,Which number comes after 35?,p2m36_q4.webp,p2m36_q4.mp3,3,3️⃣4️⃣,3️⃣7️⃣,3️⃣6️⃣,4️⃣5️⃣,,,,,,,,,
+multiple_choice,Dinosaur Counting 0 to 100 Challenge,Which number comes after 39?,p2m36_q5.webp,p2m36_q5.mp3,3,3️⃣8️⃣,4️⃣1️⃣,4️⃣0️⃣,3️⃣0️⃣,,,,,,,,,
+multiple_choice,Dinosaur Counting 0 to 100 Challenge,Which is the biggest number?,p2m36_q6.webp,p2m36_q6.mp3,3,3️⃣5️⃣,4️⃣0️⃣,4️⃣5️⃣,3️⃣9️⃣,,,,,,,,,

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Grammar Pronouns 42,"Which pronoun replaces ""T-Rex and Brachio""?",they_q1.webp,audio_q1.mp3,1,THEY 🦖🦕,HE,SHE,,,1,,,,,,,
-speak_repeat,Dinosaur Grammar Pronouns 42,Say out loud: THEY ARE MIGHTY DINOSAURS!,they_speak.webp,audio_q2.mp3,1,They Are Mighty Dinosaurs,,,,,,They Are Mighty Dinosaurs,,,,,,
-matching,Dinosaur Grammar Pronouns 42,Match dino pronouns!,,,1,,,,,,T-Rex 🦖,HE,Brachio 🦕,SHE,🦕,THEY,,
+multiple_choice,Dinosaur Grammar Pronouns 42,Which pronoun replaces a male T-Rex running fast?,p2_eng_m42_q1_img.webp,p2_eng_m42_q1_prompt.mp3,1,He,She,They,It,,,,,,,,,
+multiple_choice,Dinosaur Grammar Pronouns 42,Which pronoun replaces a female Triceratops guarding eggs?,p2_eng_m42_q2_img.webp,p2_eng_m42_q2_prompt.mp3,2,He,She,They,It,,,,,,,,,
+multiple_choice,Dinosaur Grammar Pronouns 42,Which pronoun replaces a herd of dinosaurs eating leaves?,p2_eng_m42_q3_img.webp,p2_eng_m42_q3_prompt.mp3,3,He,She,They,Him,,,,,,,,,
+sorting,Dinosaur Grammar Pronouns 42,Match dinosaurs to correct pronouns!,p2_eng_m42_q4_img.webp,p2_eng_m42_q4_prompt.mp3,1,,,,,,,,🦖 Male T-Rex,He 🦖,🦕 Female Triceratops,She 🦕,🦖🦕 Dino Herd,They 🦖🦕
+sorting,Dinosaur Grammar Pronouns 42,Sort pronouns into dino action sentences!,p2_eng_m42_q5_img.webp,p2_eng_m42_q5_prompt.mp3,1,,,,,,,,🦖 He,He roars 🦖,🦕 She,She protects eggs 🦕,🦖🦕 They,They eat leaves 🦖🦕
+sorting,Dinosaur Grammar Pronouns 42,Sort pronouns by single vs herd count!,p2_eng_m42_q6_img.webp,p2_eng_m42_q6_prompt.mp3,1,,,,,,,,🦖 HE,1 Dino (Male) 🦖,🦕 SHE,1 Dino (Female) 🦕,🦖🦕 THEY,Dino Herd (Many) 🦖🦕

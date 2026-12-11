@@ -1,0 +1,5 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Find the Different One,Yellow yellow yellow… which one is DIFFERENT?,pgm2_q1_m2.webp,pgm2_q1_m2.mp3,2,The yellow duck,The red bird,The yellow egg,,,,,,,,,,
+multiple_choice,Find the Different One,The different one is NOT the…,pgm2_q2_m2.webp,pgm2_q2_m2.mp3,3,Odd one,Little one,Same,,,,,,,,,,
+matching,Find the Different One,Match the same friends!,pgm2_q3_m2.webp,pgm2_q3_m2.mp3,1,,,,,,,,obj_yellow_duck.webp,obj_yellow_duck_twin.webp,obj_grey_stone.webp,obj_grey_stone_twin.webp,,
+matching,Find the Different One,Match the twins!,pgm2_q4_m2.webp,pgm2_q4_m2.mp3,1,,,,,,,,obj_red_ball.webp,obj_red_ball_twin.webp,obj_blue_block.webp,obj_blue_block_twin.webp,,

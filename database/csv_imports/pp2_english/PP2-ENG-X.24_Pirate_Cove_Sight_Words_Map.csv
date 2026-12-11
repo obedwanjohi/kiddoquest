@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Pirate Cove Sight Words Map 24,"Which sight word completes the pirate map: ""I SEE THE ___""?",gold_q1.webp,audio_q1.mp3,1,GOLD 🪙,SEE,RUN,,,1,,,,,,,
-speak_repeat,Pirate Cove Sight Words Map 24,Say out loud: I SEE THE PIRATE GOLD!,gold_speak.webp,audio_q2.mp3,1,I See The Pirate Gold,,,,,,I See The Pirate Gold,,,,,,
-matching,Pirate Cove Sight Words Map 24,Match pirate sight words!,,,1,,,,,,SEE,👀,FIND,🔍,GOLD,🪙,,
+multiple_choice,Pirate Cove Sight Words Map,Which sight word completes: "The pirate ___ a treasure map"?,p2_eng_m24_q1_img.webp,p2_eng_m24_q1_prompt.mp3,1,has,are,am,be,,,,,,,,,
+multiple_choice,Pirate Cove Sight Words Map,Which sight word completes: "They ___ sailing the ship"?,p2_eng_m24_q2_img.webp,p2_eng_m24_q2_prompt.mp3,2,is,are,am,has,,,,,,,,,
+multiple_choice,Pirate Cove Sight Words Map,Which sight word completes: "I ___ looking for gold"?,p2_eng_m24_q3_img.webp,p2_eng_m24_q3_prompt.mp3,3,are,is,am,was,,,,,,,,,
+sorting,Pirate Cove Sight Words Map,Sort pirate sight words to complete map sentences!,p2_eng_m24_q4_img.webp,p2_eng_m24_q4_prompt.mp3,1,,,,,,,,🏴‍☠️ Pirate Pete,has map 🏴‍☠️,⚓ Crew,are sailing ⚓,🧭 I,am looking 🧭
+sorting,Pirate Cove Sight Words Map,Match pirate sentence cards to sight words!,p2_eng_m24_q5_img.webp,p2_eng_m24_q5_prompt.mp3,1,,,,,,,,🗺️ He HAS a map,HAS 🗺️,🚢 They ARE sailing,ARE 🚢,🪙 I AM looking for gold,AM 🪙
+sorting,Pirate Cove Sight Words Map,Sort sight words by number of letters!,p2_eng_m24_q6_img.webp,p2_eng_m24_q6_prompt.mp3,1,,,,,,,,🔤 AM,2 Letters 🔤,🔤 HAS,3 Letters 🔤,🔤 ARE,3 Letters (Alphabetical) 🔤

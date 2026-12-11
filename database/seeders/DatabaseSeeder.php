@@ -15,7 +15,7 @@ class DatabaseSeeder extends Seeder
             AdventureWorldSeeder::class,
             GuardianSeeder::class,
             SampleMissionsSeeder::class,
-            PlaygroupMathSeeder::class,
+            PppMathRealSeeder::class,
             FirstLearningPathSeeder::class,
             SortQuizSeeder::class,
             MemoryMatchSeeder::class,

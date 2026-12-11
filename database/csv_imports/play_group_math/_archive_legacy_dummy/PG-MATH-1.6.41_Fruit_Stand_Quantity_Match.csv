@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Fruit Stand Quantity Match,Count the oranges on the display tray! How many oranges?,pg_mth_m41_q1_img.webp,pg_mth_m41_q1_prompt.mp3,2,4,5,6,7,,,,,,,,,,
+multiple_choice,Fruit Stand Quantity Match,Count the bananas on the rack! How many bananas?,pg_mth_m41_q2_img.webp,pg_mth_m41_q2_prompt.mp3,3,5,6,7,8,,,,,,,,,,
+multiple_choice,Fruit Stand Quantity Match,Count all the fresh fruits on the market stand! How many fruits?,pg_mth_m41_q3_img.webp,pg_mth_m41_q3_prompt.mp3,4,6,7,8,9,,,,,,,,,,
+sorting,Fruit Stand Quantity Match,Match the fruit group to its number card!,pg_mth_m41_q4_img.webp,pg_mth_m41_q4_prompt.mp3,1,,,,,,,,🍊 5 Oranges,5️⃣ Number 5,🍌 7 Bananas,7️⃣ Number 7,🍓 9 Strawberries,9️⃣ Number 9
+sorting,Fruit Stand Quantity Match,Count the fruits and match them to the digit!,pg_mth_m41_q5_img.webp,pg_mth_m41_q5_prompt.mp3,1,,,,,,,,🍊🍊🍊🍊🍊,5️⃣,🍌🍌🍌🍌🍌🍌🍌,7️⃣,🍓🍓🍓🍓🍓🍓🍓🍓🍓,9️⃣
+sorting,Fruit Stand Quantity Match,Match the number word to its digit!,pg_mth_m41_q6_img.webp,pg_mth_m41_q6_prompt.mp3,1,,,,,,,,Five,5️⃣,Seven,7️⃣,Nine,9️⃣

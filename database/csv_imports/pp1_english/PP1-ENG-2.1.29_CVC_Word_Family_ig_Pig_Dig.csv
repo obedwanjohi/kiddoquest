@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,CVC Word Family ig Pig Dig,Combine sounds /p/ + /i/ + /g/! What word does it make?,pig_cvc.webp,audio_q1.mp3,1,PIG 🐷,DOG,CAT,,,1,,,,,,,
-speak_repeat,CVC Word Family ig Pig Dig,Say out loud clearly: P-I-G SPELLS PIG!,pig_speak.webp,audio_q2.mp3,1,P-I-G Spells Pig,,,,,,P-I-G Spells Pig,,,,,,
-matching,CVC Word Family ig Pig Dig,Match -ig family words!,,,1,,,,,,P-I-G,Pig 🐷,D-I-G,Dig ⛏️,B-I-G,Big,,
+multiple_choice,CVC Word Family ig Pig Dig,Which pink farm animal belongs to the -ig family: P + IG = ?,p1_eng_m29_q1_img.webp,p1_eng_m29_q1_prompt.mp3,1,Pig,Dog,Cat,Cow,,,,,,,,,,
+multiple_choice,CVC Word Family ig Pig Dig,Which action word belongs to the -ig family: D + IG = ?,p1_eng_m29_q2_img.webp,p1_eng_m29_q2_prompt.mp3,2,Run,Dig,Hop,Skip,,,,,,,,,,
+multiple_choice,CVC Word Family ig Pig Dig,Which fruit belongs to the -ig family: F + IG = ?,p1_eng_m29_q3_img.webp,p1_eng_m29_q3_prompt.mp3,1,Fig,Apple,Banana,Orange,,,,,,,,,,
+sorting,CVC Word Family ig Pig Dig,Sort -ig family words and non-ig words!,p1_eng_m29_q4_img.webp,p1_eng_m29_q4_prompt.mp3,1,,,,,,,,🐖 PIG,-ig Family Word 🐖,⛏️ DIG,-ig Family Word ⛏️,👨 MAN,-an Family Word 👨
+sorting,CVC Word Family ig Pig Dig,Sort -ig rhyming pairs!,p1_eng_m29_q5_img.webp,p1_eng_m29_q5_prompt.mp3,1,,,,,,,,🐖 PIG & ⛏️ DIG,-ig Rhyme Pair 🎶,🫒 FIG & 🧱 BIG,-ig Rhyme Pair 🎶,💇 WIG & 🐖 PIG,-ig Rhyme Pair 🎶
+sorting,CVC Word Family ig Pig Dig,Sort -ig CVC meanings!,p1_eng_m29_q6_img.webp,p1_eng_m29_q6_prompt.mp3,1,,,,,,,,🐖 PIG,Farm Animal 🐖,⛏️ DIG,Shovel Action ⛏️,🫒 FIG,Sweet Fruit 🫒

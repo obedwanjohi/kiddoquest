@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,3D Shapes Grand Master,Tap the GOLDEN 3D SHAPE TROPHY for mastering 3D Shapes!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,3D Shapes Grand Master,Say out loud: I KNOW MY 3D SHAPES!,shapes_speak.webp,audio_q2.mp3,1,I Know My 3D Shapes,,,,,,I Know My 3D Shapes,,,,,,
-matching,3D Shapes Grand Master,Match 3D shapes summary!,,,1,,,,,,ops,Sphere ⚽,Round,Cube 📦,Square Faces,Cone 🍦,Pointy Tip,
+multiple_choice,3D Shapes Grand Master,Which shape can ROLL smoothly in any direction?,p1_mth_m20_q1_img.webp,p1_mth_m20_q1_prompt.mp3,2,Cube,Sphere,Cone,Cylinder,,,,,,,,,,
+multiple_choice,3D Shapes Grand Master,Which shape has 6 equal square faces?,p1_mth_m20_q2_img.webp,p1_mth_m20_q2_prompt.mp3,2,Sphere,Cube,Cone,Cylinder,,,,,,,,,,
+multiple_choice,3D Shapes Grand Master,Which shape has 1 round base and 1 pointed top apex?,p1_mth_m20_q3_img.webp,p1_mth_m20_q3_prompt.mp3,3,Sphere,Cube,Cone,Cylinder,,,,,,,,,,
+sorting,3D Shapes Grand Master,Sort 3D shapes to real-world objects!,p1_mth_m20_q4_img.webp,p1_mth_m20_q4_prompt.mp3,1,,,,,,,,⚽ Ball,Sphere 🔴,🎲 Die,Cube 🧊,🍦 Cone,Party Hat 🍦
+sorting,3D Shapes Grand Master,Sort rolling shapes and stacking shapes!,p1_mth_m20_q5_img.webp,p1_mth_m20_q5_prompt.mp3,1,,,,,,,,🏀 Sphere,Rolls Only 🔴,📦 Cube,Stacks Only 🧊,🥫 Cylinder,Stacks & Rolls 🪘
+sorting,3D Shapes Grand Master,Sort 3D shape names!,p1_mth_m20_q6_img.webp,p1_mth_m20_q6_prompt.mp3,1,,,,,,,,🔴 Sphere,Round Solid 🔴,🧊 Cube,Box Solid 🧊,🍦 Cone,Pointed Solid 🍦

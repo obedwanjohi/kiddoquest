@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Storybook PP1 Master,Tap the GOLDEN STORYBOOK TROPHY for mastering PP1 Stories!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Storybook PP1 Master,Say out loud: I LOVE READING PP1 STORIES!,story_speak.webp,audio_q2.mp3,1,I Love Reading PP1 Stories,,,,,,I Love Reading PP1 Stories,,,,,,
-matching,Storybook PP1 Master,Match story morals!,,,1,,,,,,Boy & Wolf 🐺,Tell Truth,🐔,Work Hard,Gingerbread 🍪,Fast Run,,
+multiple_choice,Storybook PP1 Master,Which story teaches us to ALWAYS tell the truth?,p1_eng_m50_q1_img.webp,p1_eng_m50_q1_prompt.mp3,1,The Boy Who Cried Wolf,The Gingerbread Man,The Little Red Hen,Bremen Musicians,,,,,,,,,,
+multiple_choice,Storybook PP1 Master,Which story features a fast cookie running away from everyone?,p1_eng_m50_q2_img.webp,p1_eng_m50_q2_prompt.mp3,2,The Boy Who Cried Wolf,The Gingerbread Man,The Little Red Hen,Bremen Musicians,,,,,,,,,,
+multiple_choice,Storybook PP1 Master,Which story shows that hard work brings rewards?,p1_eng_m50_q3_img.webp,p1_eng_m50_q3_prompt.mp3,3,The Boy Who Cried Wolf,The Gingerbread Man,The Little Red Hen,Bremen Musicians,,,,,,,,,,
+sorting,Storybook PP1 Master,Sort storybook titles and main heroes!,p1_eng_m50_q4_img.webp,p1_eng_m50_q4_prompt.mp3,1,,,,,,,,🧑‍🌾 Shepherd Boy,The Boy Who Cried Wolf 📖,🍪 Gingerbread Man,The Gingerbread Man 📖,🐔 Little Red Hen,The Little Red Hen 📖
+sorting,Storybook PP1 Master,Sort storybook morals!,p1_eng_m50_q5_img.webp,p1_eng_m50_q5_prompt.mp3,1,,,,,,,,🤝 Tell Truth,Wolf Story Moral 🤝,⚠️ Don't Be Overconfident,Gingerbread Moral ⚠️,💪 Work Hard,Red Hen Moral 💪
+sorting,Storybook PP1 Master,Sort PP1 English Master achievements!,p1_eng_m50_q6_img.webp,p1_eng_m50_q6_prompt.mp3,1,,,,,,,,🅰️ Alphabet A-Z,Phonics Master 🅰️,🐈 CVC Word Families,Reading Master 📖,🏆 Grand Storybook,Literature Master 🏆

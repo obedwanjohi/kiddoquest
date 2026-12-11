@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Pirate Treasure Number Hunt,Which gold coin shows the number 5?,pg_mth_m29_q1_img.webp,pg_mth_m29_q1_prompt.mp3,1,5️⃣ Coin 5,4️⃣ Coin 4,3️⃣ Coin 3,2️⃣ Coin 2,,,,,,,,,,
+multiple_choice,Pirate Treasure Number Hunt,Which treasure chest holds 2 shiny gems?,pg_mth_m29_q2_img.webp,pg_mth_m29_q2_prompt.mp3,2,1️⃣ Chest 1,2️⃣ Chest 2,3️⃣ Chest 3,4️⃣ Chest 4,,,,,,,,,,
+multiple_choice,Pirate Treasure Number Hunt,What number is marked on the X treasure map?,pg_mth_m29_q3_img.webp,pg_mth_m29_q3_prompt.mp3,4,1️⃣ Number 1,2️⃣ Number 2,3️⃣ Number 3,4️⃣ Number 4,,,,,,,,,,
+sorting,Pirate Treasure Number Hunt,Sort the pirate treasure numbers!,pg_mth_m29_q4_img.webp,pg_mth_m29_q4_prompt.mp3,1,,,,,,,,2️⃣ Coin 2,Treasure Coins 🪙,5️⃣ Coin 5,Treasure Coins 🪙,🦜 Parrot,Pirate Pets 🏴‍☠️
+sorting,Pirate Treasure Number Hunt,Sort treasure chests and gold coins!,pg_mth_m29_q5_img.webp,pg_mth_m29_q5_prompt.mp3,1,,,,,,,,🪙 Gold Coin,Treasure 🪙,💎 Shiny Gem,Treasure 🪙,⚓ Anchor,Ship Gear ⚓
+sorting,Pirate Treasure Number Hunt,Sort map numbers from 1 to 5!,pg_mth_m29_q6_img.webp,pg_mth_m29_q6_prompt.mp3,1,,,,,,,,1️⃣ Map Step 1,First Step 🗺️,5️⃣ Map Step 5,Final Step 🗺️,2️⃣ Map Step 2,First Step 🗺️

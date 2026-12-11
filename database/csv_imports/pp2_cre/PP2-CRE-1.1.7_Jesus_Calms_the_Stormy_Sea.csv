@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Jesus Calms the Stormy Sea,What did Jesus say to the stormy wind and big waves?,sea_q1.webp,audio_q1.mp3,1,🌊,Blow harder,Nothing,,,1,,,,,,,
-speak_repeat,Jesus Calms the Stormy Sea,Say out loud clearly: EVEN THE WIND AND WAVES OBEY JESUS!,sea_speak.webp,audio_q2.mp3,1,Even The Wind And Waves Obey Jesus,,,,,,Even The Wind And Waves Obey Jesus,,,,,,
-matching,Jesus Calms the Stormy Sea,Match storm miracle!,,,1,,,,,,Jesus ✝️,Peace Be Still,Wind 💨,Obeyed,Waves 🌊,Became Calm,,
+multiple_choice,Jesus Calms the Stormy Sea,What did Jesus command when the stormy wind and big waves frightened the disciples?,p2_cre_m7_q1_img.webp,p2_cre_m7_q1_prompt.mp3,1,"Peace, be still!","Blow harder!","Sail away!","Run!"
+multiple_choice,Jesus Calms the Stormy Sea,What was Jesus doing in the boat before the disciples woke Him?,p2_cre_m7_q2_img.webp,p2_cre_m7_q2_prompt.mp3,1,Sleeping peacefully,Rowing,Fishing,Swimming,,,,,,,,,,
+multiple_choice,Jesus Calms the Stormy Sea,What happened to the sea immediately after Jesus spoke to the wind?,p2_cre_m7_q3_img.webp,p2_cre_m7_q3_prompt.mp3,1,It became completely calm,It rained more,It sank,Nothing,,,,,,,,,,
+sorting,Jesus Calms the Stormy Sea,Sort Miracle at Sea story elements!,p2_cre_m7_q4_img.webp,p2_cre_m7_q4_prompt.mp3,1,,,,,,,,🌊 Stormy Waves,Fierce Sea 🌊,⛵ Fishing Boat,Disciples Vessel ⛵,✝️ Jesus Christ,Lord of Wind & Waves ✝️
+sorting,Jesus Calms the Stormy Sea,Sort miracle sequence!,p2_cre_m7_q5_img.webp,p2_cre_m7_q5_prompt.mp3,1,,,,,,,,⛈️ Fierce Storm Rages,Danger Time ⛈️,🗣️ Jesus Commands Peace,Power Word 🗣️,🌅 Calm Peaceful Sea,Miracle Result 🌅
+sorting,Jesus Calms the Stormy Sea,Sort story lessons!,p2_cre_m7_q6_img.webp,p2_cre_m7_q6_prompt.mp3,1,,,,,,,,🙏 TRUST JESUS,Faith in Danger 🙏,🌊 GOD'S POWER,Control Over Nature ⚡,🕊️ PEACE,Calm Heart 🕊️

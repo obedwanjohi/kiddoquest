@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Skip Counting by 5s Safari,Complete 5s skip counting: 5 10 15 _ 25 30?,skip5_q1.webp,audio_q1.mp3,1,20,18,22,,,,,,,,,,
-speak_repeat,Skip Counting by 5s Safari,Say out loud: FIVE TEN FIFTEEN TWENTY TWENTY-FIVE THIRTY!,skip5_speak.webp,audio_q2.mp3,1,Five Ten Fifteen Twenty Twenty-Five Thirty,,,,,,Five Ten Fifteen Twenty Twenty-Five Thirty,,,,,,
-matching,Skip Counting by 5s Safari,Match 5s skip numbers!,,,1,,,,,,5 10,15,15,25,25,35,,
+multiple_choice,Skip Counting by 5s Safari,Hop the stones: 5 10 15 _ 25 30. What is missing?,p2_mth_m6_q1_img.webp,p2_mth_m6_q1_prompt.mp3,1,20,18,22,15,,,,,,,,,
+multiple_choice,Skip Counting by 5s Safari,Keep hopping: 5 10 _ 20. What is missing?,p2_mth_m6_q2_img.webp,p2_mth_m6_q2_prompt.mp3,2,12,15,18,14,,,,,,,,,
+multiple_choice,Skip Counting by 5s Safari,Big hops: 20 25 _ 35. What is missing?,p2_mth_m6_q3_img.webp,p2_mth_m6_q3_prompt.mp3,3,28,32,30,26,,,,,,,,,
+sorting,Skip Counting by 5s Safari,Sort the skip counting by 5s numbers!,p2_mth_m6_q4_img.webp,p2_mth_m6_q4_prompt.mp3,1,,,,,,,,5️⃣ Number 5,First Hop 5️⃣,1️⃣0️⃣ Number 10,Second Hop 1️⃣0️⃣,1️⃣5️⃣ Number 15,Third Hop 1️⃣5️⃣
+sorting,Skip Counting by 5s Safari,Sort higher skip counting by 5s!,p2_mth_m6_q5_img.webp,p2_mth_m6_q5_prompt.mp3,1,,,,,,,,2️⃣0️⃣ Number 20,Hop 20 2️⃣0️⃣,2️⃣5️⃣ Number 25,Hop 25 2️⃣5️⃣,3️⃣0️⃣ Number 30,Hop 30 3️⃣0️⃣
+sorting,Skip Counting by 5s Safari,Sort safari stepping stones in order!,p2_mth_m6_q6_img.webp,p2_mth_m6_q6_prompt.mp3,1,,,,,,,,1️⃣5️⃣ Stone 15,Start Stone 1️⃣5️⃣,2️⃣0️⃣ Stone 20,Middle Stone 2️⃣0️⃣,2️⃣5️⃣ Stone 25,End Stone 2️⃣5️⃣

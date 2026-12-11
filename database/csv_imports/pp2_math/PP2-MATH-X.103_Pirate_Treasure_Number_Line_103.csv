@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Pirate Treasure Number Line 103,Which number fills the map blank: 67 68 69 _ 71?,map_q1.webp,audio_q1.mp3,1,70,69,71,,,,,,,,,,
-speak_repeat,Pirate Treasure Number Line 103,Say out loud: SEVENTY ON THE PIRATE MAP!,map_speak.webp,audio_q2.mp3,1,Seventy On The Pirate Map,,,,,,Seventy On The Pirate Map,,,,,,
-matching,Pirate Treasure Number Line 103,Match map numbers!,,,1,,,,,,67 68,69,69,71,89,91,,
+multiple_choice,Pirate Treasure Number Line,Follow the pirate map number line: 55 56 57 _ 59. What is missing?,p2_mth_m39_q1_img.webp,p2_mth_m39_q1_prompt.mp3,2,57,58,60,56,,,,,,,,,
+multiple_choice,Pirate Treasure Number Line,What number comes BEFORE 70 on the pirate treasure map?,p2_mth_m39_q2_img.webp,p2_mth_m39_q2_prompt.mp3,4,71,68,72,69,,,,,,,,,
+multiple_choice,Pirate Treasure Number Line,What number comes AFTER 89 on the pirate island line?,p2_mth_m39_q3_img.webp,p2_mth_m39_q3_prompt.mp3,1,90,88,91,80,,,,,,,,,
+sorting,Pirate Treasure Number Line,Sort pirate treasure numbers in sequence!,p2_mth_m39_q4_img.webp,p2_mth_m39_q4_prompt.mp3,1,,,,,,,,🪙 56 Doubloons,Start Mark 🪙,🪙 57 Doubloons,Middle Mark 🪙,🪙 58 Doubloons,End Mark 🪙
+sorting,Pirate Treasure Number Line,Sort higher pirate map markers!,p2_mth_m39_q5_img.webp,p2_mth_m39_q5_prompt.mp3,1,,,,,,,,🏝️ 68 Island,Before 69 🏝️,🏝️ 69 Island,Before 70 🏝️,🏝️ 70 Island,Treasure Chest 🏝️
+sorting,Pirate Treasure Number Line,Sort pirate island steps!,p2_mth_m39_q6_img.webp,p2_mth_m39_q6_prompt.mp3,1,,,,,,,,🏴‍☠️ 88 Cove,Start Spot 🏴‍☠️,🏴‍☠️ 89 Cove,Next Spot 🏴‍☠️,🏴‍☠️ 90 Cove,Final Spot 🏴‍☠️

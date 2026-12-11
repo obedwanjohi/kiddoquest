@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter E Phonics Safari,Which picture starts with the /e/ sound?,egg_q1.webp,audio_q1.mp3,1,🥚,Frog 🐸,Giraffe 🦒,,,1,,,,,,,
-multiple_choice,Letter E Phonics Safari,Tap the uppercase letter E!,letterE.webp,audio_q2.mp3,1,E,D,F,,,1,,,,,,,
-speak_repeat,Letter E Phonics Safari,Say out loud clearly: /e/ /e/ EGG!,egg_speak.webp,audio_q3.mp3,1,/e/ /e/ Egg,,,,,,/e/ /e/ Egg,,,,,,
-matching,Letter E Phonics Safari,Match Uppercase E to Lowercase e!,,,1,,,,,,E,e,D,d,F,f,,
+multiple_choice,Letter E Phonics Safari,Which word starts with the /e/ sound like in Elephant?,p1_eng_m5_q1_img.webp,p1_eng_m5_q1_prompt.mp3,2,Dog,Elephant,Fish,Goat,,,,,,,,,,
+multiple_choice,Letter E Phonics Safari,Which uppercase letter is E?,p1_eng_m5_q2_img.webp,p1_eng_m5_q2_prompt.mp3,1,E,F,G,H,,,,,,,,,,
+multiple_choice,Letter E Phonics Safari,What breakfast food starts with letter E?,p1_eng_m5_q3_img.webp,p1_eng_m5_q3_prompt.mp3,2,Apple,Egg,Banana,Cake,,,,,,,,,,
+sorting,Letter E Phonics Safari,Sort letter E words and non-E words!,p1_eng_m5_q4_img.webp,p1_eng_m5_q4_prompt.mp3,1,,,,,,,,🐘 Elephant,Letter E Word 🄴,🥚 Egg,Letter E Word 🄴,🐶 Dog,Letter D Word 🄳
+sorting,Letter E Phonics Safari,Sort uppercase E and lowercase e!,p1_eng_m5_q5_img.webp,p1_eng_m5_q5_prompt.mp3,1,,,,,,,,🄴 Capital E,Uppercase 🄴,ⓔ Small e,Lowercase ⓔ,🄳 Capital D,Letter D 🄳
+sorting,Letter E Phonics Safari,Sort E phonics items!,p1_eng_m5_q6_img.webp,p1_eng_m5_q6_prompt.mp3,1,,,,,,,,🦅 Eagle,E Sound 🦅,✉️ Envelope,E Sound ✉️,⚽ Ball,B Sound ⚽

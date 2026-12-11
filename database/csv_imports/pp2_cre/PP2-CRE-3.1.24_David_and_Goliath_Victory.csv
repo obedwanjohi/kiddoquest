@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,David and Goliath Victory,Who defeated giant Goliath with a slingshot and faith?,dave_q1.webp,audio_q1.mp3,1,👦,King Saul,Samson,,,1,,,,,,,
-speak_repeat,David and Goliath Victory,Say out loud: GOD GIVES ME VICTORY!,dave_speak.webp,audio_q2.mp3,1,God Gives Me Victory,,,,,,God Gives Me Victory,,,,,,
-matching,David and Goliath Victory,Match David victory!,,,1,,,,,,David 👦,Shepherd Boy,Goliath 👹,Giant,Slingshot 🪨,5,,
+multiple_choice,David and Goliath Victory,How many stones did David use to win?,p2_cre_m24_q1_img.webp,p2_cre_m24_q1_prompt.mp3,1,1️⃣ One,3️⃣ Three,5️⃣ Five,7️⃣ Seven,,,,,,,,,
+multiple_choice,David and Goliath Victory,What did David declare before the battle?,p2_cre_m24_q2_img.webp,p2_cre_m24_q2_prompt.mp3,3,💪 I Am The Strongest,⚔️ My Sword Will Win,🙏 The Battle Belongs To The Lord,🏃 Everybody Run,,,,,,,,,
+multiple_choice,David and Goliath Victory,What gave David the victory?,p2_cre_m24_q3_img.webp,p2_cre_m24_q3_prompt.mp3,2,🛡️ Heavy Armor,🙏 Faith In God,⚔️ A Giant Sword,🐎 A Fast Horse,,,,,,,,,
+sorting,David and Goliath Victory,Sort the battle of the valley!,p2_cre_m24_q4_img.webp,p2_cre_m24_q4_prompt.mp3,1,,,,,,,,👹 Goliath Threatens,Giant Champion 👹,🙏 David Trusts God,Brave Faith 🙏,🪨 1 Smooth Stone,Victory Throw 🪨
+sorting,David and Goliath Victory,Sort David's winning throw!,p2_cre_m24_q5_img.webp,p2_cre_m24_q5_prompt.mp3,1,,,,,,,,👦 Shepherd Boy,Brave Faith 👦,🪨 Smooth Pebble,River Stone 🪨,🌀 Swung Slingshot,Faith Battle 🌀
+sorting,David and Goliath Victory,Sort the victory celebration!,p2_cre_m24_q6_img.webp,p2_cre_m24_q6_prompt.mp3,1,,,,,,,,🗣️ Faith Declaration,God Belongs 🗣️,✨ Divine Miracle,Victory Belongs ✨,🎉 Joyful Praise,Praising God 🎉

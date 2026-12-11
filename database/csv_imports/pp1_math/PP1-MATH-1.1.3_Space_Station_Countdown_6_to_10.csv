@@ -1,6 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Space Station Countdown 6 to 10,Which space rocket shows Number 12?,rocket12.webp,audio_q1.mp3,1,12,11,13,,,12,,,,,,,
-multiple_choice,Space Station Countdown 6 to 10,Tap Number 15 on the astronaut helmet!,helmet15.webp,audio_q2.mp3,1,15,14,16,,,15,,,,,,,
-count_objects,Space Station Countdown 6 to 10,Count all 12 shining stars in orbit!,stars12.webp,audio_q3.mp3,1,12,11,13,,⭐,12,,,,,,,
-speak_repeat,Space Station Countdown 6 to 10,Say out loud: FIFTEEN ROCKETS!,fifteen_speak.webp,audio_q4.mp3,1,Fifteen Rockets,,,,,,Fifteen Rockets,,,,,,
-matching,Space Station Countdown 6 to 10,Match rockets to numbers 11-15!,,,1,,,,,,ops,11 Stars ⭐,11,13,13,15,15,
+multiple_choice,Space Station Countdown 11 to 15,Count the space rockets lined up on the launchpad! How many rockets?,p1_mth_m3_q1_img.webp,p1_mth_m3_q1_prompt.mp3,3,9,10,11,12,,,,,,,,,,
+multiple_choice,Space Station Countdown 11 to 15,Count the rockets soaring in orbit! How many rockets?,p1_mth_m3_q2_img.webp,p1_mth_m3_q2_prompt.mp3,3,11,12,13,14,,,,,,,,,,
+multiple_choice,Space Station Countdown 11 to 15,Count the glowing stars beside the rockets! How many stars?,p1_mth_m3_q3_img.webp,p1_mth_m3_q3_prompt.mp3,4,12,13,14,15,,,,,,,,,,
+sorting,Space Station Countdown 11 to 15,Sort the space counts!,p1_mth_m3_q4_img.webp,p1_mth_m3_q4_prompt.mp3,1,,,,,,,,🚀 11 Launchpad Rockets,Count 11 🚀,🚀 13 Orbit Rockets,Count 13 🚀,⭐ 15 Glowing Stars,Count 15 ⭐
+sorting,Space Station Countdown 11 to 15,Sort space numbers from 11 to 15!,p1_mth_m3_q5_img.webp,p1_mth_m3_q5_prompt.mp3,1,,,,,,,,1️⃣1️⃣ Number 11,Numbers 11-15 🚀,1️⃣4️⃣ Number 14,Numbers 11-15 🚀,3️⃣ Number 3,Small Numbers
+sorting,Space Station Countdown 11 to 15,Sort space objects and numbers!,p1_mth_m3_q6_img.webp,p1_mth_m3_q6_prompt.mp3,1,,,,,,,,🚀 Rocket Ship,Space Crafts 🚀,1️⃣3️⃣ Number Card 13,Number Cards 🔢,⭐ Glowing Star,Space Objects ⭐

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Pirate Cove CH Digraph 43,Which pirate snack starts with CH: CHIP or FISH?,chip_q1.webp,audio_q1.mp3,1,🥔,FISH,SHIP,,,1,,,,,,,
-speak_repeat,Pirate Cove CH Digraph 43,Say out loud: CH SAYS CHIP AT SEA!,chip_speak.webp,audio_q2.mp3,1,Ch Says Chip At Sea,,,,,,Ch Says Chip At Sea,,,,,,
-matching,Pirate Cove CH Digraph 43,Match pirate CH!,,,1,,,,,,CHIP,🥔,CHOP,🪓,CHEST,📦,,
+multiple_choice,Pirate Cove CH Digraph 43,Which pirate snack word starts with CH: C - H - I - P?,p2_eng_m43_q1_img.webp,p2_eng_m43_q1_prompt.mp3,1,Chip,Ship,Fish,Shop,,,,,,,,,
+multiple_choice,Pirate Cove CH Digraph 43,Which pirate action word starts with CH: C - H - O - P?,p2_eng_m43_q2_img.webp,p2_eng_m43_q2_prompt.mp3,2,Chip,Chop,Bench,Lunch,,,,,,,,,
+multiple_choice,Pirate Cove CH Digraph 43,Which pirate deck seat word ends with CH: B - E - N - C - H?,p2_eng_m43_q3_img.webp,p2_eng_m43_q3_prompt.mp3,3,Chip,Chop,Bench,Match,,,,,,,,,
+sorting,Pirate Cove CH Digraph 43,Sort pirate letters to spell CHIP!,p2_eng_m43_q4_img.webp,p2_eng_m43_q4_prompt.mp3,1,,,,,,,,🪙 CH,Digraph Coin 🪙,🪙 I,Vowel Coin 🪙,🪙 P,Consonant Coin 🪙
+sorting,Pirate Cove CH Digraph 43,Match pirate items to CH digraph words!,p2_eng_m43_q5_img.webp,p2_eng_m43_q5_prompt.mp3,1,,,,,,,,🍟 Pirate Snack,Chip 🍟,🪓 Chopping Wood,Chop 🪓,🪑 Deck Seat,Bench 🪑
+sorting,Pirate Cove CH Digraph 43,Sort pirate CH words by sound position!,p2_eng_m43_q6_img.webp,p2_eng_m43_q6_prompt.mp3,1,,,,,,,,🍟 Chip,CH at Beginning 🍟,🪓 Chop,CH at Beginning 🪓,🪑 Bench,CH at End 🪑

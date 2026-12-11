@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,CVC Word Family an Man Fan,Combine sounds /m/ + /a/ + /n/! What word does it make?,man_cvc.webp,audio_q1.mp3,1,MAN 👨,CAT,DOG,,,1,,,,,,,
-speak_repeat,CVC Word Family an Man Fan,Say out loud clearly: M-A-N SPELLS MAN!,man_speak.webp,audio_q2.mp3,1,M-A-N Spells Man,,,,,,M-A-N Spells Man,,,,,,
-matching,CVC Word Family an Man Fan,Match -an family words!,,,1,,,,,,M-A-N,Man 👨,F-A-N,Fan 🪭,V-A-N,Van 🚐,,
+multiple_choice,CVC Word Family an Man Fan,Which word belongs to the -an family: M + AN = ?,p1_eng_m28_q1_img.webp,p1_eng_m28_q1_prompt.mp3,1,Man,Cat,Pig,Sun,,,,,,,,,,
+multiple_choice,CVC Word Family an Man Fan,Which cooling device belongs to the -an family: F + AN = ?,p1_eng_m28_q2_img.webp,p1_eng_m28_q2_prompt.mp3,2,Air,Fan,Wind,Cooler,,,,,,,,,,
+multiple_choice,CVC Word Family an Man Fan,Which vehicle belongs to the -an family: V + AN = ?,p1_eng_m28_q3_img.webp,p1_eng_m28_q3_prompt.mp3,2,Car,Van,Bus,Truck,,,,,,,,,,
+sorting,CVC Word Family an Man Fan,Sort -an family words and non-an words!,p1_eng_m28_q4_img.webp,p1_eng_m28_q4_prompt.mp3,1,,,,,,,,👨 MAN,-an Family Word 👨,🪭 FAN,-an Family Word 🪭,🐱 CAT,-at Family Word 🐈
+sorting,CVC Word Family an Man Fan,Sort -an rhyming pairs!,p1_eng_m28_q5_img.webp,p1_eng_m28_q5_prompt.mp3,1,,,,,,,,👨 MAN & 🪭 FAN,-an Rhyme Pair 🎶,🚐 VAN & 🍳 PAN,-an Rhyme Pair 🎶,🏃 RAN & 👨 MAN,-an Rhyme Pair 🎶
+sorting,CVC Word Family an Man Fan,Sort -an CVC words!,p1_eng_m28_q6_img.webp,p1_eng_m28_q6_prompt.mp3,1,,,,,,,,👨 MAN,Adult Male 👨,🪭 FAN,Air Cooler 🪭,🚐 VAN,Transport Vehicle 🚐

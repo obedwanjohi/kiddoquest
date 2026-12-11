@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Superhero Daniel Lion Den 42,Why were the wild lions gentle with Daniel overnight?,lion_q1.webp,audio_q1.mp3,1,👼,They were asleep,They were toys,,,1,,,,,,,
-speak_repeat,Superhero Daniel Lion Den 42,Say out loud: GOD IS MY PROTECTOR!,prot_speak.webp,audio_q2.mp3,1,God Is My Protector,,,,,,God Is My Protector,,,,,,
-matching,Superhero Daniel Lion Den 42,Match Daniel miracle!,,,1,,,,,,Daniel 🧔,Trusts God,Angel 👼,Shuts Lions Mouths,King 👑,Honored God,,
+multiple_choice,Superhero Daniel Lion Den,What superpower protects us?,p1_cre_m42_q1_img.webp,p1_cre_m42_q1_prompt.mp3,3,🕸️ Spider Web,🦸 Flying,🙏 Faithful Prayer,🧙 Magic,,,,,,,,,
+multiple_choice,Superhero Daniel Lion Den,Who shut the lions' mouths overnight?,p1_cre_m42_q2_img.webp,p1_cre_m42_q2_prompt.mp3,1,👼 God's Angel,🤖 Robot,🧙 Wizard,🦇 Bat,,,,,,,,,
+multiple_choice,Superhero Daniel Lion Den,How often do we pray like Daniel?,p1_cre_m42_q3_img.webp,p1_cre_m42_q3_prompt.mp3,4,📅 Only Sundays,🙅 Never,🎂 Only Birthdays,📅 Every Day,,,,,,,,,
+sorting,Superhero Daniel Lion Den,Sort the prayer hero choices!,p1_cre_m42_q4_img.webp,p1_cre_m42_q4_prompt.mp3,1,,,,,,,,🙏 Pray 3 Times A Day,Prayer Hero 🦸,💪 Stand Brave,Prayer Hero 🦸,😠 Forget Prayer,Not A Hero
+sorting,Superhero Daniel Lion Den,Sort God's protection!,p1_cre_m42_q5_img.webp,p1_cre_m42_q5_prompt.mp3,1,,,,,,,,👼 Angel Guards,God Protects 💖,🦁 Gentle Lions,God Protects 💖,😨 All Alone,Trust God Instead
+sorting,Superhero Daniel Lion Den,Sort the superhero faith!,p1_cre_m42_q6_img.webp,p1_cre_m42_q6_prompt.mp3,1,,,,,,,,🦸 Faith Cape,Trust In God,🙏 Prayer Power,Strongest Power,😠 Rude Words,Not Power

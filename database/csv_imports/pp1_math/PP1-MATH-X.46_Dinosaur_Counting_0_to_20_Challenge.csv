@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Counting 0 to 20 Challenge,Which dinosaur egg shows Number 18?,dino18.webp,audio_q1.mp3,1,18,17,19,,,18,,,,,,,
-speak_repeat,Dinosaur Counting 0 to 20 Challenge,Say out loud: EIGHTEEN DINOSAURS!,dino_speak.webp,audio_q2.mp3,1,Eighteen Dinosaurs,,,,,,Eighteen Dinosaurs,,,,,,
-matching,Dinosaur Counting 0 to 20 Challenge,Match dino numbers!,,,1,,,,,,18 Eggs 🪺,18,19,19,20,20,,
+multiple_choice,Dinosaur Counting 0 to 20 Challenge,Count the friendly T-Rexes in the Jurassic valley! How many T-Rexes?,p1_mth_m46_q1_img.webp,p1_mth_m46_q1_prompt.mp3,3,13,14,15,16,,,,,,,,,,
+multiple_choice,Dinosaur Counting 0 to 20 Challenge,Count the flying Pterodactyls in the sky! How many Pterodactyls?,p1_mth_m46_q2_img.webp,p1_mth_m46_q2_prompt.mp3,3,16,17,18,19,,,,,,,,,,
+multiple_choice,Dinosaur Counting 0 to 20 Challenge,Count the Stegosauruses eating leaves! How many Stegosauruses?,p1_mth_m46_q3_img.webp,p1_mth_m46_q3_prompt.mp3,3,18,19,20,21,,,,,,,,,,
+sorting,Dinosaur Counting 0 to 20 Challenge,Sort dinosaur challenge counts!,p1_mth_m46_q4_img.webp,p1_mth_m46_q4_prompt.mp3,1,,,,,,,,🦖 15 T-Rexes,Count 15 🦖,🦅 18 Pterodactyls,Count 18 🦅,🦕 20 Stegosauruses,Count 20 🦕
+sorting,Dinosaur Counting 0 to 20 Challenge,Sort dino numbers 15 to 20!,p1_mth_m46_q5_img.webp,p1_mth_m46_q5_prompt.mp3,1,,,,,,,,1️⃣5️⃣ Fifteen,Dino Number 🦖,1️⃣8️⃣ Eighteen,Dino Number 🦖,2️⃣0️⃣ Twenty,Dino Number 🦖
+sorting,Dinosaur Counting 0 to 20 Challenge,Sort dino species!,p1_mth_m46_q6_img.webp,p1_mth_m46_q6_prompt.mp3,1,,,,,,,,🦖 T-Rex,Carnivore Dino 🦖,🦅 Pterodactyl,Flying Dino 🦅,🦕 Stegosaurus,Armored Dino 🦕

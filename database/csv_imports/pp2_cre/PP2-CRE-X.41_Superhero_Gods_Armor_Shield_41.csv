@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Superhero Gods Armor Shield 41,What shield protects our faith in God's superhero team?,shield_q1.webp,audio_q1.mp3,1,🛡️,Wooden Board,Nothing,,,1,,,,,,,
-speak_repeat,Superhero Gods Armor Shield 41,Say out loud: SHIELD OF FAITH IN GOD!,faith_speak.webp,audio_q2.mp3,1,Shield Of Faith In God,,,,,,Shield Of Faith In God,,,,,,
-matching,Superhero Gods Armor Shield 41,Match Gods armor!,,,1,,,,,,Shield 🛡️,Faith,Belt 🥋,Truth,Helmet 🪖,Salvation,,
+multiple_choice,Superhero God's Armor Shield,Which glowing shield helps us overcome fear and stand strong?,p2_cre_m41_q1_img.webp,p2_cre_m41_q1_prompt.mp3,2,🍕 A Pizza Pan,🛡️ The Shield Of Faith,🚪 A Wooden Door,🧺 A Picnic Basket,,,,,,,,,
+multiple_choice,Superhero God's Armor Shield,Which belt keeps superhero hearts always honest?,p2_cre_m41_q2_img.webp,p2_cre_m41_q2_prompt.mp3,4,👖 A Jeans Belt,⌚ A Watch Strap,🎀 A Pink Ribbon,🥋 The Belt Of Truth,,,,,,,,,
+multiple_choice,Superhero God's Armor Shield,Who gives us God's mighty spiritual armor?,p2_cre_m41_q3_img.webp,p2_cre_m41_q3_prompt.mp3,1,🙏 God,🧙 A Wizard,🏭 A Factory,🦸 A Cartoon Hero,,,,,,,,,
+sorting,Superhero God's Armor Shield,Sort the armor of God to its power!,p2_cre_m41_q4_img.webp,p2_cre_m41_q4_prompt.mp3,1,,,,,,,,🛡️ Shield Of Faith,Guards Trust 🛡️,🥋 Belt Of Truth,Keeps Honest 🥋,🪖 Helmet Salvation,Protects Mind 🪖
+sorting,Superhero God's Armor Shield,Sort the superhero academy of faith!,p2_cre_m41_q5_img.webp,p2_cre_m41_q5_prompt.mp3,1,,,,,,,,🦸 Superhero Leo,Academy Guide 🦸,✝️ God's Armor,Super Gear ✝️,🙏 Faith In God,Overcomes Fear 🙏
+sorting,Superhero God's Armor Shield,Sort the armor lesson!,p2_cre_m41_q6_img.webp,p2_cre_m41_q6_prompt.mp3,1,,,,,,,,🛡️ Hold Shield,Stand Strong 🛡️,🗣️ Speak Truth,Stay Honest 🗣️,👑 Wear Salvation,Safe With Jesus 👑

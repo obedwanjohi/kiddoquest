@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Numbers 0 to 100 Grand Master,Tap the GOLDEN 100 TROPHY for mastering numbers up to 100!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Numbers 0 to 100 Grand Master,Say out loud: I CAN COUNT ALL THE WAY TO ONE HUNDRED!,cent_speak.webp,audio_q2.mp3,1,I Can Count All The Way To One Hundred,,,,,,I Can Count All The Way To One Hundred,,,,,,
-matching,Numbers 0 to 100 Grand Master,Match 100 milestone!,,,1,,,,,,Numbers 0-100,Mastered,Skip Counting,5s & 10s,Even & Odd,Mastered,,
+multiple_choice,Numbers 0 to 100 Grand Master,Which number comes after 99?,p2_mth_m10_q1_img.webp,p2_mth_m10_q1_prompt.mp3,3,98,101,100,90,,,,,,,,,
+multiple_choice,Numbers 0 to 100 Grand Master,Skip counting by 10s: 10 20 30 _?,p2_mth_m10_q2_img.webp,p2_mth_m10_q2_prompt.mp3,2,35,40,45,50,,,,,,,,,
+multiple_choice,Numbers 0 to 100 Grand Master,Which number is EVEN?,p2_mth_m10_q3_img.webp,p2_mth_m10_q3_prompt.mp3,3,3,5,6,7,,,,,,,,,
+sorting,Numbers 0 to 100 Grand Master,Sort each place to its numbers!,p2_mth_m10_q4_img.webp,p2_mth_m10_q4_prompt.mp3,1,,,,,,,,🚀 Space Station,Numbers 1 to 20 🚀,🪺 Dino Nest,Numbers 21 to 40 🪺,🪙 Pirate Cove,Numbers 41 to 60 🪙
+sorting,Numbers 0 to 100 Grand Master,Sort more number places!,p2_mth_m10_q5_img.webp,p2_mth_m10_q5_prompt.mp3,1,,,,,,,,🍿 Circus Big Top,Numbers 61 to 80 🍿,🎖️ Hero Center,Numbers 81 to 100 🎖️,💯 Golden 100,Max Power 💯
+sorting,Numbers 0 to 100 Grand Master,Sort the counting skills!,p2_mth_m10_q6_img.webp,p2_mth_m10_q6_prompt.mp3,1,,,,,,,,5️⃣ Skip by 5s,5 10 15 20 5️⃣,🔟 Skip by 10s,10 20 30 40 🔟,🔢 Even Numbers,2 4 6 8 🔢

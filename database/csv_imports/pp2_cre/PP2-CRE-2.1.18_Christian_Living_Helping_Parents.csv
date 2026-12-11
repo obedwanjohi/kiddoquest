@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Christian Living Helping Parents,How can we show honor and love to Mommy and Daddy?,help_q1.webp,audio_q1.mp3,1,🧹,Make mess,Refuse to listen,,,1,,,,,,,
-speak_repeat,Christian Living Helping Parents,Say out loud clearly: HONOR YOUR FATHER AND MOTHER!,par_speak.webp,audio_q2.mp3,1,Honor Your Father And Mother,,,,,,Honor Your Father And Mother,,,,,,
-matching,Christian Living Helping Parents,Match helping at home!,,,1,,,,,,Toys 🧸,Pick Up,Table 🍽️,Set Table,Parents 👨‍👩‍👧,Honor & Love,,
+multiple_choice,Christian Living Helping Parents,What does God command about parents?,p2_cre_m18_q1_img.webp,p2_cre_m18_q1_prompt.mp3,4,😠 Ignore Your Parents,🏃 Leave Home,📱 Play Games Only,🙏 Honor Your Father And Mother,,,,,,,,,
+multiple_choice,Christian Living Helping Parents,Which chore sets the table?,p2_cre_m18_q2_img.webp,p2_cre_m18_q2_prompt.mp3,2,🧹 Sweeping The Floor,🍽️ Placing The Plates,🧸 Playing With Toys,🛏️ Taking A Nap,,,,,,,,,
+multiple_choice,Christian Living Helping Parents,Helping with a happy heart shows...?,p2_cre_m18_q3_img.webp,p2_cre_m18_q3_prompt.mp3,4,😴 Laziness,😠 Anger,🤖 Robot Power,💖 Big Love To Mommy And Daddy,,,,,,,,,
+sorting,Christian Living Helping Parents,Sort the helping chores!,p2_cre_m18_q4_img.webp,p2_cre_m18_q4_prompt.mp3,1,,,,,,,,🧸 Pick Up Toys,Helping Chore 🧸,🧹 Sweep Floor,Helping Chore 🧹,🍽️ Set Table,Helping Chore 🍽️
+sorting,Christian Living Helping Parents,Sort the happy helper hearts!,p2_cre_m18_q5_img.webp,p2_cre_m18_q5_prompt.mp3,1,,,,,,,,😊 Happy Smile,Joyful Helper 😊,💖 Willing Heart,Joyful Helper 💖,🙏 Quick Obedience,Joyful Helper 🙏
+sorting,Christian Living Helping Parents,Sort the ways to honor parents!,p2_cre_m18_q6_img.webp,p2_cre_m18_q6_prompt.mp3,1,,,,,,,,👂 Listen Attentively,Honor Parents 👂,🙏 Pray For Family,Honor Parents 🙏,🤗 Hug Parents,Honor Parents 🤗

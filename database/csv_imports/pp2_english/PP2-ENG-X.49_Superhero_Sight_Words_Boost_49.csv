@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Superhero Sight Words Boost 49,"Which sight word completes: ""The hero will ___ the world""?",save_q1.webp,audio_q1.mp3,1,SAVE 🦸,RUN,SEE,,,1,,,,,,,
-speak_repeat,Superhero Sight Words Boost 49,Say out loud: HERO WILL SAVE THE WORLD!,save_speak.webp,audio_q2.mp3,1,Hero Will Save The World,,,,,,Hero Will Save The World,,,,,,
-matching,Superhero Sight Words Boost 49,Match hero sight words!,,,1,,,,,,SAVE,🦸,FLY,🕊️,HELP,🤝,,
+multiple_choice,Superhero Sight Words Boost 49,Which sight word completes: "I ___ strong super hero"?,p2_eng_m49_q1_img.webp,p2_eng_m49_q1_prompt.mp3,1,am,is,are,was,,,,,,,,,
+multiple_choice,Superhero Sight Words Boost 49,Which sight word completes: "They ___ saving the world"?,p2_eng_m49_q2_img.webp,p2_eng_m49_q2_prompt.mp3,2,is,are,am,be,,,,,,,,,
+multiple_choice,Superhero Sight Words Boost 49,Which sight word completes: "She ___ super flying power"?,p2_eng_m49_q3_img.webp,p2_eng_m49_q3_prompt.mp3,3,have,do,has,can,,,,,,,,,
+sorting,Superhero Sight Words Boost 49,Sort superhero sight words to complete sentences!,p2_eng_m49_q4_img.webp,p2_eng_m49_q4_prompt.mp3,1,,,,,,,,⚡ I,I am ⚡,💥 They,They are 💥,🛡️ She,She has 🛡️
+sorting,Superhero Sight Words Boost 49,Match superhero sentence badges to sight words!,p2_eng_m49_q5_img.webp,p2_eng_m49_q5_prompt.mp3,1,,,,,,,,⚡ I AM strong,AM ⚡,💥 They ARE saving,ARE 💥,🛡️ She HAS power,HAS 🛡️
+sorting,Superhero Sight Words Boost 49,Sort superhero sight words by letter length!,p2_eng_m49_q6_img.webp,p2_eng_m49_q6_prompt.mp3,1,,,,,,,,⚡ AM,2 Letters ⚡,🛡️ HAS,3 Letters 🛡️,💥 THEY,4 Letters 💥

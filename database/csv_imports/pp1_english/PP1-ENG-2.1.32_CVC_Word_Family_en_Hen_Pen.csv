@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,CVC Word Family en Hen Pen,Combine sounds /h/ + /e/ + /n/! What word does it make?,hen_cvc.webp,audio_q1.mp3,1,HEN 🐔,CAT,DOG,,,1,,,,,,,
-speak_repeat,CVC Word Family en Hen Pen,Say out loud clearly: H-E-N SPELLS HEN!,hen_speak.webp,audio_q2.mp3,1,H-E-N Spells Hen,,,,,,H-E-N Spells Hen,,,,,,
-matching,CVC Word Family en Hen Pen,Match -en family words!,,,1,,,,,,H-E-N,Hen 🐔,P-E-N,Pen 🖊️,T-E-N,Ten 🔟,,
+multiple_choice,CVC Word Family en Hen Pen,Which farm bird belongs to the -en family: H + EN = ?,p1_eng_m32_q1_img.webp,p1_eng_m32_q1_prompt.mp3,1,Hen,Duck,Cat,Dog,,,,,,,,,,
+multiple_choice,CVC Word Family en Hen Pen,Which writing tool belongs to the -en family: P + EN = ?,p1_eng_m32_q2_img.webp,p1_eng_m32_q2_prompt.mp3,2,Pencil,Pen,Marker,Crayon,,,,,,,,,,
+multiple_choice,CVC Word Family en Hen Pen,Which number belongs to the -en family: T + EN = ?,p1_eng_m32_q3_img.webp,p1_eng_m32_q3_prompt.mp3,3,Six,Seven,Ten,Five,,,,,,,,,,
+sorting,CVC Word Family en Hen Pen,Sort -en family words and non-en words!,p1_eng_m32_q4_img.webp,p1_eng_m32_q4_prompt.mp3,1,,,,,,,,🐔 HEN,-en Family Word 🐔,🖊️ PEN,-en Family Word 🖊️,🐞 BUG,-ug Family Word 🐞
+sorting,CVC Word Family en Hen Pen,Sort -en rhyming pairs!,p1_eng_m32_q5_img.webp,p1_eng_m32_q5_prompt.mp3,1,,,,,,,,🐔 HEN & 🖊️ PEN,-en Rhyme Pair 🎶,🔟 TEN & 👨 MEN,-en Rhyme Pair 🎶,🏕️ DEN & 🐔 HEN,-en Rhyme Pair 🎶
+sorting,CVC Word Family en Hen Pen,Sort -en CVC meanings!,p1_eng_m32_q6_img.webp,p1_eng_m32_q6_prompt.mp3,1,,,,,,,,🐔 HEN,Farm Fowl 🐔,🖊️ PEN,Ink Writer 🖊️,🔟 TEN,Number 10 🔟

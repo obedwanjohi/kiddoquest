@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,3D Shapes Cylinder Can Safari,Which 3D shape has two circular ends like a soup can?,cyl_q1.webp,audio_q1.mp3,1,Cylinder 🥫,Cube 📦,Sphere ⚽,,,1,,,,,,,
-speak_repeat,3D Shapes Cylinder Can Safari,Say out loud clearly: A CAN IS A CYLINDER!,cyl_speak.webp,audio_q2.mp3,1,A Can Is A Cylinder,,,,,,A Can Is A Cylinder,,,,,,
-matching,3D Shapes Cylinder Can Safari,Match 3D cylinder objects!,,,1,,,,,,ops,Soup Can 🥫,Cylinder,Log 🪵,Cylinder,Battery 🔋,Cylinder,
+multiple_choice,3D Shapes Cylinder Can Safari,Which 3D shape looks like a soup can or soda tin?,p1_mth_m19_q1_img.webp,p1_mth_m19_q1_prompt.mp3,4,Sphere,Cube,Cone,Cylinder,,,,,,,,,,
+multiple_choice,3D Shapes Cylinder Can Safari,Count the soup cans on the kitchen shelf! How many cylinders?,p1_mth_m19_q2_img.webp,p1_mth_m19_q2_prompt.mp3,3,2,3,4,5,,,,,,,,,,
+multiple_choice,3D Shapes Cylinder Can Safari,Does a cylinder have 2 flat circular ends?,p1_mth_m19_q3_img.webp,p1_mth_m19_q3_prompt.mp3,1,Yes,No,Only 1 end,Never,,,,,,,,,,
+sorting,3D Shapes Cylinder Can Safari,Sort cylinder items and box items!,p1_mth_m19_q4_img.webp,p1_mth_m19_q4_prompt.mp3,1,,,,,,,,🥫 Soup Can,Cylinder Shape 🪘,🪘 Safari Drum,Cylinder Shape 🪘,📦 Toy Box,Cube Shape 🧊
+sorting,3D Shapes Cylinder Can Safari,Sort cylinder features!,p1_mth_m19_q5_img.webp,p1_mth_m19_q5_prompt.mp3,1,,,,,,,,⭕ 2 Flat Circular Bases,Cylinder Feature 🪘,🌀 Curved Side Surface,Cylinder Feature 🪘,🔺 1 Pointed Tip,Cone Feature 🍦
+sorting,3D Shapes Cylinder Can Safari,Sort cylinders by height!,p1_mth_m19_q6_img.webp,p1_mth_m19_q6_prompt.mp3,1,,,,,,,,🥫 Tuna Can,Short Cylinder 🥫,🥤 Juice Can,Medium Cylinder 🥤,🪵 Wooden Log,Long Cylinder 🪵

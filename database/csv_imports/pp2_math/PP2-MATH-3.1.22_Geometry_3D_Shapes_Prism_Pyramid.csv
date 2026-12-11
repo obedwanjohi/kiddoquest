@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Geometry 3D Shapes Prism Pyramid,Which 3D shape looks like an Egyptian Pyramid?,pyr_q1.webp,audio_q1.mp3,1,Pyramid 🔺,Cube 📦,Sphere ⚽,,,1,,,,,,,
-speak_repeat,Geometry 3D Shapes Prism Pyramid,Say out loud clearly: PYRAMID HAS A POINTY TOP!,pyr_speak.webp,audio_q2.mp3,1,Pyramid Has A Pointy Top,,,,,,Pyramid Has A Pointy Top,,,,,,
-matching,Geometry 3D Shapes Prism Pyramid,Match 3D shapes!,,,1,,,,,,Pyramid 🔺,Triangle Faces,Prism 📦,Box Shape,Sphere ⚽,Round Ball,,
+multiple_choice,Geometry 3D Shapes Prism Pyramid,Which 3D shape looks like an Egyptian pyramid with a pointed top?,p2_mth_m22_q1_img.webp,p2_mth_m22_q1_prompt.mp3,1,Pyramid,Cube,Sphere,Cylinder,,,,,,,,,
+multiple_choice,Geometry 3D Shapes Prism Pyramid,Which 3D shape looks like a cereal box with rectangular faces?,p2_mth_m22_q2_img.webp,p2_mth_m22_q2_prompt.mp3,4,Cone,Sphere,Pyramid,Rectangular Prism,,,,,,,,,
+multiple_choice,Geometry 3D Shapes Prism Pyramid,Which 3D shape has a round curved surface like a ball?,p2_mth_m22_q3_img.webp,p2_mth_m22_q3_prompt.mp3,2,Cube,Sphere,Prism,Pyramid,,,,,,,,,
+sorting,Geometry 3D Shapes Prism Pyramid,Sort 3D shapes to real life objects!,p2_mth_m22_q4_img.webp,p2_mth_m22_q4_prompt.mp3,1,,,,,,,,🧊 Cube,Dice 🧊,⚽ Sphere,Play Ball ⚽,⛺ Pyramid,Tent Peak ⛺
+sorting,Geometry 3D Shapes Prism Pyramid,Sort 3D shapes by surface type!,p2_mth_m22_q5_img.webp,p2_mth_m22_q5_prompt.mp3,1,,,,,,,,🧊 Cube,Flat Faces 🧊,⚽ Sphere,Curved Surface ⚽,🥫 Cylinder,Both Surfaces 🥫
+sorting,Geometry 3D Shapes Prism Pyramid,Sort 3D prisms and pyramids!,p2_mth_m22_q6_img.webp,p2_mth_m22_q6_prompt.mp3,1,,,,,,,,📦 Rectangular Prism,Box Shape 📦,🔺 Pyramid,Pointed Peak 🔺,🧊 Cube,6 Square Faces 🧊

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Underwater Jonah and Whale 44,Who prayed inside the big fish and obeyed God to go to Nineveh?,jonah_q1.webp,audio_q1.mp3,1,🐋,Noah,Moses,,,1,,,,,,,
-speak_repeat,Underwater Jonah and Whale 44,Say out loud: OBEY GOD RIGHT AWAY!,obey_speak.webp,audio_q2.mp3,1,Obey God Right Away,,,,,,Obey God Right Away,,,,,,
-matching,Underwater Jonah and Whale 44,Match Jonah story!,,,1,,,,,,Jonah 🧔,Prophet,🐋,Mouth Opened,Nineveh 🏙️,Obeyed God,,
+multiple_choice,Underwater Jonah and Whale,What happened when Jonah tried to run away from God?,p2_cre_m44_q1_img.webp,p2_cre_m44_q1_prompt.mp3,2,✨ Everything Was Easy,🐋 A Big Sea Creature Swallowed Him,🎉 He Had A Party,🏆 He Won A Prize,,,,,,,,,
+multiple_choice,Underwater Jonah and Whale,What did Jonah do inside the big sea creature?,p2_cre_m44_q2_img.webp,p2_cre_m44_q2_prompt.mp3,3,😴 He Slept,🏃 He Ran More,🙏 He Prayed And Repented,🎵 He Sang For Fun,,,,,,,,,
+multiple_choice,Underwater Jonah and Whale,What is always best to do when God speaks?,p2_cre_m44_q3_img.webp,p2_cre_m44_q3_prompt.mp3,4,🙉 Ignore It,⏳ Wait A Long Time,😟 Feel Sad,✅ Obey God Right Away,,,,,,,,,
+sorting,Underwater Jonah and Whale,Sort Jonah's underwater journey!,p2_cre_m44_q4_img.webp,p2_cre_m44_q4_prompt.mp3,1,,,,,,,,🏃 Jonah Ran Away,Stormy Ship 🌊,🐋 Swallowed By Whale,Inside Deep 🐋,🙏 Prayed And Repented,Forgiven Grace 🙏
+sorting,Underwater Jonah and Whale,Sort Jonah's quick obedience!,p2_cre_m44_q5_img.webp,p2_cre_m44_q5_prompt.mp3,1,,,,,,,,🏖️ Safe On Shore,Rescued Grace 🏖️,🚶 Obey Right Away,Quick Action 🚶,🏙️ Nineveh City,Preach Truth 🏙️
+sorting,Underwater Jonah and Whale,Sort the prayer inside the deep!,p2_cre_m44_q6_img.webp,p2_cre_m44_q6_prompt.mp3,1,,,,,,,,🐋 Inside Sea Creature,Deep Cavern 🐋,🙏 Earnest Prayer,Repent Heart 🙏,🌅 Freedom On Shore,God's Mercy 🌅

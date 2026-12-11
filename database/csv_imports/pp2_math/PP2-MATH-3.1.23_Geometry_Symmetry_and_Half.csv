@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Geometry Symmetry and Half,When we cut a juicy apple right down the middle, what do we get?,sym_q1.webp,audio_q1.mp3,1,🍎,Three pieces,Whole apple,,,1,,,,,,
-speak_repeat,Geometry Symmetry and Half,Say out loud clearly: TWO EQUAL HALVES!,half_speak.webp,audio_q2.mp3,1,Two Equal Halves,,,,,,Two Equal Halves,,,,,,
-matching,Geometry Symmetry and Half,Match symmetry!,,,1,,,,,,Symmetry 🦋,Matching Sides,Half 🍎,1,Whole 🔴,Full Shape,,
+multiple_choice,Geometry Symmetry and Half,What line folds a shape into two matching equal halves?,p2_mth_m23_q1_img.webp,p2_mth_m23_q1_prompt.mp3,2,Curved Line,Line Of Symmetry,Circle Line,Wavy Line,,,,,,,,,
+multiple_choice,Geometry Symmetry and Half,"When a butterfly closes its wings, both sides match. This is...?",p2_mth_m23_q2_img.webp,p2_mth_m23_q2_prompt.mp3,1,Symmetry,Asymmetry,Counting,Addition,,,,,,,,,
+multiple_choice,Geometry Symmetry and Half,"If we cut an apple right down the center into 2 equal parts, each part is a...?",p2_mth_m23_q3_img.webp,p2_mth_m23_q3_prompt.mp3,4,Whole,Quarter,Third,Half,,,,,,,,,
+sorting,Geometry Symmetry and Half,Sort symmetrical vs non-symmetrical items!,p2_mth_m23_q4_img.webp,p2_mth_m23_q4_prompt.mp3,1,,,,,,,,🦋 Butterfly,Symmetrical 🦋,⭐️ Star Shape,Symmetrical ⭐️,🍃 Irregular Leaf,Asymmetrical 🍃
+sorting,Geometry Symmetry and Half,Sort symmetrical folding steps!,p2_mth_m23_q5_img.webp,p2_mth_m23_q5_prompt.mp3,1,,,,,,,,1️⃣ Draw Line,Center Line 1️⃣,2️⃣ Fold Shape,Match Edges 2️⃣,✅ Two Halves,Equal Mirror Parts ✅
+sorting,Geometry Symmetry and Half,Sort fractions of a shape!,p2_mth_m23_q6_img.webp,p2_mth_m23_q6_prompt.mp3,1,,,,,,,,🍎 Whole Apple,1 Whole 🍎,🌓 Half Moon,1/2 Half 🌓,🍕 Quarter Slice,1/4 Quarter 🍕

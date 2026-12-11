@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Patterns Growing Patterns 1 2 3,Which quantity comes next: 1 Star, 2 Stars, 3 Stars, _?,grow_q1.webp,audio_q1.mp3,1,4,3 Stars,5 Stars,,,,,,,
-speak_repeat,Patterns Growing Patterns 1 2 3,Say out loud: ONE TWO THREE FOUR GROWING!,grow_speak.webp,audio_q2.mp3,1,One Two Three Four Growing,,,,,,One Two Three Four Growing,,,,,,
-matching,Patterns Growing Patterns 1 2 3,Match growing pattern steps!,,,1,,,,,,ops,1 Star,Step 1,2,Step 2,3,Step 3,
+multiple_choice,Patterns Growing Patterns 1 2 3,"Look at the growing pattern: 1 star, 2 stars, 3 stars, __? How many stars come next?",p1_mth_m23_q1_img.webp,p1_mth_m23_q1_prompt.mp3,3,2,3,4,5,,,,,,,,,
+multiple_choice,Patterns Growing Patterns 1 2 3,"Look at the block tower: 2 blocks, 4 blocks, 6 blocks, __? How many blocks come next?",p1_mth_m23_q2_img.webp,p1_mth_m23_q2_prompt.mp3,3,6,7,8,9,,,,,,,,,
+multiple_choice,Patterns Growing Patterns 1 2 3,"In a growing pattern, does the number of items get BIGGER each time?",p1_mth_m23_q3_img.webp,p1_mth_m23_q3_prompt.mp3,1,Yes,No,Gets smaller,Stays same,,,,,,,,,
+sorting,Patterns Growing Patterns 1 2 3,Sort growing pattern steps!,p1_mth_m23_q4_img.webp,p1_mth_m23_q4_prompt.mp3,1,,,,,,,,⭐ 1 Star,Step 1 ⭐,⭐⭐ 2 Stars,Step 2 ⭐,⭐⭐⭐ 3 Stars,Step 3 ⭐
+sorting,Patterns Growing Patterns 1 2 3,Sort growing and repeating patterns!,p1_mth_m23_q5_img.webp,p1_mth_m23_q5_prompt.mp3,1,,,,,,,,⭐ ⭐⭐ ⭐⭐⭐,Growing Pattern 📈,🔴 🔵 🔴 🔵,Repeating Pattern 🔁,1️⃣ 2️⃣ 3️⃣ 4️⃣,Growing Number Pattern 📈
+sorting,Patterns Growing Patterns 1 2 3,Sort step increments!,p1_mth_m23_q6_img.webp,p1_mth_m23_q6_prompt.mp3,1,,,,,,,,➕ Add 1 Star,Grows by 1 📈,➕ Add 2 Blocks,Grows by 2 📈,➕ Add 3 Dots,Grows by 3 📈

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Noah and Gods Promise Rainbow,What sign did God put in the sky after the flood?,rain_q1.webp,audio_q1.mp3,1,Rainbow 🌈,Lightning,CLOUD,,,1,,,,,,,
-speak_repeat,Noah and Gods Promise Rainbow,Say out loud clearly: RAINBOW IS GODS PROMISE!,rain_speak.webp,audio_q2.mp3,1,Rainbow Is Gods Promise,,,,,,Rainbow Is Gods Promise,,,,,,
-matching,Noah and Gods Promise Rainbow,Match Noah facts!,,,1,,,,,,Noah ⛵,Built Ark,Rainbow 🌈,Gods Promise,Dove 🕊️,Olive Leaf,,
+multiple_choice,Noah and Gods Promise Rainbow,What special sign did God place in the sky as a promise to Noah?,p2_cre_m2_q1_img.webp,p2_cre_m2_q1_prompt.mp3,2,Sun,Rainbow,Cloud,Star,,,,,,,,,,
+multiple_choice,Noah and Gods Promise Rainbow,What large wooden boat did Noah build to save animals?,p2_cre_m2_q2_img.webp,p2_cre_m2_q2_prompt.mp3,2,Canoe,The Ark,Raft,Ship,,,,,,,,,,
+multiple_choice,Noah and Gods Promise Rainbow,How many of each animal species entered Noah's Ark?,p2_cre_m2_q3_img.webp,p2_cre_m2_q3_prompt.mp3,2,One alone,Two by two (pairs),Ten together,Hundred,,,,,,,,,,
+sorting,Noah and Gods Promise Rainbow,Sort Noah's Ark story elements!,p2_cre_m2_q4_img.webp,p2_cre_m2_q4_prompt.mp3,1,,,,,,,,🚢 Wooden Ark,Floating Sanctuary 🚢,🌈 Rainbow,God's Covenant Promise 🌈,🕊️ Olive Dove,Peace Bird 🕊️
+sorting,Noah and Gods Promise Rainbow,Sort animal pairs into the Ark!,p2_cre_m2_q5_img.webp,p2_cre_m2_q5_prompt.mp3,1,,,,,,,,🐘🐘 Two Elephants,Animal Pair 🐘,🦒🦒 Two Giraffes,Animal Pair 🦒,🦁🦁 Two Lions,Animal Pair 🦁
+sorting,Noah and Gods Promise Rainbow,Sort covenant symbols!,p2_cre_m2_q6_img.webp,p2_cre_m2_q6_prompt.mp3,1,,,,,,,,🌈 RAINBOW,Promise Sign 🌈,🌧️ RAIN,40 Days Flood 🌧️,🕊️ DOVE,Dry Land Messenger 🕊️

@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Zoo Safari Counter,How many brave lions are resting under the tree?,pg_mth_m22_q1_img.webp,pg_mth_m22_q1_prompt.mp3,1,🦁🦁🦁 3 Lions,🦁🦁 2 Lions,🦁🦁🦁🦁 4 Lions,🦁 1 Lion,,,,,,,,,,
+multiple_choice,Zoo Safari Counter,Count the tall giraffes eating green leaves!,pg_mth_m22_q2_img.webp,pg_mth_m22_q2_prompt.mp3,1,🦒🦒 2 Giraffes,🦒 1 Giraffe,🦒🦒🦒 3 Giraffes,🦒🦒🦒🦒 4 Giraffes,,,,,,,,,,
+multiple_choice,Zoo Safari Counter,How many happy elephants are splashing water?,pg_mth_m22_q3_img.webp,pg_mth_m22_q3_prompt.mp3,1,🐘🐘🐘🐘 4 Elephants,🐘🐘🐘 3 Elephants,🐘🐘 2 Elephants,🐘 1 Elephant,,,,,,,,,,
+sorting,Zoo Safari Counter,Sort the safari animal counts!,pg_mth_m22_q4_img.webp,pg_mth_m22_q4_prompt.mp3,1,,,,,,,,🦁 3 Lions,Count 3 🔢,🦒 2 Giraffes,Count 2 🔢,🐘 4 Elephants,Count 4 🔢
+sorting,Zoo Safari Counter,Sort tall animals and big animals!,pg_mth_m22_q5_img.webp,pg_mth_m22_q5_prompt.mp3,1,,,,,,,,🦒 Tall Giraffe,Tall Animals 🦒,🐘 Heavy Elephant,Big Animals 🐘,🦒 Long-neck Giraffe,Tall Animals 🦒
+sorting,Zoo Safari Counter,Sort safari animals and farm animals!,pg_mth_m22_q6_img.webp,pg_mth_m22_q6_prompt.mp3,1,,,,,,,,🦁 Lion,Safari Animals 🌍,🐮 Cow,Farm Animals 🚜,🐘 Elephant,Safari Animals 🌍

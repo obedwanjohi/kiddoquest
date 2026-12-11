@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Birthday Party Candle Counter,How many lit candles are glowing on the birthday cake?,pg_mth_m25_q1_img.webp,pg_mth_m25_q1_prompt.mp3,1,🕯️🕯️🕯️ 3 Candles,🕯️🕯️ 2 Candles,🕯️🕯️🕯️🕯️ 4 Candles,🕯️ 1 Candle,,,,,,,,,,
+multiple_choice,Birthday Party Candle Counter,Count the colorful party balloons tied to the chair!,pg_mth_m25_q2_img.webp,pg_mth_m25_q2_prompt.mp3,1,🎈🎈🎈🎈🎈 5 Balloons,🎈🎈🎈🎈 4 Balloons,🎈🎈🎈 3 Balloons,🎈🎈 2 Balloons,,,,,,,,,,
+multiple_choice,Birthday Party Candle Counter,How many wrapped gift boxes are on the table?,pg_mth_m25_q3_img.webp,pg_mth_m25_q3_prompt.mp3,1,🎁🎁🎁 3 Gifts,🎁🎁 2 Gifts,🎁🎁🎁🎁 4 Gifts,🎁 1 Gift,,,,,,,,,,
+sorting,Birthday Party Candle Counter,Sort the party item counts!,pg_mth_m25_q4_img.webp,pg_mth_m25_q4_prompt.mp3,1,,,,,,,,🕯️ 3 Candles,Count 3 🔢,🎈 5 Balloons,Count 5 🔢,🎁 3 Gifts,Count 3 🔢
+sorting,Birthday Party Candle Counter,Sort party decorations and party gifts!,pg_mth_m25_q5_img.webp,pg_mth_m25_q5_prompt.mp3,1,,,,,,,,🎈 Party Balloons,Decorations 🎈,🎁 Gift Box,Party Gifts 🎁,🎂 Birthday Cake,Party Food 🎂
+sorting,Birthday Party Candle Counter,Sort party hats and party blowers!,pg_mth_m25_q6_img.webp,pg_mth_m25_q6_prompt.mp3,1,,,,,,,,🥳 Party Hat,Wearable 🥳,🎁 Wrapped Present,Gifts 🎁,🥳 Cone Hat,Wearable 🥳

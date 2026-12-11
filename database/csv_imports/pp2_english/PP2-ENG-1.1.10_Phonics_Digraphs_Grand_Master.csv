@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Phonics Digraphs Grand Master,Tap the GOLDEN PHONICS TROPHY for mastering Digraphs & Blends!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,Phonics Digraphs Grand Master,Say out loud: I CAN READ CVC WORDS AND DIGRAPHS!,phon_speak.webp,audio_q2.mp3,1,I Can Read Cvc Words and Digraphs,,,,,,I Can Read Cvc Words and Digraphs,,,,,,
-matching,Phonics Digraphs Grand Master,Match phonics summary!,,,1,,,,,,SH,Ship 🚢,CH,Chip 🥔,TH,Thumb 👍,,
+multiple_choice,Phonics Digraphs Grand Master,Which 2 letters make the SH digraph sound as in SH-I-P?,p2_eng_m10_q1_img.webp,p2_eng_m10_q1_prompt.mp3,1,SH,CH,TH,WH,,,,,,,,,
+multiple_choice,Phonics Digraphs Grand Master,Which 2 letters make the CH digraph sound as in C-H-I-P?,p2_eng_m10_q2_img.webp,p2_eng_m10_q2_prompt.mp3,2,SH,CH,TH,PH,,,,,,,,,
+multiple_choice,Phonics Digraphs Grand Master,Which 2 letters make the TH digraph sound as in T-H-I-N?,p2_eng_m10_q3_img.webp,p2_eng_m10_q3_prompt.mp3,3,SH,CH,TH,CK,,,,,,,,,
+sorting,Phonics Digraphs Grand Master,Sort digraph pairs to their key master words!,p2_eng_m10_q4_img.webp,p2_eng_m10_q4_prompt.mp3,1,,,,,,,,🚢 SH Digraph,Ship 🚢,🍟 CH Digraph,Chip 🍟,✏️ TH Digraph,Thin ✏️
+sorting,Phonics Digraphs Grand Master,Match pictures to correct digraph team!,p2_eng_m10_q5_img.webp,p2_eng_m10_q5_prompt.mp3,1,,,,,,,,🐟 Fish,SH Team 🐟,🪑 Bench,CH Team 🪑,🛣️ Path,TH Team 🛣️
+sorting,Phonics Digraphs Grand Master,Sort phonics digraphs in alphabetical order!,p2_eng_m10_q6_img.webp,p2_eng_m10_q6_prompt.mp3,1,,,,,,,,🍟 CH Digraph,First (CH) 🍟,🚢 SH Digraph,Second (SH) 🚢,✏️ TH Digraph,Third (TH) ✏️

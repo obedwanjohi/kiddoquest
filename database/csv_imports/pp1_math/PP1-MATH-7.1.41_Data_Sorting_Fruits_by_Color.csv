@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Data Sorting Fruits by Color,Which bucket holds all the RED fruits?,sort_q1.webp,audio_q1.mp3,1,🪣,BUCKET,BUCKET,,,1,,,,,,,
-speak_repeat,Data Sorting Fruits by Color,Say out loud clearly: SORTING BY COLOR!,sort_speak.webp,audio_q2.mp3,1,Sorting By Color,,,,,,Sorting By Color,,,,,,
-matching,Data Sorting Fruits by Color,Match fruit colors!,,,1,,,,,,ops,Red Apple 🍎,BUCKET,🍌,BUCKET,🍇,BUCKET,
+multiple_choice,Data Sorting Fruits by Color,Look at the fruits: Apples and Strawberries are both RED. Which color group do they belong to?,p1_mth_m41_q1_img.webp,p1_mth_m41_q1_prompt.mp3,1,Red Group,Yellow Group,Green Group,Blue Group,,,,,,,,,,
+multiple_choice,Data Sorting Fruits by Color,Look at Bananas and Lemons. Which color group do they belong to?,p1_mth_m41_q2_img.webp,p1_mth_m41_q2_prompt.mp3,2,Red Group,Yellow Group,Green Group,Blue Group,,,,,,,,,,
+multiple_choice,Data Sorting Fruits by Color,Look at Green Apples and Pears. Which color group do they belong to?,p1_mth_m41_q3_img.webp,p1_mth_m41_q3_prompt.mp3,3,Red Group,Yellow Group,Green Group,Blue Group,,,,,,,,,,
+sorting,Data Sorting Fruits by Color,Sort fruits by color categories!,p1_mth_m41_q4_img.webp,p1_mth_m41_q4_prompt.mp3,1,,,,,,,,🍎 Red Apple,Red Category 🔴,🍌 Yellow Banana,Yellow Category 🟡,🍏 Green Pear,Green Category 🟢
+sorting,Data Sorting Fruits by Color,Sort fruit sorting trays!,p1_mth_m41_q5_img.webp,p1_mth_m41_q5_prompt.mp3,1,,,,,,,,🍓 Strawberry & Apple,Red Tray 🔴,🍋 Lemon & Ripe Banana,Yellow Tray 🟡,🥑 Avocado & Green Apple,Green Tray 🟢
+sorting,Data Sorting Fruits by Color,Sort data group names!,p1_mth_m41_q6_img.webp,p1_mth_m41_q6_prompt.mp3,1,,,,,,,,🔴 Red Group,Color Sorting 🎨,🟡 Yellow Group,Color Sorting 🎨,🟢 Green Group,Color Sorting 🎨

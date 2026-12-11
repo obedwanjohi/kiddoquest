@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,SH Digraph Shop Ship Fish,Which letters make the /sh/ sound as in SHIP?,ship.webp,audio_q1.mp3,1,SH 🚢,CH 🪵,TH 🧵,,,1,,,,,,,
-speak_repeat,SH Digraph Shop Ship Fish,Say out loud clearly: SH SAYS SHHH AS IN SHIP!,ship_speak.webp,audio_q2.mp3,1,Sh Says Shhh As In Ship,,,,,,Sh Says Shhh As In Ship,,,,,,
-matching,SH Digraph Shop Ship Fish,Match SH words!,,,1,,,,,,SHIP,🚢,SHOP,🛍️,FISH,🐟,,
+multiple_choice,SH Digraph Shop Ship Fish,Which word starts with the SH digraph sound: S - H - O - P?,p2_eng_m6_q1_img.webp,p2_eng_m6_q1_prompt.mp3,1,Shop,Chip,Thin,Stop,,,,,,,,,
+multiple_choice,SH Digraph Shop Ship Fish,Which word matches a large ocean vessel: S - H - I - P?,p2_eng_m6_q2_img.webp,p2_eng_m6_q2_prompt.mp3,2,Shop,Ship,Fish,Wish,,,,,,,,,
+multiple_choice,SH Digraph Shop Ship Fish,Which word ends with the SH digraph sound: F - I - S - H?,p2_eng_m6_q3_img.webp,p2_eng_m6_q3_prompt.mp3,3,Ship,Shop,Fish,Dish,,,,,,,,,
+sorting,SH Digraph Shop Ship Fish,Sort the letters to spell SHIP!,p2_eng_m6_q4_img.webp,p2_eng_m6_q4_prompt.mp3,1,,,,,,,,🔤 SH,Digraph Start 🔤,🔤 I,Middle Vowel 🔤,🔤 P,Ending Consonant 🔤
+sorting,SH Digraph Shop Ship Fish,Match SH words to where the SH sound is located!,p2_eng_m6_q5_img.webp,p2_eng_m6_q5_prompt.mp3,1,,,,,,,,🛍️ Shop,Beginning SH Sound 🛍️,🚢 Ship,Beginning SH Sound 🚢,🐟 Fish,Ending SH Sound 🐟
+sorting,SH Digraph Shop Ship Fish,Sort SH digraph words alphabetically!,p2_eng_m6_q6_img.webp,p2_eng_m6_q6_prompt.mp3,1,,,,,,,,🐟 Fish,First (F) 🐟,🚢 Ship,Second (SH-I) 🚢,🛍️ Shop,Third (SH-O) 🛍️

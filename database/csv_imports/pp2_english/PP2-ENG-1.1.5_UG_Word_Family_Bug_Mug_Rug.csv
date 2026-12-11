@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,UG Word Family Bug Mug Rug,Blend the sounds: /b/ /u/ /g/. What word is it?,bug.webp,audio_q1.mp3,1,BUG 🐛,MUG ☕,RUG 🪵,,,1,,,,,,,
-speak_repeat,UG Word Family Bug Mug Rug,Say out loud clearly: /b/ /u/ /g/ BUG!,bug_speak.webp,audio_q2.mp3,1,Bug,,,,,,Bug,,,,,,
-matching,UG Word Family Bug Mug Rug,Match UG words!,,,1,,,,,,BUG,🐛,MUG,☕,RUG,🪵,,
+multiple_choice,UG Word Family Bug Mug Rug,Which word matches a tiny crawling insect: B - U - G?,p2_eng_m5_q1_img.webp,p2_eng_m5_q1_prompt.mp3,1,Bug,Mug,Rug,Hug,,,,,,,,,
+multiple_choice,UG Word Family Bug Mug Rug,Which word matches a cup for warm milk: M - U - G?,p2_eng_m5_q2_img.webp,p2_eng_m5_q2_prompt.mp3,2,Bug,Mug,Rug,Jug,,,,,,,,,
+multiple_choice,UG Word Family Bug Mug Rug,Which word matches a warm carpet mat: R - U - G?,p2_eng_m5_q3_img.webp,p2_eng_m5_q3_prompt.mp3,3,Bug,Mug,Rug,Hug,,,,,,,,,
+sorting,UG Word Family Bug Mug Rug,Sort the letters to spell RUG!,p2_eng_m5_q4_img.webp,p2_eng_m5_q4_prompt.mp3,1,,,,,,,,🔤 R,First Letter 🔤,🔤 U,Middle Letter 🔤,🔤 G,Last Letter 🔤
+sorting,UG Word Family Bug Mug Rug,Match -UG family words to picture clues!,p2_eng_m5_q5_img.webp,p2_eng_m5_q5_prompt.mp3,1,,,,,,,,🐞 Bug,Crawling Beetle 🐞,☕ Mug,Hot Cocoa Cup ☕,🧺 Rug,Cozy Carpet 🧺
+sorting,UG Word Family Bug Mug Rug,Sort -UG family words by initial letter!,p2_eng_m5_q6_img.webp,p2_eng_m5_q6_prompt.mp3,1,,,,,,,,🐞 Bug,Starts with B 🐞,☕ Mug,Starts with M ☕,🧺 Rug,Starts with R 🧺

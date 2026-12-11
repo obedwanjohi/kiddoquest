@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Moses and the Ten Commandments,Where did God give Moses the 10 Commandments on stone tablets?,moses_q1.webp,audio_q1.mp3,1,⛰️,River Nile,Desert,,,1,,,,,,,
-speak_repeat,Moses and the Ten Commandments,Say out loud: OBEY GODS COMMANDMENTS!,ten_speak.webp,audio_q2.mp3,1,Obey Gods Commandments,,,,,,Obey Gods Commandments,,,,,,
-matching,Moses and the Ten Commandments,Match Moses facts!,,,1,,,,,,Moses 🧔,Mount Sinai,Commandments 📜,10,🪨,Gods Writing,,
+multiple_choice,Moses and the Ten Commandments,On which mountain did God meet Moses?,p2_cre_m23_q1_img.webp,p2_cre_m23_q1_prompt.mp3,4,🌋 Mount Ararat,⛰️ Mount Elah,🏖️ A Beach Hill,🏔️ Mount Sinai,,,,,,,,,
+multiple_choice,Moses and the Ten Commandments,How many holy rules did God give?,p2_cre_m23_q2_img.webp,p2_cre_m23_q2_prompt.mp3,3,5️⃣ Five,7️⃣ Seven,🔟 Ten,2️⃣0️⃣ Twenty,,,,,,,,,
+multiple_choice,Moses and the Ten Commandments,What were the commandments written on?,p2_cre_m23_q3_img.webp,p2_cre_m23_q3_prompt.mp3,2,📜 A Paper Scroll,🪨 Two Stone Tablets,🪵 A Wooden Board,📱 A Phone,,,,,,,,,
+sorting,Moses and the Ten Commandments,Sort the Sinai story!,p2_cre_m23_q4_img.webp,p2_cre_m23_q4_prompt.mp3,1,,,,,,,,🧔 Prophet Moses,Leader 🧔,🏔️ Mount Sinai,Holy Mountain 🏔️,🪨 Stone Tablets,10 Rules 🪨
+sorting,Moses and the Ten Commandments,Sort what the rules teach!,p2_cre_m23_q5_img.webp,p2_cre_m23_q5_prompt.mp3,1,,,,,,,,💖 Love God,First Command 💖,🤝 Respect Others,Love Neighbor 🤝,🙏 Obey Rules,Holy Life 🙏
+sorting,Moses and the Ten Commandments,Sort the commandment joy!,p2_cre_m23_q6_img.webp,p2_cre_m23_q6_prompt.mp3,1,,,,,,,,✋ 10 Commandments,Holy Guide ✋,📜 Holy Rules,Love Guidelines 📜,😊 Joyful Living,Obeying God 😊

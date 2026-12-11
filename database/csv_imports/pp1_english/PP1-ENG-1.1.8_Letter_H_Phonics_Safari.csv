@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter H Phonics Safari,Which picture starts with the /h/ sound?,hat_q1.webp,audio_q1.mp3,1,🎩,Igloo 🧊,Jug 🏺,,,1,,,,,,,
-multiple_choice,Letter H Phonics Safari,Tap the uppercase letter H!,letterH.webp,audio_q2.mp3,1,H,G,I,,,1,,,,,,,
-speak_repeat,Letter H Phonics Safari,Say out loud clearly: /h/ /h/ HAT!,hat_speak.webp,audio_q3.mp3,1,/h/ /h/ Hat,,,,,,/h/ /h/ Hat,,,,,,
-matching,Letter H Phonics Safari,Match Uppercase H to Lowercase h!,,,1,,,,,,H,h,G,g,I,i,,
+multiple_choice,Letter H Phonics Safari,Which word starts with the /h/ sound like in Hat?,p1_eng_m8_q1_img.webp,p1_eng_m8_q1_prompt.mp3,2,Goat,Hat,Igloo,Jam,,,,,,,,,,
+multiple_choice,Letter H Phonics Safari,Which uppercase letter is H?,p1_eng_m8_q2_img.webp,p1_eng_m8_q2_prompt.mp3,4,E,F,G,H,,,,,,,,,,
+multiple_choice,Letter H Phonics Safari,Which river animal starts with letter H?,p1_eng_m8_q3_img.webp,p1_eng_m8_q3_prompt.mp3,2,Goat,Hippo,Lion,Monkey,,,,,,,,,,
+sorting,Letter H Phonics Safari,Sort letter H words and non-H words!,p1_eng_m8_q4_img.webp,p1_eng_m8_q4_prompt.mp3,1,,,,,,,,👒 Hat,Letter H Word 🄷,🦛 Hippo,Letter H Word 🄷,🐐 Goat,Letter G Word 🄶
+sorting,Letter H Phonics Safari,Sort uppercase H and lowercase h!,p1_eng_m8_q5_img.webp,p1_eng_m8_q5_prompt.mp3,1,,,,,,,,🄷 Capital H,Uppercase 🄷,ⓗ Small h,Lowercase ⓗ,🄶 Capital G,Letter G 🄶
+sorting,Letter H Phonics Safari,Sort H phonics items!,p1_eng_m8_q6_img.webp,p1_eng_m8_q6_prompt.mp3,1,,,,,,,,🏠 House,H Sound 🏠,🐴 Horse,H Sound 🐴,🍎 Apple,A Sound 🍎

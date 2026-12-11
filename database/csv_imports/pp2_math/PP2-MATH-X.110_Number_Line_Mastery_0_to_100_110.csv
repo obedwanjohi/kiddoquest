@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Number Line Mastery 0 to 100 110,Which number comes after 79: 77 78 79 _?,num79_q1.webp,audio_q1.mp3,1,80,78,81,,,,,,,,,,
-speak_repeat,Number Line Mastery 0 to 100 110,Say out loud: EIGHTY COMES AFTER SEVENTY-NINE!,num_speak.webp,audio_q2.mp3,1,Eighty Comes After Seventy-Nine,,,,,,Eighty Comes After Seventy-Nine,,,,,,
-matching,Number Line Mastery 0 to 100 110,Match 70s number line!,,,1,,,,,,79 ➔,80,69 ➔,70,89 ➔,90,,
+multiple_choice,Number Line Mastery 0 to 100,"On the number line, what number comes right after 69?",p2_mth_m46_q1_img.webp,p2_mth_m46_q1_prompt.mp3,1,70,68,71,60,,,,,,,,,
+multiple_choice,Number Line Mastery 0 to 100,"On the number line, what number comes right before 100?",p2_mth_m46_q2_img.webp,p2_mth_m46_q2_prompt.mp3,2,98,99,90,101,,,,,,,,,
+multiple_choice,Number Line Mastery 0 to 100,"If you jump 5 steps forward from 45 on the number line, where do you land?",p2_mth_m46_q3_img.webp,p2_mth_m46_q3_prompt.mp3,3,48,49,50,55,,,,,,,,,
+sorting,Number Line Mastery 0 to 100,Sort numbers in order on the 50-70 number line!,p2_mth_m46_q4_img.webp,p2_mth_m46_q4_prompt.mp3,1,,,,,,,,📍 50,Start 📍,📍 60,Middle 📍,📍 70,End 📍
+sorting,Number Line Mastery 0 to 100,Match the number line jump to the final landing spot!,p2_mth_m46_q5_img.webp,p2_mth_m46_q5_prompt.mp3,1,,,,,,,,🦘 30 + 10,Lands on 40 🦘,🦘 60 + 10,Lands on 70 🦘,🦘 80 + 10,Lands on 90 🦘
+sorting,Number Line Mastery 0 to 100,Sort the missing numbers on the number line sequence!,p2_mth_m46_q6_img.webp,p2_mth_m46_q6_prompt.mp3,1,,,,,,,,🔢 97,First 🔢,🔢 98,Second 🔢,🔢 99,Third 🔢

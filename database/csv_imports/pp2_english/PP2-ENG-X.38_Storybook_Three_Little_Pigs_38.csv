@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Storybook Three Little Pigs 38,What material made the pig's strong house that stood firm?,brick_q1.webp,audio_q1.mp3,1,BRICK 🧱,STRAW,WOOD,,,1,,,,,,,
-speak_repeat,Storybook Three Little Pigs 38,Say out loud: BRICK HOUSE IS SAFE AND STRONG!,brick_speak.webp,audio_q2.mp3,1,Brick House Is Safe And Strong,,,,,,Brick House Is Safe And Strong,,,,,,
-matching,Storybook Three Little Pigs 38,Match pig houses!,,,1,,,,,,Brick 🧱,Strong,Straw 🌾,Weak,Stick 🪵,Medium,,
+multiple_choice,Storybook Three Little Pigs 38,Which pig built his strong house out of bricks?,p2_eng_m38_q1_img.webp,p2_eng_m38_q1_prompt.mp3,1,3rd Pig,1st Pig,2nd Pig,Wolf,,,,,,,,,
+multiple_choice,Storybook Three Little Pigs 38,Which house was made of yellow straw?,p2_eng_m38_q2_img.webp,p2_eng_m38_q2_prompt.mp3,2,Brick House,Straw House,Stick House,Stone House,,,,,,,,,
+multiple_choice,Storybook Three Little Pigs 38,What did the wolf try to blow down?,p2_eng_m38_q3_img.webp,p2_eng_m38_q3_prompt.mp3,3,Tree,Mountain,Pigs' Houses,River,,,,,,,,,
+sorting,Storybook Three Little Pigs 38,Sort houses by their building material!,p2_eng_m38_q4_img.webp,p2_eng_m38_q4_prompt.mp3,1,,,,,,,,🌾 Straw,Light Straw 🌾,🪵 Sticks,Wooden Sticks 🪵,🧱 Bricks,Strong Red Bricks 🧱
+sorting,Storybook Three Little Pigs 38,Match characters to story quotes!,p2_eng_m38_q5_img.webp,p2_eng_m38_q5_prompt.mp3,1,,,,,,,,🐺 Wolf,"I'll huff and puff!" 🐺,🐷 3rd Pig,"My brick house is safe!" 🐷,🐷 1st Pig,"I built with straw!" 🐷
+sorting,Storybook Three Little Pigs 38,Sort story events in order!,p2_eng_m38_q6_img.webp,p2_eng_m38_q6_prompt.mp3,1,,,,,,,,🏚️ Houses Built,1st Event 🏚️,💨 Wolf Blows Straw,2nd Event 💨,🏰 Safe in Bricks,3rd Event 🏰

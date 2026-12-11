@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Grammar Nouns Naming Places,Which picture shows a PLACE where we learn?,school_q1.webp,audio_q1.mp3,1,School 🏫,Pencil ✏️,Apple 🍎,,,1,,,,,,,
-speak_repeat,Grammar Nouns Naming Places,Say out loud: SCHOOL IS A PLACE!,school_speak.webp,audio_q2.mp3,1,School Is A Place,,,,,,School Is A Place,,,,,,
-matching,Grammar Nouns Naming Places,Match place nouns!,,,1,,,,,,School 🏫,Place,Home 🏠,Place,Park 🏞️,Place,,
+multiple_choice,Grammar Nouns Naming Places,"Which word is a noun naming a place: School, Fast, Run, Yellow?",p1_eng_m38_q1_img.webp,p1_eng_m38_q1_prompt.mp3,1,School,Fast,Run,Yellow,,,,,,,,,
+multiple_choice,Grammar Nouns Naming Places,Which noun names where you live with family?,p1_eng_m38_q2_img.webp,p1_eng_m38_q2_prompt.mp3,2,Chair,House,Pencil,Shoe,,,,,,,,,,
+multiple_choice,Grammar Nouns Naming Places,Which noun names an outdoor green play area?,p1_eng_m38_q3_img.webp,p1_eng_m38_q3_prompt.mp3,1,Park,Book,Table,Pen,,,,,,,,,,
+sorting,Grammar Nouns Naming Places,Sort place nouns and non-place nouns!,p1_eng_m38_q4_img.webp,p1_eng_m38_q4_prompt.mp3,1,,,,,,,,🏫 School,Noun Naming Place 📍,🏠 House,Noun Naming Place 📍,✏️ Pencil,Noun Naming Thing ✏️
+sorting,Grammar Nouns Naming Places,Sort place categories!,p1_eng_m38_q5_img.webp,p1_eng_m38_q5_prompt.mp3,1,,,,,,,,🏫 Learning Place,School & Library 📍,🏞️ Outdoor Place,Park & Garden 📍,🏪 Shopping Place,Market & Store 📍
+sorting,Grammar Nouns Naming Places,Sort place noun locations!,p1_eng_m38_q6_img.webp,p1_eng_m38_q6_prompt.mp3,1,,,,,,,,🏥 Hospital,Place Noun 🏥,🏖️ Beach,Place Noun 🏖️,🛝 Playground,Place Noun 🛝

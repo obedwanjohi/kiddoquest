@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Story The Gingerbread Man,What song did the Gingerbread Man sing while running away?,ginger_q1.webp,audio_q1.mp3,1,🏃,Walk Slow,Stop,,,1,,,,,,,
-speak_repeat,Story The Gingerbread Man,Say out loud: YOU CANT CATCH ME IM THE GINGERBREAD MAN!,ginger_speak.webp,audio_q2.mp3,1,You Cant Catch Me Im The Gingerbread Man,,,,,,You Cant Catch Me Im The Gingerbread Man,,,,,,
-matching,Story The Gingerbread Man,Match story chase!,,,1,,,,,,Gingerbread 🍪,Ran,Fox 🦊,Tricked,River 🌊,Crossed,,
+multiple_choice,Story The Gingerbread Man,Who baked the Gingerbread Man in the oven?,p1_eng_m47_q1_img.webp,p1_eng_m47_q1_prompt.mp3,1,Old Woman,Fox,Pig,Cat,,,,,,,,,,
+multiple_choice,Story The Gingerbread Man,"What famous line does he shout: ""Run, run as fast as you can! You can't catch me, I'm the...?""",p1_eng_m47_q2_img.webp,p1_eng_m47_q2_prompt.mp3,1,Gingerbread Man,Super Boy,Fast Rabbit,Little Mouse,,,,,,,,,
+multiple_choice,Story The Gingerbread Man,Which clever animal tricked the Gingerbread Man at the river?,p1_eng_m47_q3_img.webp,p1_eng_m47_q3_prompt.mp3,2,Wolf,Fox,Bear,Dog,,,,,,,,,,
+sorting,Story The Gingerbread Man,Sort Gingerbread Man characters!,p1_eng_m47_q4_img.webp,p1_eng_m47_q4_prompt.mp3,1,,,,,,,,🍪 Gingerbread Man,Cookie Hero 🍪,👵 Old Woman,Baker 👵,🦊 Clever Fox,River Creature 🦊
+sorting,Story The Gingerbread Man,Sort story chase order!,p1_eng_m47_q5_img.webp,p1_eng_m47_q5_prompt.mp3,1,,,,,,,,👵 Old Woman & Man,First Chasers 👵,🐮 Cow & Horse,Second Chasers 🐮,🦊 Clever Fox,Final River Crossing 🦊
+sorting,Story The Gingerbread Man,Sort cookie story items!,p1_eng_m47_q6_img.webp,p1_eng_m47_q6_prompt.mp3,1,,,,,,,,🍪 Gingerbread Cookie,Baked Treat 🍪,🧺 Oven Tray,Baking Tool 🧺,🌊 River Water,Water Crossing 🌊

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Sight Words Level 3 Boost,"Which sight word completes the sentence: ""I ___ to play in the park""?",like.webp,audio_q1.mp3,1,LIKE ❤️,SEE 👀,GO 🏃,,,1,,,,,,,
-speak_repeat,Sight Words Level 3 Boost,Say out loud clearly: I LIKE TO PLAY!,like_speak.webp,audio_q2.mp3,1,I Like To Play,,,,,,I Like To Play,,,,,,
-matching,Sight Words Level 3 Boost,Match sight words!,,,1,,,,,,LIKE,❤️,SEE,👀,PLAY,🎈,,
+multiple_choice,Sight Words Level 3 Boost,Which sight word completes: "I ___ going to school"?,p2_eng_m11_q1_img.webp,p2_eng_m11_q1_prompt.mp3,1,am,is,are,was,,,,,,,,,
+multiple_choice,Sight Words Level 3 Boost,Which sight word completes: "They ___ playing soccer"?,p2_eng_m11_q2_img.webp,p2_eng_m11_q2_prompt.mp3,2,is,are,am,be,,,,,,,,,
+multiple_choice,Sight Words Level 3 Boost,Which sight word completes: "She ___ a yellow hat"?,p2_eng_m11_q3_img.webp,p2_eng_m11_q3_prompt.mp3,3,have,do,has,can,,,,,,,,,
+sorting,Sight Words Level 3 Boost,Sort sight words to complete the sentences!,p2_eng_m11_q4_img.webp,p2_eng_m11_q4_prompt.mp3,1,,,,,,,,🗣️ I,I am 🗣️,👥 They,They are 👥,👧 She,She has 👧
+sorting,Sight Words Level 3 Boost,Match sight word pairs to their sentence partners!,p2_eng_m11_q5_img.webp,p2_eng_m11_q5_prompt.mp3,1,,,,,,,,🎒 I am,going to school 🎒,⚽ They are,playing soccer ⚽,🎩 She has,yellow hat 🎩
+sorting,Sight Words Level 3 Boost,Sort sight words by length in letters!,p2_eng_m11_q6_img.webp,p2_eng_m11_q6_prompt.mp3,1,,,,,,,,🔤 AM,2 Letters 🔤,🔤 HAS,3 Letters 🔤,🔤 THEY,4 Letters 🔤

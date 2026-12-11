@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Buying and Giving Change,You buy a book for 30 KSh and pay with 50 KSh note. Change = ?,shop_q1.webp,audio_q1.mp3,1,20,10,30,,,1,,,,,,,
-speak_repeat,Measurement Buying and Giving Change,Say out loud clearly: FIFTY MINUS THIRTY IS TWENTY!,shop_speak.webp,audio_q2.mp3,1,Fifty Minus Thirty Is Twenty,,,,,,Fifty Minus Thirty Is Twenty,,,,,,
-matching,Measurement Buying and Giving Change,Match change math!,,,1,,,,,,50 - 30 KSh,20 KSh Change,100,50,20,10,,
+multiple_choice,Measurement Buying and Giving Change,"If a bread costs KSh 30 and you pay KSh 50, how much change do you get?",p2_mth_m28_q1_img.webp,p2_mth_m28_q1_prompt.mp3,2,KSh 10,KSh 20 Change,KSh 30,KSh 5,,,,,,,,,
+multiple_choice,Measurement Buying and Giving Change,"If a pencil costs KSh 10 and you give KSh 20, how much change is returned?",p2_mth_m28_q2_img.webp,p2_mth_m28_q2_prompt.mp3,1,KSh 10 Change,KSh 5,KSh 15,KSh 0,,,,,,,,,
+multiple_choice,Measurement Buying and Giving Change,Money returned after paying more than the cost is called...?,p2_mth_m28_q3_img.webp,p2_mth_m28_q3_prompt.mp3,3,Price,Cost,Change,Receipt,,,,,,,,,
+sorting,Measurement Buying and Giving Change,Sort market shopping steps!,p2_mth_m28_q4_img.webp,p2_mth_m28_q4_prompt.mp3,1,,,,,,,,1️⃣ Choose Item,Check Price 1️⃣,2️⃣ Hand Note,Pay Shopkeeper 2️⃣,3️⃣ Receive Change,Count Balance 3️⃣
+sorting,Measurement Buying and Giving Change,Sort item costs and change!,p2_mth_m28_q5_img.webp,p2_mth_m28_q5_prompt.mp3,1,,,,,,,,🍞 Bread KSh 30,KSh 20 Change From 50 🍞,✏️ Pencil KSh 10,KSh 10 Change From 20 ✏️,🍎 Apple KSh 15,KSh 5 Change From 20 🍎
+sorting,Measurement Buying and Giving Change,Sort shopping values!,p2_mth_m28_q6_img.webp,p2_mth_m28_q6_prompt.mp3,1,,,,,,,,💵 KSh 20 Note,Small Note 💵,💵 KSh 50 Note,Medium Note 💵,💵 KSh 100 Note,Large Note 💵

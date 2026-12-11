@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Egg Count 21 to 40,Which nest has 25 dinosaur eggs?,egg25.webp,audio_q1.mp3,1,25,20,30,,,25,,,,,,,
-count_objects,Dinosaur Egg Count 21 to 40,Count all 30 dinosaur eggs in the jungle nest!,nest30.webp,audio_q2.mp3,1,30,28,32,,🪺,30,,,,,,,
-matching,Dinosaur Egg Count 21 to 40,Match dino egg counts!,,,1,,,,,,25 Eggs,25,30,30,35,35,,
+multiple_choice,Dinosaur Egg Count 21 to 40,How many speckled dino eggs are in the big nest?,p2_mth_m2_q1_img.webp,p2_mth_m2_q1_prompt.mp3,4,22 Eggs,23 Eggs,24 Eggs,25 Eggs,,,,,,,,,
+multiple_choice,Dinosaur Egg Count 21 to 40,Which number comes after 24 in dino counting?,p2_mth_m2_q2_img.webp,p2_mth_m2_q2_prompt.mp3,3,23,26,25,24,,,,,,,,,
+multiple_choice,Dinosaur Egg Count 21 to 40,24 eggs plus 1 more egg makes...?,p2_mth_m2_q3_img.webp,p2_mth_m2_q3_prompt.mp3,2,23 Eggs,25 Eggs,26 Eggs,24 Eggs,,,,,,,,,
+sorting,Dinosaur Egg Count 21 to 40,Sort the dino egg counts in order!,p2_mth_m2_q4_img.webp,p2_mth_m2_q4_prompt.mp3,1,,,,,,,,🥚 23 Eggs,Small Count 🥚,🥚 24 Eggs,Medium Count 🥚,🥚 25 Eggs,Large Count 🥚
+sorting,Dinosaur Egg Count 21 to 40,Sort the dino nest numbers!,p2_mth_m2_q5_img.webp,p2_mth_m2_q5_prompt.mp3,1,,,,,,,,🥚 21 Eggs,Nest One 🥚,🥚 22 Eggs,Nest Two 🥚,🥚 25 Eggs,Nest Three 🥚
+sorting,Dinosaur Egg Count 21 to 40,Sort small to large egg groups!,p2_mth_m2_q6_img.webp,p2_mth_m2_q6_prompt.mp3,1,,,,,,,,🥚 20 Eggs,Smallest Group 🥚,🥚 23 Eggs,Middle Group 🥚,🥚 25 Eggs,Largest Group 🥚

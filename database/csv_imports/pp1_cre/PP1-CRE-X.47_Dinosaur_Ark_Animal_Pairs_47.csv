@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Ark Animal Pairs 47,Who obeyed God to build the Ark for animals?,noah_q1.webp,audio_q1.mp3,1,Noah ⛵,Peter,Paul,,,1,,,,,,,
-speak_repeat,Dinosaur Ark Animal Pairs 47,Say out loud: GOD SAVED NOAH AND ANIMALS!,noah_speak.webp,audio_q2.mp3,1,God Saved Noah and Animals,,,,,,God Saved Noah and Animals,,,,,,
-matching,Dinosaur Ark Animal Pairs 47,Match Ark animals!,,,1,,,,,,Noah ⛵,Built Ark,Pairs 🦕🦕,Two by Two,Rainbow 🌈,Promise,,
+multiple_choice,Dinosaur Ark Animal Pairs,Who obeyed God by building the ark?,p1_cre_m47_q1_img.webp,p1_cre_m47_q1_prompt.mp3,3,🦖 T-Rex,🦕 Brachiosaurus,⛵ Noah,👑 The King,,,,,,,,,
+multiple_choice,Dinosaur Ark Animal Pairs,How did the dinosaurs march into the ark?,p1_cre_m47_q2_img.webp,p1_cre_m47_q2_prompt.mp3,2,🦕 All Alone,🦕🦕 Two By Two,🏃 Racing Wildly,🙈 Hiding,,,,,,,,,
+multiple_choice,Dinosaur Ark Animal Pairs,What does the rainbow promise?,p1_cre_m47_q3_img.webp,p1_cre_m47_q3_prompt.mp3,4,🌧️ More Rain,🍕 Pizza Time,😴 Sleep Time,🌈 God's Protection Forever,,,,,,,,,
+sorting,Dinosaur Ark Animal Pairs,Sort the animal pairs!,p1_cre_m47_q4_img.webp,p1_cre_m47_q4_prompt.mp3,1,,,,,,,,🦕🦕 Dino Pair,Two By Two ⛵,🐘🐘 Elephant Pair,Two By Two ⛵,🦕 One Dino Alone,Not A Pair
+sorting,Dinosaur Ark Animal Pairs,Sort the ark signs!,p1_cre_m47_q5_img.webp,p1_cre_m47_q5_prompt.mp3,1,,,,,,,,🌈 Rainbow Covenant,God's Promise 💖,⛵ The Great Ark,God's Salvation,😠 Forgetting God,Not A Promise
+sorting,Dinosaur Ark Animal Pairs,Sort the obedience choices!,p1_cre_m47_q6_img.webp,p1_cre_m47_q6_prompt.mp3,1,,,,,,,,🔨 Noah Built The Ark,Obeyed God ✅,🚶 Dinos Marched Up,Obeyed God ✅,🏃 Running Away,Not Obeying

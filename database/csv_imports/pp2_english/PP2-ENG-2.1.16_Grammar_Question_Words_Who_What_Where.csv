@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Grammar Question Words Who What Where,Which question word asks about a PLACE?,where.webp,audio_q1.mp3,1,WHERE 📍,WHO 👤,WHAT 📦,,,1,,,,,,,
-speak_repeat,Grammar Question Words Who What Where,Say out loud clearly: WHERE IS MY BOOK!,where_speak.webp,audio_q2.mp3,1,Where Is My Book,,,,,,Where Is My Book,,,,,,
-matching,Grammar Question Words Who What Where,Match question words!,,,1,,,,,,WHO 👤,Person,WHAT 📦,Thing,WHERE 📍,Place,,
+multiple_choice,Grammar Question Words Who What Where,Which question word asks about a person: ___ is teaching the class?,p2_eng_m16_q1_img.webp,p2_eng_m16_q1_prompt.mp3,1,Who,What,Where,When,,,,,,,,,
+multiple_choice,Grammar Question Words Who What Where,Which question word asks about a thing: ___ is inside your school bag?,p2_eng_m16_q2_img.webp,p2_eng_m16_q2_prompt.mp3,2,Who,What,Where,Why,,,,,,,,,
+multiple_choice,Grammar Question Words Who What Where,Which question word asks about a place: ___ is the playground?,p2_eng_m16_q3_img.webp,p2_eng_m16_q3_prompt.mp3,3,Who,What,Where,How,,,,,,,,,
+sorting,Grammar Question Words Who What Where,Sort question words to what they ask about!,p2_eng_m16_q4_img.webp,p2_eng_m16_q4_prompt.mp3,1,,,,,,,,👤 WHO,Asks about a Person 👤,📦 WHAT,Asks about an Object/Thing 📦,🗺️ WHERE,Asks about a Place/Location 🗺️
+sorting,Grammar Question Words Who What Where,Match question word clues to correct pictures!,p2_eng_m16_q5_img.webp,p2_eng_m16_q5_prompt.mp3,1,,,,,,,,👩 Teacher,WHO 👩,🎒 Backpack,WHAT 🎒,🏫 School Building,WHERE 🏫
+sorting,Grammar Question Words Who What Where,Sort question words in alphabetical order!,p2_eng_m16_q6_img.webp,p2_eng_m16_q6_prompt.mp3,1,,,,,,,,📦 WHAT,1st (What) 📦,🗺️ WHERE,2nd (Where) 🗺️,👤 WHO,3rd (Who) 👤

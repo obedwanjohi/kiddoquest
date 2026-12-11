@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Family Members,Touch Mommy Lion in the family picture!,family_mommy.webp,audio_q1.mp3,1,Mommy,Daddy,Baby,,,1,,,,,,,
-multiple_choice,Family Members,Touch Daddy Lion standing tall!,family_daddy.webp,audio_q2.mp3,1,Daddy,Mommy,Sister,,,1,,,,,,,
-multiple_choice,Family Members,Touch cute Baby Cub sleeping!,family_baby.webp,audio_q3.mp3,1,Baby,Daddy,Brother,,,1,,,,,,,
-speak_repeat,Family Members,Say out loud clearly: I LOVE MY FAMILY!,speak_love_family.webp,audio_q4.mp3,1,I Love My Family,,,,,,I Love My Family,,,,,,
-speak_repeat,Family Members,Say out loud: MOMMY AND DADDY!,speak_mommy_daddy.webp,audio_q5.mp3,1,Mommy and Daddy,,,,,,Mommy and Daddy,,,,,,
-matching,Family Members,Match family members!,,,1,,,,,,,,Mommy,Mommy,Daddy,Daddy,Baby,Baby
-matching,Family Members,Match family terms!,,,1,,,,,,,,Brother,Brother,Sister,Sister,Family,Family
+multiple_choice,Family Members — Mommy & Daddy,Who is the mommy?,pg_eng_m39_q1_img.webp,pg_eng_m39_q1_prompt.mp3,1,👩 Mommy,👨 Daddy,👦 Brother,👧 Sister,,,,,,,,,,
+multiple_choice,Family Members — Mommy & Daddy,Who is the daddy?,pg_eng_m39_q2_img.webp,pg_eng_m39_q2_prompt.mp3,3,👧 Sister,👩 Mommy,👨 Daddy,👦 Brother,,,,,,,,,,
+multiple_choice,Family Members — Mommy & Daddy,Who loves and cares for us every day?,pg_eng_m39_q3_img.webp,pg_eng_m39_q3_prompt.mp3,2,📺 TV,👨‍👩‍👧 Our Family,🚗 Car,🧱 Bricks,,,,,,,,,,
+sorting,Family Members — Mommy & Daddy,Sort who is in our family!,pg_eng_m39_q4_img.webp,pg_eng_m39_q4_prompt.mp3,1,,,,,,,,👩 Mommy,My Family 💖,👨 Daddy,My Family 💖,🐘 Elephant,Not My Family
+sorting,Family Members — Mommy & Daddy,Sort the family love actions!,pg_eng_m39_q5_img.webp,pg_eng_m39_q5_prompt.mp3,1,,,,,,,,🤗 Big Hug,Family Love 💖,🧹 Help At Home,Family Love 💖,😠 Shouting,Not Kind 😠
+sorting,Family Members — Mommy & Daddy,Sort the family members!,pg_eng_m39_q6_img.webp,pg_eng_m39_q6_prompt.mp3,1,,,,,,,,👦 Brother,My Family 💖,👧 Sister,My Family 💖,🤖 Robot,Not My Family

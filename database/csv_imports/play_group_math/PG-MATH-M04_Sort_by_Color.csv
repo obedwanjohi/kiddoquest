@@ -1,0 +1,5 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Sort by Color,Where does the RED apple go?,pgm2_q1_m4.webp,pgm2_q1_m4.mp3,2,The blue bin,The red bin,The floor,,,,,,,,,,
+multiple_choice,Sort by Color,Where does the BLUE cup go?,pgm2_q2_m4.webp,pgm2_q2_m4.mp3,1,The blue bin,The red bin,The bag,,,,,,,,,,
+sorting,Sort by Color,Sort into the bins!,pgm2_q3_m4.webp,pgm2_q3_m4.mp3,1,,,,,,,,obj_red_apple.webp,obj_red_bin.webp,obj_blue_cup.webp,obj_blue_bin.webp,obj_red_ball.webp,obj_red_bin.webp
+sorting,Sort by Color,Sort the colors!,pgm2_q4_m4.webp,pgm2_q4_m4.mp3,1,,,,,,,,obj_blue_car.webp,obj_blue_bin.webp,obj_red_rose.webp,obj_red_bin.webp,obj_blue_cap.webp,obj_blue_bin.webp

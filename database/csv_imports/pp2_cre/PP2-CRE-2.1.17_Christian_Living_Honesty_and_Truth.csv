@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Christian Living Honesty and Truth,What pleases God when we make a mistake?,truth_q1.webp,audio_q1.mp3,1,🗣️,Tell a lie,Hide away,,,1,,,,,,,
-speak_repeat,Christian Living Honesty and Truth,Say out loud clearly: ALWAYS TELL THE TRUTH!,truth_speak.webp,audio_q2.mp3,1,Always Tell The Truth,,,,,,Always Tell The Truth,,,,,,
-matching,Christian Living Honesty and Truth,Match honesty!,,,1,,,,,,Truth 🗣️,Pleases God,Honesty 💖,Clean Heart,Trust 🤝,Friendship,,
+multiple_choice,Christian Living Honesty and Truth,What should we do after an accidental spill?,p2_cre_m17_q1_img.webp,p2_cre_m17_q1_prompt.mp3,3,🙊 Hide It,🏃 Run Away,🗣️ Tell The Truth,🤥 Blame Someone Else,,,,,,,,,
+multiple_choice,Christian Living Honesty and Truth,What does telling the truth bring?,p2_cre_m17_q2_img.webp,p2_cre_m17_q2_prompt.mp3,2,😟 Trouble,🕊️ Peace And A Clean Heart,😠 Anger,😴 Sleepiness,,,,,,,,,
+multiple_choice,Christian Living Honesty and Truth,Who loves truthfulness?,p2_cre_m17_q3_img.webp,p2_cre_m17_q3_prompt.mp3,1,🙏 God,🤖 Robots,🦁 Lions,🚗 Cars,,,,,,,,,
+sorting,Christian Living Honesty and Truth,Sort the honest choices!,p2_cre_m17_q4_img.webp,p2_cre_m17_q4_prompt.mp3,1,,,,,,,,🗣️ Speak Truth,Honesty Choice 🗣️,🙋 Admit Mistake,Honesty Choice 🙋,🤍 Clean Heart,Honesty Choice 🤍
+sorting,Christian Living Honesty and Truth,Sort the honest heart traits!,p2_cre_m17_q5_img.webp,p2_cre_m17_q5_prompt.mp3,1,,,,,,,,🕊️ Peaceful Spirit,Honest Heart 🕊️,🤍 Pure Intentions,Honest Heart 🤍,😊 God's Smile,Honest Heart 😊
+sorting,Christian Living Honesty and Truth,Sort the brave honesty steps!,p2_cre_m17_q6_img.webp,p2_cre_m17_q6_prompt.mp3,1,,,,,,,,🙋 Say What Happened,Brave Truth 🙋,🙌 Own The Truth,Brave Truth 🙌,🕊️ Clean Conscience,Brave Truth 🕊️

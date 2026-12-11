@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Sharing With Others,What makes God happy when we have snacks or toys?,share_q1.webp,audio_q1.mp3,1,🧸,Keeping all for self,Hiding toys,,,1,,,,,,,
-speak_repeat,Sharing With Others,Say out loud clearly: SHARING IS CARING!,share_speak.webp,audio_q2.mp3,1,Sharing Is Caring,,,,,,Sharing Is Caring,,,,,,
-matching,Sharing With Others,Match Christian sharing!,,,1,,,,,,Snacks 🍎,Share,Toys 🧸,Play Together,Heart 💖,Generous,,
+multiple_choice,Sharing With Others,What do kind friends do with their snacks?,p2_cre_m30_q1_img.webp,p2_cre_m30_q1_prompt.mp3,3,😠 Eat Them All Alone,🙈 Hide Them Away,🍎 Share Them With Friends,🗑️ Throw Them Away,,,,,,,,,
+multiple_choice,Sharing With Others,How does sharing make our friends feel?,p2_cre_m30_q2_img.webp,p2_cre_m30_q2_prompt.mp3,1,💖 Happy And Cared For,😢 Left Out,😠 Grumpy,😴 Sleepy,,,,,,,,,
+multiple_choice,Sharing With Others,What does sharing show to everyone?,p2_cre_m30_q3_img.webp,p2_cre_m30_q3_prompt.mp3,2,❌ Nothing At All,✨ God's Love In Action,🌙 The Night Sky,🎲 A Lucky Guess,,,,,,,,,
+sorting,Sharing With Others,Sort the sharing choices!,p2_cre_m30_q4_img.webp,p2_cre_m30_q4_prompt.mp3,1,,,,,,,,🍎 Share Apple,Kind Sharing 🍎,🧸 Share Toy,Kind Sharing 🧸,🤝 Taking Turns,Kind Sharing 🤝
+sorting,Sharing With Others,Sort the generous heart choices!,p2_cre_m30_q5_img.webp,p2_cre_m30_q5_prompt.mp3,1,,,,,,,,🍞 Share Bread,Generous Heart 🍞,👋 Offer Crayons,Generous Heart 👋,💖 Willing Give,Generous Heart 💖
+sorting,Sharing With Others,Sort what makes God smile!,p2_cre_m30_q6_img.webp,p2_cre_m30_q6_prompt.mp3,1,,,,,,,,🧸 Share Toy Blocks,God Smiles 🧸,🍎 Offer Fresh Fruit,God Smiles 🍎,🤗 Welcoming Friend,God Smiles 🤗

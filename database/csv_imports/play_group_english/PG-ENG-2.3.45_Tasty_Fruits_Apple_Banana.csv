@@ -1,9 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Tasty Fruits,Touch the crunchy red apple!,fruit_apple.webp,audio_q1.mp3,1,Apple,Banana,Orange,,,1,,,,,,,
-multiple_choice,Tasty Fruits,Touch the sweet yellow banana!,fruit_banana.webp,audio_q2.mp3,1,Banana,Apple,Carrot,,,1,,,,,,,
-multiple_choice,Tasty Fruits,Touch the juicy orange fruit!,fruit_orange.webp,audio_q3.mp3,1,Orange,Banana,Apple,,,1,,,,,,,
-multiple_choice,Tasty Fruits,Which picture shows a bowl of tasty fruits?,fruit_basket.webp,audio_q4.mp3,1,Fruit Basket,Toy Box,School Bag,,,1,,,,,,,
-speak_repeat,Tasty Fruits,Say out loud clearly: TASTY FRUITS!,speak_tasty_fruits.webp,audio_q5.mp3,1,Tasty Fruits,,,,,,Tasty Fruits,,,,,,
-speak_repeat,Tasty Fruits,Say out loud: RED APPLE YELLOW BANANA!,speak_apple_banana.webp,audio_q6.mp3,1,Red Apple Yellow Banana,,,,,,Red Apple Yellow Banana,,,,,,
-matching,Tasty Fruits,Match fruits to colors!,,,1,,,,,,,,Apple,Red,Banana,Yellow,Orange,Orange
-matching,Tasty Fruits,Match fruits to names!,,,1,,,,,,,,Apple,Apple,Banana,Banana,Orange,Orange
+multiple_choice,Tasty Fruits — Apple Banana & Orange,Which fruit is red?,pg_eng_m45_q1_img.webp,pg_eng_m45_q1_prompt.mp3,1,🍎 Red Apple,🍌 Banana,🍇 Grapes,🍐 Pear,,,,,,,,,,
+multiple_choice,Tasty Fruits — Apple Banana & Orange,Which fruit is yellow and curved?,pg_eng_m45_q2_img.webp,pg_eng_m45_q2_prompt.mp3,3,🍎 Apple,🍊 Orange,🍌 Banana,🍓 Strawberry,,,,,,,,,,
+multiple_choice,Tasty Fruits — Apple Banana & Orange,Which fruit is round and orange?,pg_eng_m45_q3_img.webp,pg_eng_m45_q3_prompt.mp3,2,🍌 Banana,🍊 Orange,🍎 Apple,🍉 Melon,,,,,,,,,,
+sorting,Tasty Fruits — Apple Banana & Orange,Sort the fruits and vegetables!,pg_eng_m45_q4_img.webp,pg_eng_m45_q4_prompt.mp3,1,,,,,,,,🍎 Apple,Fruits 🍎,🥕 Carrot,Vegetables 🥕,🍌 Banana,Fruits 🍎
+sorting,Tasty Fruits — Apple Banana & Orange,Sort the fruit colors!,pg_eng_m45_q5_img.webp,pg_eng_m45_q5_prompt.mp3,1,,,,,,,,🍎 Apple,Red Fruits ❤️,🍓 Strawberry,Red Fruits ❤️,🍌 Banana,Yellow Fruits 💛
+sorting,Tasty Fruits — Apple Banana & Orange,Sort the healthy fruits!,pg_eng_m45_q6_img.webp,pg_eng_m45_q6_prompt.mp3,1,,,,,,,,🍎 Yummy Apple,Healthy Fruits 💪,🍌 Banana,Healthy Fruits 💪,🍬 Candy,Not A Fruit 😢

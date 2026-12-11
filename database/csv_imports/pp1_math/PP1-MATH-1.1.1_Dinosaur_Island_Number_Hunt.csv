@@ -1,21 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Island Number Hunt,Tap the number 0 on the empty dino nest!,nest0.webp,audio_q1.mp3,1,0,3,5,,,1,,,,,,,
-multiple_choice,Dinosaur Island Number Hunt,Which dinosaur egg has the number 4?,egg4.webp,audio_q2.mp3,1,4,1,2,,,4,,,,,,,
-multiple_choice,Dinosaur Island Number Hunt,Tap the number 5 on the T-Rex footprint!,print5.webp,audio_q3.mp3,1,5,3,0,,,5,,,,,,,
-multiple_choice,Dinosaur Island Number Hunt,Find the number 3 on the Pterodactyl wing!,wing3.webp,audio_q4.mp3,1,3,4,1,,,3,,,,,,,
-multiple_choice,Dinosaur Island Number Hunt,Tap the number 2 on the jungle rock!,rock2.webp,audio_q5.mp3,1,2,5,0,,,2,,,,,,,
-multiple_choice,Dinosaur Island Number Hunt,Which dino shield shows number 1?,shield1.webp,audio_q6.mp3,1,1,4,3,,,1,,,,,,,
-multiple_choice,Dinosaur Island Number Hunt,Tap the number 0! Zero means empty nest!,zero0.webp,audio_q7.mp3,1,0,2,5,,,0,,,,,,,
-multiple_choice,Dinosaur Island Number Hunt,Tap the number 5 for victory!,victory5.webp,audio_q8.mp3,1,5,4,1,,,5,,,,,,,
-count_objects,Dinosaur Island Number Hunt,How many baby dinosaurs hatched from eggs?,hatch.webp,audio_q9.mp3,1,4,3,5,,🦕,4,,,,,,,
-count_objects,Dinosaur Island Number Hunt,How many dino eggs are in the nest?,nest.webp,audio_q10.mp3,1,5,4,2,,🪺,5,,,,,,,
-count_objects,Dinosaur Island Number Hunt,Count the green Stegosaurus dinosaurs!,stego.webp,audio_q11.mp3,1,3,2,4,,🦖,3,,,,,,,
-count_objects,Dinosaur Island Number Hunt,How many flying Pterodactyls are in the sky?,ptero.webp,audio_q12.mp3,1,2,1,3,,🦅,2,,,,,,,
-count_objects,Dinosaur Island Number Hunt,How many dino footprints are on the ground?,prints.webp,audio_q13.mp3,1,5,4,3,,🐾,5,,,,,,,
-count_objects,Dinosaur Island Number Hunt,Count the big palm trees!,trees.webp,audio_q14.mp3,1,4,3,5,,🌴,4,,,,,,,
-matching,Dinosaur Island Number Hunt,Match baby dinosaurs to number cards 0-5!,,,1,,,,,,ops,3 Baby Dinos 🦕,3,4,4,5,5,
-matching,Dinosaur Island Number Hunt,Match number 0 to empty nest!,,,1,,,,,,ops,0,🪹,1,1,2,2,
-matching,Dinosaur Island Number Hunt,Match dinosaurs to number flags!,,,1,,,,,,ops,4 T-Rexes,4,5,5,3,3,
-matching,Dinosaur Island Number Hunt,Match number symbols to color stars!,,,1,,,,,,ops,4,4,5,5,2,2,
-matching,Dinosaur Island Number Hunt,Match dino traits!,,,1,,,,,,ops,T-Rex,Big,Raptor,Fast,Pterodactyl,Fly,
-matching,Dinosaur Island Number Hunt,Match numbers 0-5!,,,1,,,,,,ops,4,Four,5,Five,0,Zero,
+multiple_choice,Dinosaur Island Number Hunt,Count the baby dinosaurs in a row! How many baby dinos?,p1_mth_m1_q1_img.webp,p1_mth_m1_q1_prompt.mp3,3,1,2,3,4,,,,,,,,,,
+multiple_choice,Dinosaur Island Number Hunt,Count the speckled eggs hatching! How many eggs?,p1_mth_m1_q2_img.webp,p1_mth_m1_q2_prompt.mp3,4,2,3,4,5,,,,,,,,,,
+multiple_choice,Dinosaur Island Number Hunt,How many eggs are in the EMPTY nest?,p1_mth_m1_q3_img.webp,p1_mth_m1_q3_prompt.mp3,1,0,1,2,3,,,,,,,,,,
+sorting,Dinosaur Island Number Hunt,Sort the dino counts on the island!,p1_mth_m1_q4_img.webp,p1_mth_m1_q4_prompt.mp3,1,,,,,,,,🦕 3 Dinos,Count 3 🔢,🥚 5 Eggs,Count 5 🔢,🪹 0 In Empty Nest,Count 0 🔢
+sorting,Dinosaur Island Number Hunt,Sort empty nests and full nests!,p1_mth_m1_q5_img.webp,p1_mth_m1_q5_prompt.mp3,1,,,,,,,,🪹 Empty Nest,Zero Eggs 0️⃣,🪺 Nest With 5 Eggs,Has Eggs 🥚,🪹 Empty Tree Hole,Zero Eggs 0️⃣
+sorting,Dinosaur Island Number Hunt,Sort small dino numbers and big numbers!,p1_mth_m1_q6_img.webp,p1_mth_m1_q6_prompt.mp3,1,,,,,,,,1️⃣ Number 1,Small Numbers 🔢,5️⃣ Number 5,Big Numbers 🔢,2️⃣ Number 2,Small Numbers 🔢

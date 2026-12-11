@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Singing Praise Songs,How do we express joy and praise to God Almighty?,sing_q1.webp,audio_q1.mp3,1,🎶,Shouting angrily,Crying,,,1,,,,,,,
-speak_repeat,Singing Praise Songs,Say out loud clearly: PRAISE THE LORD WITH JOY!,praise_speak.webp,audio_q2.mp3,1,Praise The Lord With Joy,,,,,,Praise The Lord With Joy,,,,,,
-matching,Singing Praise Songs,Match worship praise!,,,1,,,,,,Voice 🎤,Sing Praise,Hands 👏,Clap Joyfully,Heart 💖,Full of Praise,,
+multiple_choice,Singing Praise Songs,How do we use our voice to praise God?,p2_cre_m28_q1_img.webp,p2_cre_m28_q1_prompt.mp3,2,😠 Shout Angry Words,🎤 Sing Joyful Praise Songs,🤫 Stay Silent,😭 Cry Loudly,,,,,,,,,
+multiple_choice,Singing Praise Songs,What can our hands do while we sing praise?,p2_cre_m28_q2_img.webp,p2_cre_m28_q2_prompt.mp3,3,✊ Hide In Pockets,🚫 Crossed Tight,👏 Clap With Joy,💤 Sleep Peacefully,,,,,,,,,
+multiple_choice,Singing Praise Songs,What fills our hearts when we sing to God?,p2_cre_m28_q3_img.webp,p2_cre_m28_q3_prompt.mp3,1,💖 Happiness And Joy,😢 Sadness,😠 Anger,😴 Sleepiness,,,,,,,,,
+sorting,Singing Praise Songs,Sort the ways we praise the Lord!,p2_cre_m28_q4_img.webp,p2_cre_m28_q4_prompt.mp3,1,,,,,,,,🎤 Joyful Voice,Sing Praise 🎤,👏 Happy Hands,Clap Joyfully 👏,💃 Dancing Feet,Dance Praise 💃
+sorting,Singing Praise Songs,Sort the praise action to its meaning!,p2_cre_m28_q5_img.webp,p2_cre_m28_q5_prompt.mp3,1,,,,,,,,🎶 Praise Song,Glorify God 🎶,💖 Loving Heart,Praise Heaven 💖,👏 Clapping Hands,Thanksgiving 👏
+sorting,Singing Praise Songs,Sort the music of praise!,p2_cre_m28_q6_img.webp,p2_cre_m28_q6_prompt.mp3,1,,,,,,,,🎵 Singing Voice,Joyful Sound 🎵,🌟 Flying Notes,Heavenly Praise 🌟,✨ Sparkling Heart,Love To God ✨

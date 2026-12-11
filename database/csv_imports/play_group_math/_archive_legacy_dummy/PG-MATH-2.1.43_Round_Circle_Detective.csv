@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Round Circle Detective,Detective Leo found 5 red circles! Which one is shaped like a circle?,pg_mth_m43_q1_img.webp,pg_mth_m43_q1_prompt.mp3,1,🎈 Round Balloon,📦 Box,🚪 Door,📚 Book,,,,,,,,,
+multiple_choice,Round Circle Detective,How many corners does a round circle have?,pg_mth_m43_q2_img.webp,pg_mth_m43_q2_prompt.mp3,3,3️⃣ Three,4️⃣ Four,0️⃣ Zero,5️⃣ Five,,,,,,,,,
+multiple_choice,Round Circle Detective,Which fruit is round like a circle?,pg_mth_m43_q3_img.webp,pg_mth_m43_q3_prompt.mp3,2,🍌 Banana,🍊 Orange,🥕 Carrot,🌽 Corn,,,,,,,,,
+sorting,Round Circle Detective,Sort the round things!,pg_mth_m43_q4_img.webp,pg_mth_m43_q4_prompt.mp3,1,,,,,,,,🕐 Clock,Round ⭕,📦 Box,Not Round,☀️ Sun,Round ⭕
+sorting,Round Circle Detective,Sort more round things!,pg_mth_m43_q5_img.webp,pg_mth_m43_q5_prompt.mp3,1,,,,,,,,🔴 Ball,Round ⭕,🚪 Door,Not Round,🎈 Balloon,Round ⭕
+sorting,Round Circle Detective,Detective hunt! Sort the circles!,pg_mth_m43_q6_img.webp,pg_mth_m43_q6_prompt.mp3,1,,,,,,,,🍊 Orange,Round ⭕,🧱 Brick,Not Round,🛞 Wheel,Round ⭕

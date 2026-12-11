@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Daniel and the Brave Prayer,How many times a day did Daniel pray to God?,dan_q1.webp,audio_q1.mp3,1,3,1,Never,,,1,,,,,,,
-speak_repeat,Daniel and the Brave Prayer,Say out loud clearly: DANIEL PRAYED THREE TIMES A DAY!,dan_speak.webp,audio_q2.mp3,1,Daniel Prayed Three Times A Day,,,,,,Daniel Prayed Three Times A Day,,,,,,
-matching,Daniel and the Brave Prayer,Match Daniel facts!,,,1,,,,,,Daniel 🧔,Brave Prayer,Lions 🦁,Mouths Shut,Angel 👼,Sent by God,,
+multiple_choice,Daniel and the Brave Prayer,Who prayed to God three times a day even when forbidden?,p2_cre_m3_q1_img.webp,p2_cre_m3_q1_prompt.mp3,1,Daniel,David,Noah,Moses,,,,,,,,,,
+multiple_choice,Daniel and the Brave Prayer,Where was brave Daniel thrown for praying to God?,p2_cre_m3_q2_img.webp,p2_cre_m3_q2_prompt.mp3,2,Into a furnace,Into the lions' den,Into the sea,Into prison,,,,,,,,,,
+multiple_choice,Daniel and the Brave Prayer,Who sent an angel to shut the lions' mouths and save Daniel?,p2_cre_m3_q3_img.webp,p2_cre_m3_q3_prompt.mp3,2,King Darius,God,Guard,Soldier,,,,,,,,,,
+sorting,Daniel and the Brave Prayer,Sort Daniel story elements!,p2_cre_m3_q4_img.webp,p2_cre_m3_q4_prompt.mp3,1,,,,,,,,🙏 Faithful Daniel,Praying Servant 🙏,🦁 Fierce Lions,Den Predators 🦁,👼 God's Angel,Heavenly Protector 👼
+sorting,Daniel and the Brave Prayer,Sort Daniel's prayer habits!,p2_cre_m3_q5_img.webp,p2_cre_m3_q5_prompt.mp3,1,,,,,,,,🌅 Morning Prayer,Daily Worship 🙏,☀️ Noon Prayer,Daily Worship 🙏,🌙 Evening Prayer,Daily Worship 🙏
+sorting,Daniel and the Brave Prayer,Sort story lessons!,p2_cre_m3_q6_img.webp,p2_cre_m3_q6_prompt.mp3,1,,,,,,,,🙏 PRAY ALWAYS,Faithful Duty 🙏,👼 GOD PROTECTS,Angelic Guard 👼,🦁 NO FEAR,Faith Victory 🦁

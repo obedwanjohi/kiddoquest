@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Spatial Left vs Right Hands,Raise your RIGHT hand! Which hand is waving on the right side?,right_q1.webp,audio_q1.mp3,1,✋,🖐️,Foot 🦶,,,1,,,,,,,
-speak_repeat,Spatial Left vs Right Hands,Say out loud clearly: LEFT AND RIGHT!,lr_speak.webp,audio_q2.mp3,1,Left and Right,,,,,,Left and Right,,,,,,
-matching,Spatial Left vs Right Hands,Match left right!,,,1,,,,,,ops,Left Hand 🖐️,Left,✋,Right,👏,Both,
+multiple_choice,Spatial Left vs Right Hands,Look at the child: The red star is on their LEFT hand. Which hand has the red star?,p1_mth_m39_q1_img.webp,p1_mth_m39_q1_prompt.mp3,1,Left hand,Right hand,Both hands,Neither,,,,,,,,,,
+multiple_choice,Spatial Left vs Right Hands,Look at the child: The blue ring is on their RIGHT hand. Which hand has the blue ring?,p1_mth_m39_q2_img.webp,p1_mth_m39_q2_prompt.mp3,2,Left hand,Right hand,Both hands,Neither,,,,,,,,,,
+multiple_choice,Spatial Left vs Right Hands,Raise your LEFT hand! Do you have two hands (left and right)?,p1_mth_m39_q3_img.webp,p1_mth_m39_q3_prompt.mp3,1,Yes,No,Only 1 hand,3 hands,,,,,,,,,,
+sorting,Spatial Left vs Right Hands,Sort left and right side items!,p1_mth_m39_q4_img.webp,p1_mth_m39_q4_prompt.mp3,1,,,,,,,,🖐️ Left Hand,Left Side 👈,🖐️ Right Hand,Right Side 👉,👞 Left Shoe,Left Side 👈
+sorting,Spatial Left vs Right Hands,Sort directional pointers!,p1_mth_m39_q5_img.webp,p1_mth_m39_q5_prompt.mp3,1,,,,,,,,👈 LEFT ARROW,Points Left 👈,👉 RIGHT ARROW,Points Right 👉,📍 CENTER POINT,Middle Spot 📍
+sorting,Spatial Left vs Right Hands,Sort hand accessories!,p1_mth_m39_q6_img.webp,p1_mth_m39_q6_prompt.mp3,1,,,,,,,,🔴 Red Star Stamp,Left Hand 🤚,🔵 Blue Ring,Right Hand ✋,🟢 Green Bracelet,Left Hand 🤚

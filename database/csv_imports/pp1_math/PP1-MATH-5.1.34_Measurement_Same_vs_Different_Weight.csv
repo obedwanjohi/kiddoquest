@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Same vs Different Weight,Which two items weigh the SAME on the balance scale?,scale_q1.webp,audio_q1.mp3,1,2,Elephant vs Feather,Rock vs Leaf,,,1,,,,,,,
-speak_repeat,Measurement Same vs Different Weight,Say out loud clearly: BALANCED AND EQUAL!,bal_speak.webp,audio_q2.mp3,1,Balanced and Equal,,,,,,Balanced and Equal,,,,,,
-matching,Measurement Same vs Different Weight,Match scale balance!,,,1,,,,,,ops,2 Apples 🍎🍎,Equal Weight,Elephant 🐘,Heavier,Feather 🪶,Lighter,
+multiple_choice,Measurement Same vs Different Weight,Two identical apples sit on a balance scale and stay level. Are their weights SAME or DIFFERENT?,p1_mth_m34_q1_img.webp,p1_mth_m34_q1_prompt.mp3,1,Same,Different,Heavier,Lighter,,,,,,,,,,
+multiple_choice,Measurement Same vs Different Weight,An elephant and a mouse sit on a balance scale. Are their weights SAME or DIFFERENT?,p1_mth_m34_q2_img.webp,p1_mth_m34_q2_prompt.mp3,2,Same,Different,Equal,Level,,,,,,,,,,
+multiple_choice,Measurement Same vs Different Weight,"When two items weigh the exact SAME, does the balance scale stay balanced and straight?",p1_mth_m34_q3_img.webp,p1_mth_m34_q3_prompt.mp3,1,Yes,No,Tips upside down,Falls over,,,,,,,,,
+sorting,Measurement Same vs Different Weight,Sort same weight pairs and different weight pairs!,p1_mth_m34_q4_img.webp,p1_mth_m34_q4_prompt.mp3,1,,,,,,,,🍎🍎 Two Identical Apples,Same Weight ⚖️,🧱🧱 Two Identical Blocks,Same Weight ⚖️,🐘🐭 Elephant & Mouse,Different Weight 📈
+sorting,Measurement Same vs Different Weight,Sort weight comparison results!,p1_mth_m34_q5_img.webp,p1_mth_m34_q5_prompt.mp3,1,,,,,,,,🟰 EQUAL WEIGHT,Level Scale ⚖️,📈 DIFFERENT WEIGHT,Tilted Scale 📈,⚖️ BALANCED,Equal Arms ⚖️
+sorting,Measurement Same vs Different Weight,Sort scale reactions!,p1_mth_m34_q6_img.webp,p1_mth_m34_q6_prompt.mp3,1,,,,,,,,⚖️ Balanced Level Arms,Same Weight ⚖️,⬇️ Heavy Side Down,Different Weight ⬇️,⬆️ Light Side Up,Different Weight ⬆️

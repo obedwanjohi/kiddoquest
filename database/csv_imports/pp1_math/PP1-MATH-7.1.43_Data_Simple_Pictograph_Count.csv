@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Data Simple Pictograph Count,Look at the graph! How many apples were collected?,pic_q1.webp,audio_q1.mp3,1,5,3,4,,,1,,,,,,,
-speak_repeat,Data Simple Pictograph Count,Say out loud clearly: READING THE CHART!,pic_speak.webp,audio_q2.mp3,1,Reading The Chart,,,,,,Reading The Chart,,,,,,
-matching,Data Simple Pictograph Count,Match graph items!,,,1,,,,,,ops,Apples 🍎,5,Bananas 🍌,3,Oranges 🍊,4,
+multiple_choice,Data Simple Pictograph Count,Look at the pictograph chart: 4 apple picture icons are drawn in column A. How many apples?,p1_mth_m43_q1_img.webp,p1_mth_m43_q1_prompt.mp3,3,2,3,4,5,,,,,,,,,,
+multiple_choice,Data Simple Pictograph Count,Look at column B: 6 banana picture icons are drawn. How many bananas?,p1_mth_m43_q2_img.webp,p1_mth_m43_q2_prompt.mp3,3,4,5,6,7,,,,,,,,,,
+multiple_choice,Data Simple Pictograph Count,"In a pictograph, does 1 picture icon represent 1 real object?",p1_mth_m43_q3_img.webp,p1_mth_m43_q3_prompt.mp3,1,Yes,No,Only numbers,Never,,,,,,,,,
+sorting,Data Simple Pictograph Count,Sort pictograph icon counts!,p1_mth_m43_q4_img.webp,p1_mth_m43_q4_prompt.mp3,1,,,,,,,,🍎 4 Apple Icons,Count 4 📊,🍌 6 Banana Icons,Count 6 📊,⭐ 5 Star Icons,Count 5 📊
+sorting,Data Simple Pictograph Count,Sort pictograph chart elements!,p1_mth_m43_q5_img.webp,p1_mth_m43_q5_prompt.mp3,1,,,,,,,,🖼️ Picture Icon,Data Symbol 🎨,📊 Chart Column,Category Lane 📊,🔢 Total Count,Final Sum 🔢
+sorting,Data Simple Pictograph Count,Sort chart categories!,p1_mth_m43_q6_img.webp,p1_mth_m43_q6_prompt.mp3,1,,,,,,,,🍎 Apple Row,Fruit Column 🍎,🍌 Banana Row,Fruit Column 🍌,🍊 Orange Row,Fruit Column 🍊

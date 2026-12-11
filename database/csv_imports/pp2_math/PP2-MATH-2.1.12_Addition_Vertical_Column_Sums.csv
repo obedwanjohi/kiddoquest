@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Addition Vertical Column Sums,Solve vertical sum: 14 + 3 = ?,vert_q1.webp,audio_q1.mp3,1,17,16,18,,,1,,,,,,,
-speak_repeat,Addition Vertical Column Sums,Say out loud clearly: FOURTEEN PLUS THREE IS SEVENTEEN!,vert_speak.webp,audio_q2.mp3,1,Fourteen Plus Three Is Seventeen,,,,,,Fourteen Plus Three Is Seventeen,,,,,,
-matching,Addition Vertical Column Sums,Match vertical addition!,,,1,,,,,,14 + 3,17,11,15,16,18,,
+multiple_choice,Addition Vertical Column Sums,Solve the vertical sum: 14 + 3 = ?,p2_mth_m12_q1_img.webp,p2_mth_m12_q1_prompt.mp3,3,16,18,17,15,,,,,,,,,
+multiple_choice,Addition Vertical Column Sums,Solve the vertical sum: 11 + 4 = ?,p2_mth_m12_q2_img.webp,p2_mth_m12_q2_prompt.mp3,3,14,16,15,12,,,,,,,,,
+multiple_choice,Addition Vertical Column Sums,In vertical sum 14 over 3 we add ones first: 4 + 3 = ?,p2_mth_m12_q3_img.webp,p2_mth_m12_q3_prompt.mp3,2,6,7,8,5,,,,,,,,,
+sorting,Addition Vertical Column Sums,Sort vertical column sums!,p2_mth_m12_q4_img.webp,p2_mth_m12_q4_prompt.mp3,1,,,,,,,,➕ 14 + 3,Sum 17 ➕,➕ 11 + 4,Sum 15 ➕,➕ 16 + 2,Sum 18 ➕
+sorting,Addition Vertical Column Sums,Sort column addition steps!,p2_mth_m12_q5_img.webp,p2_mth_m12_q5_prompt.mp3,1,,,,,,,,1️⃣ Ones Column,Add Ones First 1️⃣,2️⃣ Tens Column,Add Tens Next 2️⃣,✅ Total Sum,Write Total Answer ✅
+sorting,Addition Vertical Column Sums,Sort vertical sums by answer size!,p2_mth_m12_q6_img.webp,p2_mth_m12_q6_prompt.mp3,1,,,,,,,,➕ 11 + 4,Answer 15 ➕,➕ 13 + 4,Answer 17 ➕,➕ 16 + 2,Answer 18 ➕

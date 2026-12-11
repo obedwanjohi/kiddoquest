@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Capacity Liters,Which unit measures liquids like milk and water: LITER (L) or Meter?,liter_q1.webp,audio_q1.mp3,1,🥛,Kilogram,Meter,,,1,,,,,,,
-speak_repeat,Measurement Capacity Liters,Say out loud clearly: LITER MEASURES MILK AND WATER!,liter_speak.webp,audio_q2.mp3,1,Liter Measures Milk and Water,,,,,,Liter Measures Milk and Water,,,,,,
-matching,Measurement Capacity Liters,Match capacity units!,,,1,,,,,,Milk Jug 🥛,Liters (L),🪣,Liters (L),🧃,Milliliters (mL),,
+multiple_choice,Measurement Capacity Liters,Which unit measures liquid capacity in containers?,p2_mth_m30_q1_img.webp,p2_mth_m30_q1_prompt.mp3,3,Kilogram (kg),Meter (m),Liter (L),Hour (h),,,,,,,,,
+multiple_choice,Measurement Capacity Liters,Which container holds the MOST liquid?,p2_mth_m30_q2_img.webp,p2_mth_m30_q2_prompt.mp3,2,Teacup,Large Water Bucket (10L),Spoon,Bottle Cap,,,,,,,,,
+multiple_choice,Measurement Capacity Liters,Two 1-liter bottles equal how many liters of water?,p2_mth_m30_q3_img.webp,p2_mth_m30_q3_prompt.mp3,1,2 Liters,3 Liters,4 Liters,1 Liter,,,,,,,,,
+sorting,Measurement Capacity Liters,Sort containers by capacity from smallest to largest!,p2_mth_m30_q4_img.webp,p2_mth_m30_q4_prompt.mp3,1,,,,,,,,🥄 Teaspoon,Smallest Capacity 🥄,🍼 Milk Bottle,Medium Capacity 🍼,🪣 Water Bucket,Largest Capacity 🪣
+sorting,Measurement Capacity Liters,Sort liquid capacity units and tools!,p2_mth_m30_q5_img.webp,p2_mth_m30_q5_prompt.mp3,1,,,,,,,,💧 Liter (L),Capacity Unit 💧,🧪 Measuring Pitcher,Liquid Tool 🧪,🪣 10L Bucket,Big Container 🪣
+sorting,Measurement Capacity Liters,Sort capacity comparisons!,p2_mth_m30_q6_img.webp,p2_mth_m30_q6_prompt.mp3,1,,,,,,,,🍼 1 Liter,1 L Volume 🍼,🥛 2 Liters,2 L Volume 🥛,🪣 5 Liters,5 L Volume 🪣

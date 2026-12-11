@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Pirate Bible Map Treasure 48,Which map leads to eternal life and truth?,bible_q1.webp,audio_q1.mp3,1,📖,MAP,Pirate Map,,,1,,,,,,,
-speak_repeat,Pirate Bible Map Treasure 48,Say out loud: GODS WORD GUIDES ME!,guide_speak.webp,audio_q2.mp3,1,Gods Word Guides Me,,,,,,Gods Word Guides Me,,,,,,
-matching,Pirate Bible Map Treasure 48,Match Bible guide!,,,1,,,,,,Bible 📖,Gods Word,Lamp 💡,Light,Path 🛤️,Truth,,
+multiple_choice,Pirate Bible Map Treasure,What is our ultimate life map?,p2_cre_m48_q1_img.webp,p2_cre_m48_q1_prompt.mp3,2,🗺️ Paper Pirate Maps,🧭 The Holy Bible,⭐ Lucky Stars,📱 A GPS,,,,,,,,,
+multiple_choice,Pirate Bible Map Treasure,What lights up our path?,p2_cre_m48_q2_img.webp,p2_cre_m48_q2_prompt.mp3,4,🔦 A Torch Only,🕯️ A Candle Only,☀️ The Sun Only,💡 God's Holy Words,,,,,,,,,
+multiple_choice,Pirate Bible Map Treasure,Where does the Bible guide us?,p2_cre_m48_q3_img.webp,p2_cre_m48_q3_prompt.mp3,1,🌅 To Right Choices And Eternal Joy,😐 Nowhere,🕳️ To Trouble,🏃 In Circles,,,,,,,,,
+sorting,Pirate Bible Map Treasure,Sort the treasure map of life!,p2_cre_m48_q4_img.webp,p2_cre_m48_q4_prompt.mp3,1,,,,,,,,📖 Holy Bible,God's True Map 📖,💡 Lantern Glow,Lamp To Feet 💡,🛤️ True Path,Life With God 🛤️
+sorting,Pirate Bible Map Treasure,Sort what guides and what fades!,p2_cre_m48_q5_img.webp,p2_cre_m48_q5_prompt.mp3,1,,,,,,,,🧭 Golden Compass,Points To Truth 🧭,🗺️ Scripture Scroll,Holy Guidance 🗺️,⚓ Steady Anchor,Soul's Hope ⚓
+sorting,Pirate Bible Map Treasure,Sort the navigation steps!,p2_cre_m48_q6_img.webp,p2_cre_m48_q6_prompt.mp3,1,,,,,,,,📖 Read God's Word,Know The Way 📖,🙏 Ask God In Prayer,He Guides Me 🙏,😊 Follow The Path,Eternal Joy 😊

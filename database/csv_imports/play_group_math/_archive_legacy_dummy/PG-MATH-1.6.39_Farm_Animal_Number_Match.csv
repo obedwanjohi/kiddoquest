@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Farm Animal Number Match,Which number matches 4 fluffy sheep in the pasture?,pg_mth_m39_q1_img.webp,pg_mth_m39_q1_prompt.mp3,1,4️⃣ Number 4,3️⃣ Number 3,5️⃣ Number 5,2️⃣ Number 2,,,,,,,,,,
+multiple_choice,Farm Animal Number Match,Which number matches 2 spotted cows in the barn?,pg_mth_m39_q2_img.webp,pg_mth_m39_q2_prompt.mp3,2,1️⃣ Number 1,2️⃣ Number 2,3️⃣ Number 3,4️⃣ Number 4,,,,,,,,,,
+multiple_choice,Farm Animal Number Match,Which number matches 5 yellow ducklings swimming?,pg_mth_m39_q3_img.webp,pg_mth_m39_q3_prompt.mp3,3,3️⃣ Number 3,4️⃣ Number 4,5️⃣ Number 5,2️⃣ Number 2,,,,,,,,,,
+sorting,Farm Animal Number Match,Sort farm animal groups and number badges!,pg_mth_m39_q4_img.webp,pg_mth_m39_q4_prompt.mp3,1,,,,,,,,🐑🐑🐑🐑 4 Sheep,Matches 4 🔢,🐮🐮 2 Cows,Matches 2 🔢,🦆🦆🦆🦆🦆 5 Ducks,Matches 5 🔢
+sorting,Farm Animal Number Match,Sort land animals and water animals!,pg_mth_m39_q5_img.webp,pg_mth_m39_q5_prompt.mp3,1,,,,,,,,🐮 Spotted Cow,Land Animals 🚜,🦆 Yellow Duck,Pond Animals 🏞️,🐑 Woolly Sheep,Land Animals 🚜
+sorting,Farm Animal Number Match,Sort big animals and small ducklings!,pg_mth_m39_q6_img.webp,pg_mth_m39_q6_prompt.mp3,1,,,,,,,,🐮 Big Cow,Big Animals 🐮,🐥 Little Chick,Small Animals 🐣,🐴 Big Horse,Big Animals 🐮

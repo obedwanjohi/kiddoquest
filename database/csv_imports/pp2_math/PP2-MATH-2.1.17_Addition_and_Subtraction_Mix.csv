@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Addition and Subtraction Mix,Which sign is needed for 8 __ 2 = 10?,sign_q1.webp,audio_q1.mp3,1,➕,Minus (-),Multiply,,,1,,,,,,,
-speak_repeat,Addition and Subtraction Mix,Say out loud clearly: EIGHT PLUS TWO IS TEN!,sign_speak.webp,audio_q2.mp3,1,Eight Plus Two Is Ten,,,,,,Eight Plus Two Is Ten,,,,,,
-matching,Addition and Subtraction Mix,Match operation signs!,,,1,,,,,,8 + 2,10 (Addition),10,8,5,10,,
+multiple_choice,Addition and Subtraction Mix,Which sign is needed: 8 __ 2 = 10?,p2_mth_m17_q1_img.webp,p2_mth_m17_q1_prompt.mp3,1,➕ Plus,➖ Minus,✖️ Times,➗ Divide,,,,,,,,,
+multiple_choice,Addition and Subtraction Mix,Which sign is needed: 10 __ 5 = 5?,p2_mth_m17_q2_img.webp,p2_mth_m17_q2_prompt.mp3,2,➕ Plus,➖ Minus,✖️ Times,➗ Divide,,,,,,,,,
+multiple_choice,Addition and Subtraction Mix,What is 12 + 4 = ?,p2_mth_m17_q3_img.webp,p2_mth_m17_q3_prompt.mp3,2,15,16,17,8,,,,,,,,,
+sorting,Addition and Subtraction Mix,Sort math signs to their operations!,p2_mth_m17_q4_img.webp,p2_mth_m17_q4_prompt.mp3,1,,,,,,,,➕ Plus Sign,Addition ➕,➖ Minus Sign,Subtraction ➖,🟰 Equals Sign,Result 🟰
+sorting,Addition and Subtraction Mix,Sort mixed math equations!,p2_mth_m17_q5_img.webp,p2_mth_m17_q5_prompt.mp3,1,,,,,,,,➕ 8 + 2,Equals 10 ➕,➖ 10 - 5,Equals 5 ➖,➕ 12 + 4,Equals 16 ➕
+sorting,Addition and Subtraction Mix,Sort addition and subtraction results!,p2_mth_m17_q6_img.webp,p2_mth_m17_q6_prompt.mp3,1,,,,,,,,➖ 10 - 5,Answer 5 ➖,➕ 8 + 2,Answer 10 ➕,➕ 12 + 4,Answer 16 ➕

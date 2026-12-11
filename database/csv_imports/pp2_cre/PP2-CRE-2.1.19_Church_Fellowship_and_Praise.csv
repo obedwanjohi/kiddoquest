@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Church Fellowship and Praise,What day do Christians gather at Church to praise God?,church_q1.webp,audio_q1.mp3,1,Sunday ⛪,Monday,Friday,,,1,,,,,,,
-speak_repeat,Church Fellowship and Praise,Say out loud clearly: PRAISE THE LORD AT CHURCH!,church_speak.webp,audio_q2.mp3,1,Praise The Lord At Church,,,,,,Praise The Lord At Church,,,,,,
-matching,Church Fellowship and Praise,Match church fellowship!,,,1,,,,,,Church ⛪,House of God,Sunday 🗓️,Worship Day,Believers 👥,Gods Family,,
+multiple_choice,Church Fellowship and Praise,What is the church?,p2_cre_m19_q1_img.webp,p2_cre_m19_q1_prompt.mp3,2,🏠 My House,⛪ God's Special House,🏫 A School,🏪 A Shop,,,,,,,,,
+multiple_choice,Church Fellowship and Praise,On which day do we gather for worship?,p2_cre_m19_q2_img.webp,p2_cre_m19_q2_prompt.mp3,4,📅 Monday,📅 Friday,📅 Saturday,📅 Sunday,,,,,,,,,
+multiple_choice,Church Fellowship and Praise,What do we do together at church?,p2_cre_m19_q3_img.webp,p2_cre_m19_q3_prompt.mp3,3,😴 Sleep Only,🎮 Play Games Only,🙏 Pray Learn And Sing Praise,🍕 Eat Only,,,,,,,,,
+sorting,Church Fellowship and Praise,Sort the church truths!,p2_cre_m19_q4_img.webp,p2_cre_m19_q4_prompt.mp3,1,,,,,,,,⛪ God's House,Place Of Worship ⛪,👥 Believers,Loving Family 👥,✝️ Cross Symbol,Jesus' Love ✝️
+sorting,Church Fellowship and Praise,Sort the worship parts!,p2_cre_m19_q5_img.webp,p2_cre_m19_q5_prompt.mp3,1,,,,,,,,🎵 Praise Songs,Singing Joy 🎵,🙏 Praying Together,Family Prayer 🙏,💖 Fellowship,Happy Hearts 💖
+sorting,Church Fellowship and Praise,Sort the Sunday worship steps!,p2_cre_m19_q6_img.webp,p2_cre_m19_q6_prompt.mp3,1,,,,,,,,🗓️ Sunday Morning,Worship Day 🗓️,🎤 Singing Praise,Praise To God 🎤,👨‍👩‍👧 Family Gathering,Church Body 👨‍👩‍👧

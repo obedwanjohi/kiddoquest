@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,CVC Word Master,Tap the GOLDEN CVC TROPHY for mastering 3-letter words!,trophy_q1.webp,audio_q1.mp3,1,🏆,🏆,🏆,,,1,,,,,,,
-speak_repeat,CVC Word Master,Say out loud: I CAN READ CVC WORDS!,cvc_speak.webp,audio_q2.mp3,1,I Can Read CVC Words,,,,,,I Can Read CVC Words,,,,,,
-matching,CVC Word Master,Match CVC word summary!,,,1,,,,,,CAT 🐱,-at family,DOG 🐶,-og family,PIG 🐷,-ig family,,
+multiple_choice,CVC Word Master,Which word family does CAT belong to?,p1_eng_m35_q1_img.webp,p1_eng_m35_q1_prompt.mp3,1,-at Family,-an Family,-ig Family,-op Family,,,,,,,,,,
+multiple_choice,CVC Word Master,Which word family does MAN belong to?,p1_eng_m35_q2_img.webp,p1_eng_m35_q2_prompt.mp3,2,-at Family,-an Family,-ig Family,-op Family,,,,,,,,,,
+multiple_choice,CVC Word Master,Which word family does PIG belong to?,p1_eng_m35_q3_img.webp,p1_eng_m35_q3_prompt.mp3,3,-at Family,-an Family,-ig Family,-op Family,,,,,,,,,,
+sorting,CVC Word Master,Sort master CVC families!,p1_eng_m35_q4_img.webp,p1_eng_m35_q4_prompt.mp3,1,,,,,,,,🐱 CAT & HAT,-at Family 🐈,👨 MAN & FAN,-an Family 👨,🐖 PIG & DIG,-ig Family 🐖
+sorting,CVC Word Master,Sort short vowel sounds in CVC words!,p1_eng_m35_q5_img.webp,p1_eng_m35_q5_prompt.mp3,1,,,,,,,,🐱 CAT,Short A Vowel 🅰️,🐖 PIG,Short I Vowel 🄸,🦘 HOP,Short O Vowel 🄾
+sorting,CVC Word Master,Sort master CVC trophy words!,p1_eng_m35_q6_img.webp,p1_eng_m35_q6_prompt.mp3,1,,,,,,,,🐱 CAT,Animal CVC 🐱,🐞 BUG,Insect CVC 🐞,🐔 HEN,Fowl CVC 🐔

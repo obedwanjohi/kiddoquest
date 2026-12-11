@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Daniel Lions Den,How many times a day did Daniel pray to God?,cre_daniel_praying.webp,audio_q1.mp3,1,Three Times A Day,Zero Times,Once A Year,,,1,,,,,,,
-multiple_choice,Daniel Lions Den,Who protected Daniel inside the lions' den?,cre_angel_protection.webp,audio_q2.mp3,1,God's Angel,KING,SOLDIER,,,1,,,,,,,
-multiple_choice,Daniel Lions Den,Touch the gentle lions lying down safely with Daniel!,cre_safe_lions.webp,audio_q3.mp3,1,Safe Lions,Wild Bears,Scary Monsters,,,1,,,,,,,
-speak_repeat,Daniel Lions Den,Say out loud clearly: DANIEL IN THE LIONS' DEN!,speak_daniel_lions.webp,audio_q4.mp3,1,Daniel In The Lions' Den,,,,,,Daniel In The Lions' Den,,,,,,
-speak_repeat,Daniel Lions Den,Say out loud: GOD KEEPS ME SAFE!,speak_god_keeps_safe.webp,audio_q5.mp3,1,God Keeps Me Safe,,,,,,God Keeps Me Safe,,,,,,
-matching,Daniel Lions Den,Match Daniel story elements!,,,1,,,,,,,,Daniel,Man of Prayer,Lions,Mouths Closed,Angel,God's Protector
-matching,Daniel Lions Den,Match Daniel pictures!,,,1,,,,,,,,Daniel,Daniel Praying,Angel,God's Angel,Lions,Safe Lions
+multiple_choice,Daniel in Lions Den,How many times a day did Daniel pray?,pg_cre_m43_q1_img.webp,pg_cre_m43_q1_prompt.mp3,3,1️⃣ One,2️⃣ Two,3️⃣ Three,9️⃣ Nine,,,,,,,,,,
+multiple_choice,Daniel in Lions Den,Who kept Daniel safe in the lions den?,pg_cre_m43_q2_img.webp,pg_cre_m43_q2_prompt.mp3,1,👼 God's Angel,🧙 Wizard,🤖 Robot,🐘 Elephant,,,,,,,,,,
+multiple_choice,Daniel in Lions Den,What did the angel do to the lions?,pg_cre_m43_q3_img.webp,pg_cre_m43_q3_prompt.mp3,2,😠 Make Them Roar,👄 Shut Their Mouths,🍖 Feed Them Snacks,🏃 Chase Them Away,,,,,,,,,,
+sorting,Daniel in Lions Den,Sort the peaceful den!,pg_cre_m43_q4_img.webp,pg_cre_m43_q4_prompt.mp3,1,,,,,,,,😴 Sleeping Lions,Peaceful Den 🦁,😡 Hungry Roaring,Not Peaceful 😠,👼 God's Angel,Peaceful Den 🦁
+sorting,Daniel in Lions Den,Sort Daniel's faith!,pg_cre_m43_q5_img.webp,pg_cre_m43_q5_prompt.mp3,1,,,,,,,,🙏 Pray To God,Daniel's Faith 🙏,😠 Forget God,Not Faithful 😠,🙌 Trust God,Daniel's Faith 🙏
+sorting,Daniel in Lions Den,Sort how God keeps us safe!,pg_cre_m43_q6_img.webp,pg_cre_m43_q6_prompt.mp3,1,,,,,,,,🛡️ God Keeps Me Safe,Safe With God 💖,😰 Scared Alone,Not Safe 😢,👼 Angel Guard,Safe With God 💖

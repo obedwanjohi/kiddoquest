@@ -1,8 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter O Octopus,Which letter makes the /o/ sound in O O O - /o/ /o/ /o/ - Octopus Octopus?,letter_o_card.webp,audio_q1.mp3,1,O,N,P,,,1,,,,,,,
-multiple_choice,Letter O Octopus,Touch the sea animal starting with letter O!,octopus_o.webp,audio_q2.mp3,1,Octopus,Fish,Frog,,,1,,,,,,,
-multiple_choice,Letter O Octopus,Listen to the song: O O O - /o/ /o/ /o/ - Octopus!,octopus_song.webp,audio_q3.mp3,1,Octopus,Lion,Pig,,,1,,,,,,,
-speak_repeat,Letter O Octopus,Say the phonics song chant: O O O - OCTOPUS!,speak_octopus_o.webp,audio_q4.mp3,1,Octopus,,,,,,Octopus,,,,,,
-speak_repeat,Letter O Octopus,Say out loud clearly: LETTER O!,speak_letter_o.webp,audio_q5.mp3,1,Letter O,,,,,,Letter O,,,,,,
-matching,Letter O Octopus,Match letter O to Octopus!,,,1,,,,,,,,O,O,Octopus,Octopus,sound /o/,Octopus
-matching,Letter O Octopus,Match letter O sound /o/!,,,1,,,,,,,,O,O,/o/ /o/ /o/,Octopus,Octopus,Octopus
+multiple_choice,Letter O — Owl & Orange,Which letter makes the /o/ sound as in Owl?,pg_eng_m25_q1_img.webp,pg_eng_m25_q1_prompt.mp3,1,🔤 O,🔤 P,🔤 C,🔤 Q,,,,,,,,,,
+multiple_choice,Letter O — Owl & Orange,Which wise night bird starts with the letter O?,pg_eng_m25_q2_img.webp,pg_eng_m25_q2_prompt.mp3,1,🦉 Wise Owl,🦆 Duck,🪿 Goose,🦜 Parrot,,,,,,,,,,
+multiple_choice,Letter O — Owl & Orange,O is for Orange! Which round juicy fruit starts with O?,pg_eng_m25_q3_img.webp,pg_eng_m25_q3_prompt.mp3,2,🍌 Yellow Banana,🍊 Orange Fruit,🍎 Red Apple,🍇 Grapes,,,,,,,,,,
+sorting,Letter O — Owl & Orange,Sort the words! Which ones start with the letter O?,pg_eng_m25_q4_img.webp,pg_eng_m25_q4_prompt.mp3,1,,,,,,,,🦉 Wise Owl,Letter O Words 🦉,🦆 Duck,Other Words,🍊 Orange Fruit,Letter O Words 🦉
+sorting,Letter O — Owl & Orange,Sort the O animals and items!,pg_eng_m25_q5_img.webp,pg_eng_m25_q5_prompt.mp3,1,,,,,,,,🐙 Octopus,Letter O Words 🦉,🍊 Orange,Letter O Words 🦉,🐱 Cat,Other Words
+sorting,Letter O — Owl & Orange,Sort the sounds! Which ones say /o/?,pg_eng_m25_q6_img.webp,pg_eng_m25_q6_prompt.mp3,1,,,,,,,,🗣️ /o/ /o/ O,O Sound 👂,🗣️ /t/ /t/ T,Other Sound,🗣️ /o/ Owl,O Sound 👂

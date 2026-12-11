@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Space Alien Praise Song 38,What song of praise do we sing to God in space?,song_q1.webp,audio_q1.mp3,1,🎶,Sad Song,No Song,,,1,,,,,,,
-speak_repeat,Space Alien Praise Song 38,Say out loud: THIS IS THE DAY THE LORD HAS MADE!,day_speak.webp,audio_q2.mp3,1,This Is The Day The Lord Has Made,,,,,,This Is The Day The Lord Has Made,,,,,,
-matching,Space Alien Praise Song 38,Match praise songs!,,,1,,,,,,Joy 🎶,Sing Praise,Hands 👏,Clap,Heart 💖,Rejoice,,
+multiple_choice,Space Alien Praise Song,Every day is a special...?,p2_cre_m38_q1_img.webp,p2_cre_m38_q1_prompt.mp3,2,😴 Chore,🎁 Gift From God,⚡ Test,🎲 Game,,,,,,,,,
+multiple_choice,Space Alien Praise Song,What praise do we sing?,p2_cre_m38_q2_img.webp,p2_cre_m38_q2_prompt.mp3,3,😴 Good Night,🍕 Pizza Time,🎶 This Is The Day The Lord Has Made,🚀 Blast Off,,,,,,,,,
+multiple_choice,Space Alien Praise Song,In this day we...?,p2_cre_m38_q3_img.webp,p2_cre_m38_q3_prompt.mp3,4,😢 Cry,😴 Sleep,😠 Grumble,🥳 Rejoice And Be Glad,,,,,,,,,
+sorting,Space Alien Praise Song,Sort the ways we praise across the stars!,p2_cre_m38_q4_img.webp,p2_cre_m38_q4_prompt.mp3,1,,,,,,,,🎤 Sing Songs,Praise God 🎤,👏 Clap Rhythm,Praise God 👏,🥳 Rejoice Gladly,Praise God 🥳
+sorting,Space Alien Praise Song,Sort the cosmic praise music!,p2_cre_m38_q5_img.webp,p2_cre_m38_q5_prompt.mp3,1,,,,,,,,🎶 Praise Notes,Cosmic Praise 🎶,👽 Star Friends,Cosmic Praise 👽,🌟 Sparkling Sky,Cosmic Praise 🌟
+sorting,Space Alien Praise Song,Sort the praise hearts!,p2_cre_m38_q6_img.webp,p2_cre_m38_q6_prompt.mp3,1,,,,,,,,🌟 Across Stars,Praise Everywhere 🌟,💖 Joyful Heart,Praise Everywhere 💖,🎁 Gift Of Day,Praise Everywhere 🎁

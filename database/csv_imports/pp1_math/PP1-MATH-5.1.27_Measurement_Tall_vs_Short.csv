@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Tall vs Short,Which safari animal is TALLEST?,tall_q1.webp,audio_q1.mp3,1,Giraffe 🦒,Lion 🦁,Cat 🐱,,,1,,,,,,,
-speak_repeat,Measurement Tall vs Short,Say out loud clearly: GIRAFFE IS TALL!,tall_speak.webp,audio_q2.mp3,1,Giraffe Is Tall,,,,,,Giraffe Is Tall,,,,,,
-matching,Measurement Tall vs Short,Match heights!,,,1,,,,,,ops,Giraffe 🦒,Tall,Monkey 🐒,Medium,Mouse 🐭,Short,
+multiple_choice,Measurement Tall vs Short,Look at the animals: Giraffe A (tall) and Monkey B (short). Which animal is TALL?,p1_mth_m27_q1_img.webp,p1_mth_m27_q1_prompt.mp3,1,Giraffe A,Monkey B,Both equal,Neither,,,,,,,,,,
+multiple_choice,Measurement Tall vs Short,Look at the trees: Palm Tree A (tall) and Flower Bush B (short). Which plant is SHORT?,p1_mth_m27_q2_img.webp,p1_mth_m27_q2_prompt.mp3,2,Palm Tree A,Flower Bush B,Both equal,Neither,,,,,,,,,,
+multiple_choice,Measurement Tall vs Short,Look at the block towers: Tower A (5 blocks tall) and Tower B (2 blocks tall). Which tower is TALLER?,p1_mth_m27_q3_img.webp,p1_mth_m27_q3_prompt.mp3,1,Tower A,Tower B,Both equal,Neither,,,,,,,,,,
+sorting,Measurement Tall vs Short,Sort tall objects and short objects!,p1_mth_m27_q4_img.webp,p1_mth_m27_q4_prompt.mp3,1,,,,,,,,🦒 Tall Giraffe,Tall Height 🦒,🌴 Tall Palm Tree,Tall Height 🌴,🦔 Short Hedgehog,Short Height 🦔
+sorting,Measurement Tall vs Short,Sort height terms!,p1_mth_m27_q5_img.webp,p1_mth_m27_q5_prompt.mp3,1,,,,,,,,📈 TALLER,Greater Height 🦒,📉 SHORTER,Lesser Height 🦔,⚖️ SAME HEIGHT,Equal Height 🟰
+sorting,Measurement Tall vs Short,Sort safari animals by height!,p1_mth_m27_q6_img.webp,p1_mth_m27_q6_prompt.mp3,1,,,,,,,,🦒 Giraffe,Very Tall 🦒,🦁 Lion,Medium Height 🦁,🐢 Turtle,Short Height 🐢

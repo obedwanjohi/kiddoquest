@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Letter L Phonics Safari,Which picture starts with the /l/ sound?,lion_q1.webp,audio_q1.mp3,1,🦁,Monkey 🐒,Nest 🪺,,,1,,,,,,,
-multiple_choice,Letter L Phonics Safari,Tap the uppercase letter L!,letterL.webp,audio_q2.mp3,1,L,K,M,,,1,,,,,,,
-speak_repeat,Letter L Phonics Safari,Say out loud clearly: /l/ /l/ LION!,lion_speak.webp,audio_q3.mp3,1,/l/ /l/ Lion,,,,,,/l/ /l/ Lion,,,,,,
-matching,Letter L Phonics Safari,Match Uppercase L to Lowercase l!,,,1,,,,,,L,l,K,k,M,m,,
+multiple_choice,Letter L Phonics Safari,Which word starts with the /l/ sound like in Lion?,p1_eng_m12_q1_img.webp,p1_eng_m12_q1_prompt.mp3,2,Kangaroo,Lion,Monkey,Nest,,,,,,,,,,
+multiple_choice,Letter L Phonics Safari,Which uppercase letter is L?,p1_eng_m12_q2_img.webp,p1_eng_m12_q2_prompt.mp3,4,I,J,K,L,,,,,,,,,,
+multiple_choice,Letter L Phonics Safari,Which green tree item starts with letter L?,p1_eng_m12_q3_img.webp,p1_eng_m12_q3_prompt.mp3,2,Apple,Leaf,Banana,Flower,,,,,,,,,,
+sorting,Letter L Phonics Safari,Sort letter L words and non-L words!,p1_eng_m12_q4_img.webp,p1_eng_m12_q4_prompt.mp3,1,,,,,,,,🦁 Pride Lion,Letter L Word 🄬,🍃 Green Leaf,Letter L Word 🄬,🦘 Kangaroo,Letter K Word 🄺
+sorting,Letter L Phonics Safari,Sort uppercase L and lowercase l!,p1_eng_m12_q5_img.webp,p1_eng_m12_q5_prompt.mp3,1,,,,,,,,🄬 Capital L,Uppercase 🄬,ⓛ Small l,Lowercase ⓛ,🄺 Capital K,Letter K 🄺
+sorting,Letter L Phonics Safari,Sort L phonics objects!,p1_eng_m12_q6_img.webp,p1_eng_m12_q6_prompt.mp3,1,,,,,,,,🍋 Yellow Lemon,L Sound 🍋,💡 Light Bulb,L Sound 💡,⚽ Ball,B Sound ⚽

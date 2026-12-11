@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Addition Safari Sums to 20 111,11 Monkeys + 8 Monkeys = ?,monk_q1.webp,audio_q1.mp3,1,19,18,20,,,1,,,,,,,
-speak_repeat,Addition Safari Sums to 20 111,Say out loud: ELEVEN PLUS EIGHT IS NINETEEN!,monk_speak.webp,audio_q2.mp3,1,Eleven Plus Eight Is Nineteen,,,,,,Eleven Plus Eight Is Nineteen,,,,,,
-matching,Addition Safari Sums to 20 111,Match monkey sums!,,,1,,,,,,11 + 8,19,10,19,12,19,,
+multiple_choice,Addition Safari Sums to 20,What is 12 + 7 on the safari trail?,p2_mth_m47_q1_img.webp,p2_mth_m47_q1_prompt.mp3,1,19,18,20,17,,,,,,,,,
+multiple_choice,Addition Safari Sums to 20,What is 9 + 9 on the safari trail?,p2_mth_m47_q2_img.webp,p2_mth_m47_q2_prompt.mp3,2,16,18,19,17,,,,,,,,,
+multiple_choice,Addition Safari Sums to 20,What is 15 + 5 on the safari trail?,p2_mth_m47_q3_img.webp,p2_mth_m47_q3_prompt.mp3,3,18,19,20,15,,,,,,,,,
+sorting,Addition Safari Sums to 20,Sort the safari additions to their correct sums!,p2_mth_m47_q4_img.webp,p2_mth_m47_q4_prompt.mp3,1,,,,,,,,🦁 10 + 5,15 🦁,🦒 10 + 7,17 🦒,🐘 10 + 9,19 🐘
+sorting,Addition Safari Sums to 20,Match double additions on safari!,p2_mth_m47_q5_img.webp,p2_mth_m47_q5_prompt.mp3,1,,,,,,,,🦓 6 + 6,12 🦓,🦛 7 + 7,14 🦛,🦏 8 + 8,16 🦏
+sorting,Addition Safari Sums to 20,Sort addition equations by total sum from smallest to largest!,p2_mth_m47_q6_img.webp,p2_mth_m47_q6_prompt.mp3,1,,,,,,,,🐾 8 + 5,Sum 13 🐾,🐾 9 + 6,Sum 15 🐾,🐾 11 + 7,Sum 18 🐾

@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Square Box Detective,Detective Leo found 6 blue squares! How many sides does a square have?,pg_mth_m44_q1_img.webp,pg_mth_m44_q1_prompt.mp3,2,3️⃣ Three,4️⃣ Four,5️⃣ Five,6️⃣ Six,,,,,,,,,
+multiple_choice,Square Box Detective,Which one is shaped like a square?,pg_mth_m44_q2_img.webp,pg_mth_m44_q2_prompt.mp3,1,🎁 Gift Box,⚽ Ball,🥕 Carrot,🥚 Egg,,,,,,,,,
+multiple_choice,Square Box Detective,Are the 4 sides of a square...?,pg_mth_m44_q3_img.webp,pg_mth_m44_q3_prompt.mp3,2,😲 All Different,✅ All Equal,➡️ Only 2 Equal,🤷 None Are Straight,,,,,,,,,
+sorting,Square Box Detective,Sort the square things!,pg_mth_m44_q4_img.webp,pg_mth_m44_q4_prompt.mp3,1,,,,,,,,🎁 Gift Box,Square 🟦,⚽ Ball,Not Square,🖼️ Picture Frame,Square 🟦
+sorting,Square Box Detective,Sort more square things!,pg_mth_m44_q5_img.webp,pg_mth_m44_q5_prompt.mp3,1,,,,,,,,🪟 Window,Square 🟦,🌙 Moon,Not Square,🧱 Building Block,Square 🟦
+sorting,Square Box Detective,Detective hunt! Sort the squares!,pg_mth_m44_q6_img.webp,pg_mth_m44_q6_prompt.mp3,1,,,,,,,,🟦 Blue Square,Square 🟦,🔺 Triangle,Not Square,🟪 Square Tile,Square 🟦

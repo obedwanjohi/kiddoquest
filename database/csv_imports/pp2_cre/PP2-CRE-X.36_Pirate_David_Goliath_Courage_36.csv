@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Pirate David Goliath Courage 36,What gave young David victory over giant Goliath?,dave_q1.webp,audio_q1.mp3,1,🙏,SWORD,Armor,,,1,,,,,,,
-speak_repeat,Pirate David Goliath Courage 36,Say out loud: THE LORD IS MY STRENGTH!,dave_speak.webp,audio_q2.mp3,1,The Lord Is My Strength,,,,,,The Lord Is My Strength,,,,,,
-matching,Pirate David Goliath Courage 36,Match David courage!,,,1,,,,,,David 👦,Faith,Goliath 👹,Giant,Slingshot 🪨,Victory,,
+multiple_choice,Pirate David Goliath Courage,What did David NOT rely on?,p2_cre_m36_q1_img.webp,p2_cre_m36_q1_prompt.mp3,2,🙏 God's Power,⚔️ Heavy Swords And Armor,💖 Love,📖 The Bible,,,,,,,,,
+multiple_choice,Pirate David Goliath Courage,What did David trust in?,p2_cre_m36_q2_img.webp,p2_cre_m36_q2_prompt.mp3,3,⚔️ Swords,🛡️ Armor,🙏 God's Mighty Power,💪 Muscles,,,,,,,,,
+multiple_choice,Pirate David Goliath Courage,With God on our side no problem is ever...?,p2_cre_m36_q3_img.webp,p2_cre_m36_q3_prompt.mp3,4,🐜 Too Small,😴 Sleepy,🍕 Tasty,💪 Too Big To Handle,,,,,,,,,
+sorting,Pirate David Goliath Courage,Sort who trusted in what!,p2_cre_m36_q4_img.webp,p2_cre_m36_q4_prompt.mp3,1,,,,,,,,🎯 David Trusted,God's Power 🙏,🪨 1 Smooth Stone,God's Power 🙏,🛡️ Armor Swords,Human Strength 🛡️
+sorting,Pirate David Goliath Courage,Sort the strength choices!,p2_cre_m36_q5_img.webp,p2_cre_m36_q5_prompt.mp3,1,,,,,,,,💪 Mighty God,God's Power 💪,🙏 Slingshot Faith,God's Power 🙏,⚔️ Weapons,Human Strength ⚔️
+sorting,Pirate David Goliath Courage,Sort the courage hearts!,p2_cre_m36_q6_img.webp,p2_cre_m36_q6_prompt.mp3,1,,,,,,,,💪 God's Courage,Brave Heart 💪,🙏 Calling On God,Brave Heart 🙏,💖 True Faith,Brave Heart 💖

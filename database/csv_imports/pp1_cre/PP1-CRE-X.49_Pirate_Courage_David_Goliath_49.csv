@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Pirate Courage David Goliath 49,How did young David defeat giant Goliath?,dave_q1.webp,audio_q1.mp3,1,🙏,SWORD,Armor,,,1,,,,,,,
-speak_repeat,Pirate Courage David Goliath 49,Say out loud: GOD GIVES ME COURAGE!,cour_speak.webp,audio_q2.mp3,1,God Gives Me Courage,,,,,,God Gives Me Courage,,,,,,
-matching,Pirate Courage David Goliath 49,Match David courage!,,,1,,,,,,David 👦,Faith,Goliath 👹,Giant,Victory 🏆,Gods Power,,
+multiple_choice,Pirate Courage David Goliath,What did Goliath rely on?,p1_cre_m49_q1_img.webp,p1_cre_m49_q1_prompt.mp3,2,🙏 God,💪 Armor And Swords,💖 Love,📖 The Bible,,,,,,,,,
+multiple_choice,Pirate Courage David Goliath,What did David rely on?,p1_cre_m49_q2_img.webp,p1_cre_m49_q2_prompt.mp3,3,⚔️ Swords,🛡️ Armor,🙏 Almighty God,💪 Muscles,,,,,,,,,
+multiple_choice,Pirate Courage David Goliath,What overcomes every fear and giant?,p1_cre_m49_q3_img.webp,p1_cre_m49_q3_prompt.mp3,4,😴 Sleep,🍕 Food,🏃 Hiding,🙏 Faith In God,,,,,,,,,
+sorting,Pirate Courage David Goliath,Sort who trusted what!,p1_cre_m49_q4_img.webp,p1_cre_m49_q4_prompt.mp3,1,,,,,,,,🎯 David,Trusted God 💪,🙏 Faith,Trusted God 💪,👹 Goliath,Trusted Armor 😠
+sorting,Pirate Courage David Goliath,Sort the victory choices!,p1_cre_m49_q5_img.webp,p1_cre_m49_q5_prompt.mp3,1,,,,,,,,🏆 God Gives Victory,Courage Wins 💪,⭐ Stand Brave,Courage Wins 💪,😨 Fearful Running,Not Courage
+sorting,Pirate Courage David Goliath,Sort the courage at the cove!,p1_cre_m49_q6_img.webp,p1_cre_m49_q6_prompt.mp3,1,,,,,,,,🗣️ Speak Boldly,Courage 💪,🙏 Pray For Courage,Courage 💪,🙈 Hide In A Cave,Not Courage

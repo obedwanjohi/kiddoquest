@@ -1,5 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-complete_pattern,Patterns AABB Pattern Dino Track,Which item comes next in AABB pattern: 🍎 🍎 🍌 🍌 🍎 _?,aabb_q1.webp,audio_q1.mp3,1,Apple 🍎,Banana 🍌,Orange 🍊,,,,,,,,,,
-complete_pattern,Patterns AABB Pattern Dino Track,Complete AABB pattern: 🔴 🔴 🔵 🔵 🔴 _?,aabb_q2.webp,audio_q2.mp3,1,Red 🔴,Blue 🔵,Yellow 🟡,,,,,,,,,,
-speak_repeat,Patterns AABB Pattern Dino Track,Say out loud: AABB PATTERN!,aabb_speak.webp,audio_q3.mp3,1,AABB Pattern,,,,,,AABB Pattern,,,,,,
-matching,Patterns AABB Pattern Dino Track,Match AABB patterns!,,,1,,,,,,🍎🍎🍌🍌,AABB Pattern,🔴🔴🔵🔵,AABB Pattern,⭐⭐🌙🌙,AABB Pattern,,
+multiple_choice,Patterns AABB Pattern Dino Track,"Look at the AABB pattern: Egg, Egg, Dino, Dino, Egg, Egg, __? What comes next?",p1_mth_m22_q1_img.webp,p1_mth_m22_q1_prompt.mp3,2,Egg,Dino,Tree,Nest,,,,,,,,,
+multiple_choice,Patterns AABB Pattern Dino Track,"Look at the pattern: Red, Red, Blue, Blue, Red, Red, __? What color comes next?",p1_mth_m22_q2_img.webp,p1_mth_m22_q2_prompt.mp3,2,Red,Blue,Yellow,Green,,,,,,,,,
+multiple_choice,Patterns AABB Pattern Dino Track,"Look at the pattern: Clap, Clap, Stomp, Stomp, Clap, Clap, __? What action comes next?",p1_mth_m22_q3_img.webp,p1_mth_m22_q3_prompt.mp3,2,Clap,Stomp,Jump,Hop,,,,,,,,,
+sorting,Patterns AABB Pattern Dino Track,Sort AABB pattern elements!,p1_mth_m22_q4_img.webp,p1_mth_m22_q4_prompt.mp3,1,,,,,,,,🥚🥚 Two Eggs,AA Part 🥚,🦕🦕 Two Dinos,BB Part 🦕,🥚🥚 Two Eggs,AA Repeat 🥚
+sorting,Patterns AABB Pattern Dino Track,Sort AABB pattern examples!,p1_mth_m22_q5_img.webp,p1_mth_m22_q5_prompt.mp3,1,,,,,,,,🥚🥚🦕🦕 Egg Egg Dino Dino,Object AABB 🥚,🔴🔴🔵🔵 Red Red Blue Blue,Color AABB 🔴,👏👏🦶🦶 Clap Clap Stomp Stomp,Action AABB 👏
+sorting,Patterns AABB Pattern Dino Track,Sort pattern unit rules!,p1_mth_m22_q6_img.webp,p1_mth_m22_q6_prompt.mp3,1,,,,,,,,🥚 AA Unit,Double First Item 🥚,🦕 BB Unit,Double Second Item 🦕,🔄 Repeat Pattern,Cycle Starts Over 🔁

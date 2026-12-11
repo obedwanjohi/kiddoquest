@@ -1,0 +1,7 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+multiple_choice,Primary Red Blue Yellow Hunt,What color is a juicy apple?,pg_mth_m48_q1_img.webp,pg_mth_m48_q1_prompt.mp3,1,❤️ Red,💙 Blue,💛 Yellow,💚 Green,,,,,,,,,
+multiple_choice,Primary Red Blue Yellow Hunt,What color is the sky?,pg_mth_m48_q2_img.webp,pg_mth_m48_q2_prompt.mp3,2,💛 Yellow,💙 Blue,❤️ Red,🤍 White,,,,,,,,,
+multiple_choice,Primary Red Blue Yellow Hunt,What color is the bright sun?,pg_mth_m48_q3_img.webp,pg_mth_m48_q3_prompt.mp3,3,💙 Blue,❤️ Red,💛 Yellow,🖤 Black,,,,,,,,,
+sorting,Primary Red Blue Yellow Hunt,Sort the red and yellow things!,pg_mth_m48_q4_img.webp,pg_mth_m48_q4_prompt.mp3,1,,,,,,,,🍎 Apple,Red ❤️,🍌 Banana,Yellow 💛,🚒 Fire Truck,Red ❤️
+sorting,Primary Red Blue Yellow Hunt,Sort the blue and yellow things!,pg_mth_m48_q5_img.webp,pg_mth_m48_q5_prompt.mp3,1,,,,,,,,🌊 Ocean Wave,Blue 💙,☀️ Sun,Yellow 💛,🐳 Blue Whale,Blue 💙
+sorting,Primary Red Blue Yellow Hunt,Color hunt! Sort what you find!,pg_mth_m48_q6_img.webp,pg_mth_m48_q6_prompt.mp3,1,,,,,,,,🌻 Sunflower,Yellow 💛,🍓 Strawberry,Red ❤️,🐦 Bluebird,Blue 💙

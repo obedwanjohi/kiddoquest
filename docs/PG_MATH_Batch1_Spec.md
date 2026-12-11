@@ -1,115 +1,137 @@
-# 📘 Play Group Math: Batch 1 (Missions 1 – 10)
-## Unit 1: Early Counting (Numbers 1, 2 & 3)
-### Mission Specifications & Movie Scriptwriter Brief
+# 📘 Playgroup Mathematics: Batch 1 (Missions 1 – 10)
+## Unit 1: Early Number Awareness & Quantity (Numbers 1 to 5)
 
-This document serves as the **master blueprint** for both the interactive app CSV quizzes and the animated movie intro scriptwriter.
-
----
-
-### Mission 1: `PG-MATH-1.1.1` — Safari Apple Counter
-* **Theme:** Counting 1, 2, 3 Red Apples
-* **Educational Objective:** Count up to 3 juicy red apples hanging on safari trees and in baskets.
-* **What We Test (Skills):** One-to-one counting, quantity identification (1, 2, 3).
-* **Objects & Characters:** Red Apples, Apple Tree, Basket, Leo 🦁.
-* **Recommended Question Count:** **7 Questions**.
-* **🎬 Movie Scriptwriter Brief:**
-  > *Story Concept:* Leo walks through the safari orchard picking delicious red apples: *"Let's count: 1 apple, 2 apples, 3 apples! Yum!"*
+This document serves as the **master blueprint specification** for Batch 1 (Missions 1–10), implementing all 3 blueprint-wide rules:
+1. **Standardized Mission Codes (`PG_MATH_T1_M001` to `PG_MATH_T1_M010`)**.
+2. **Movie & Assessment Synergy** (Leo demonstrates; learner gets an independent turn with new sets).
+3. **Progress Check Framing** (No premature total mastery claims).
 
 ---
 
-### Mission 2: `PG-MATH-1.1.2` — Banana Basket Counter
-* **Theme:** Counting 1, 2, 3 Sweet Bananas
-* **Educational Objective:** Count sweet yellow bananas in baskets and on trees up to 3.
-* **What We Test (Skills):** Number-quantity association (1, 2, 3).
-* **Objects & Characters:** Yellow Bananas, Basket, Cheeky Monkey, Leo 🦁.
-* **Recommended Question Count:** **7 Questions**.
-* **🎬 Movie Scriptwriter Brief:**
-  > *Story Concept:* A friendly monkey shares yellow bananas from his basket with Leo while counting out loud: *"1, 2, 3 bananas!"*
+### `PG_MATH_T1_M001` — Safari Apple Counter (Number 1)
+* **Strand:** Sub-strand 1A — Quantity Recognition 1
+* **Objective:** Recognize a single isolated object (Quantity 1) and practice 1-to-1 placement.
+* **Target Quantity:** `1`
+* **Objects & Characters:** Red Apples, Plates, Tree, Leo the Lion 🦁.
+* **Activities & Mechanics:**
+  1. `multiple_choice`: Select the tray holding **1 single red apple** (vs empty tray or distractors).
+  2. `matching`: Match **1 red apple** to **1 plate** (1-to-1 spatial & quantity pairing).
+* **🎬 Movie Synergy:** Leo touches 1 apple on a tree: *"Look! 1 red apple!"*
+* **📝 Assessment (Independent Turn):** Child places 1 red apple on 1 empty plate.
 
 ---
 
-### Mission 3: `PG-MATH-1.1.3` — Toy Car Counter
-* **Theme:** Counting 1, 2, 3 Toy Cars
-* **Educational Objective:** Count fast toy cars zooming across the room.
-* **What We Test (Skills):** Counting moving object groups (1, 2, 3).
-* **Objects & Characters:** Red Toy Cars, Toy Track, Leo 🦁.
-* **Recommended Question Count:** **7 Questions**.
-* **🎬 Movie Scriptwriter Brief:**
-  > *Story Concept:* Leo zooms his colorful toy cars along the rug: *"Zoom! 1 car, 2 cars, 3 toy cars!"*
+### `PG_MATH_T1_M002` — Banana Basket Counter (Number 2 & Pair Concept)
+* **Strand:** Sub-strand 1A — Quantity Recognition 2
+* **Objective:** Identify a group of 2 objects and understand a 1-to-1 shared pair.
+* **Target Quantity:** `2`
+* **Objects & Characters:** Yellow Bananas, Basket, Plates, Cheeky Monkey 🐒, Leo 🦁.
+* **Activities & Mechanics:**
+  1. `multiple_choice`: Select the basket containing **2 bananas** (vs 1 or 3).
+  2. `matching`: Match **2 bananas** to a plate showing **2 outline spots** (concrete quantity pair matching).
+* **🎬 Movie Synergy:** Monkey shares bananas: *"1 for Leo, 1 for Monkey = 2 bananas!"*
+* **📝 Assessment (Independent Turn):** Child selects a basket containing 2 bananas for Leo's tray.
 
 ---
 
-### Mission 4: `PG-MATH-1.1.4` — Cute Kitten Counter
-* **Theme:** Counting 1, 2, 3 Playful Kittens
-* **Educational Objective:** Count soft playful kittens sleeping or playing with yarn.
-* **What We Test (Skills):** Animal counting up to 3.
-* **Objects & Characters:** Cute Kittens, Yarn Ball, Pillow, Leo 🦁.
-* **Recommended Question Count:** **7 Questions**.
-* **🎬 Movie Scriptwriter Brief:**
-  > *Story Concept:* Leo finds cute little kittens playing with a soft yarn ball: *"Meow! 1 kitten, 2 kittens, 3 kittens!"*
+### `PG_MATH_T1_M003` — Toy Car Track (Number 3 & Quantity-to-Space Matching)
+* **Strand:** Sub-strand 1A — One-to-One Correspondence 3
+* **Objective:** Count 3 lined-up objects using one-to-one correspondence.
+* **Target Quantity:** `3`
+* **Objects & Characters:** Toy Cars, Race Track, Garage with 3 Spaces, Leo 🦁.
+* **Activities & Mechanics:**
+  1. `multiple_choice`: Which race track tray has **3 toy cars** ready to race?
+  2. `matching`: Match a picture card of **3 toy cars** to a garage card showing **3 marked parking bays** (pure mathematical capacity pairing).
+* **🎬 Movie Synergy:** Leo counts 3 toy cars at the start line: *"1... 2... 3 fast cars!"*
+* **📝 Assessment (Independent Turn):** Child counts 3 new toy trucks into 3 garage spaces.
 
 ---
 
-### Mission 5: `PG-MATH-1.1.5` — Shiny Star Counter
-* **Theme:** Counting 1, 2, 3 Night Stars
-* **Educational Objective:** Count sparkling yellow stars in the night sky.
-* **What We Test (Skills):** Sky object counting (1, 2, 3).
-* **Objects & Characters:** Shiny Yellow Stars, Night Sky, Crescent Moon, Leo 🦁.
-* **Recommended Question Count:** **7 Questions**.
-* **🎬 Movie Scriptwriter Brief:**
-  > *Story Concept:* Leo sits under the starry night sky pointing up to twinkling stars: *"Twinkle twinkle! 1 star, 2 stars, 3 stars!"*
+### `PG_MATH_T1_M004` — Cute Kitten Playtime (Quantity Discrimination 1, 2 & 3)
+* **Strand:** Sub-strand 1A — Quantity Discrimination 1 to 3
+* **Objective:** Discriminate between small groups of 1, 2, and 3 objects.
+* **Target Quantity:** `1, 2, 3`
+* **Objects & Characters:** Kittens, Sleeping Mats, Cushions, Leo 🦁.
+* **Activities & Mechanics:**
+  1. `multiple_choice` (Prompt A): Tap the mat with **2 playing kittens** (among mats of 1, 2, 3).
+  2. `multiple_choice` (Prompt B): Tap the cushion with **3 sleeping kittens**.
+* **🎬 Movie Synergy:** Leo watches kittens playing on different mats.
+* **📝 Assessment (Independent Turn):** Child identifies mat with 2 kittens, then mat with 3 kittens independently.
 
 ---
 
-### Mission 6: `PG-MATH-1.1.6` — Red Balloon Counter
-* **Theme:** Counting 1, 2, 3 Floating Balloons
-* **Educational Objective:** Count colorful balloons floating up into the sky.
-* **What We Test (Skills):** Vertical spatial counting up to 3.
-* **Objects & Characters:** Red Balloons, Strings, Leo 🦁.
-* **Recommended Question Count:** **7 Questions**.
-* **🎬 Movie Scriptwriter Brief:**
-  > *Story Concept:* Leo holds bright red balloons at a party: *"Pop! 1 balloon, 2 balloons, 3 floating balloons!"*
+### `PG_MATH_T1_M005` — Shiny Star Night (Quantity Equivalence 1 to 3)
+* **Strand:** Sub-strand 1A — Quantity Equivalence 1 to 3
+* **Objective:** Match equal quantities of objects regardless of spatial layout.
+* **Target Quantity:** `1, 2, 3`
+* **Objects & Characters:** Twinkling Stars, Night Clouds, Moon, Leo 🦁.
+* **Activities & Mechanics:**
+  1. `multiple_choice`: Tap the cloud holding **3 twinkling stars**.
+  2. `matching`: Match each cloud group (1 star, 2 stars, 3 stars) to another cloud card with the **exact same number of stars** arranged differently.
+* **🎬 Movie Synergy:** Leo points to star groups in the night sky.
+* **📝 Assessment (Independent Turn):** Child pairs 3 scattered stars with a 3-star cloud card.
 
 ---
 
-### Mission 7: `PG-MATH-1.1.7` — Flying Bird Counter
-* **Theme:** Counting 1, 2, 3 Birds in Flight
-* **Educational Objective:** Count birds flying past clouds in the blue sky.
-* **What We Test (Skills):** Dynamic flight counting (1, 2, 3).
-* **Objects & Characters:** Flying Birds, Tree Branch, Blue Sky, Leo 🦁.
-* **Recommended Question Count:** **7 Questions**.
-* **🎬 Movie Scriptwriter Brief:**
-  > *Story Concept:* Leo watches little birds singing and flying over the safari trees: *"Chirp chirp! 1 bird, 2 birds, 3 birds!"*
+### `PG_MATH_T1_M006` — Red Balloon Party (Building 4 via "+1" & Discriminating 4)
+* **Strand:** Sub-strand 1B — Building Quantity 4 (+1 Concept)
+* **Objective:** Understand how adding 1 object to 3 creates 4, and distinguish 4 from 3 and 5.
+* **Target Quantity:** `4`
+* **Objects & Characters:** Floating Red Balloons, Strings, Leo 🦁, Giraffe 🦒.
+* **Activities & Mechanics:**
+  1. `multiple_choice` (Building 4): Start with 3 balloons; tap the image showing adding **1 more balloon** to make **4 balloons** (3 + 1 = 4).
+  2. `multiple_choice` (Discriminating 4): Select the bundle with **4 red balloons** (among 3, 4, 5).
+* **🎬 Movie Synergy:** Giraffe hands Leo 1 more balloon: *"3 balloons + 1 more = 4 balloons!"*
+* **📝 Assessment (Independent Turn):** Child taps a group of 3 apples, adds 1 more, and verifies 4 apples.
 
 ---
 
-### Mission 8: `PG-MATH-1.1.8` — Yummy Cake Counter
-* **Theme:** Counting 1, 2, 3 Birthday Cupcakes
-* **Educational Objective:** Count sweet cupcakes with candles at a birthday party.
-* **What We Test (Skills):** Party food quantity matching (1, 2, 3).
-* **Objects & Characters:** Cupcakes, Candles, Party Hat, Leo 🦁.
-* **Recommended Question Count:** **7 Questions**.
-* **🎬 Movie Scriptwriter Brief:**
-  > *Story Concept:* Birthday celebration! Leo counts sweet cupcakes topped with bright candles: *"1, 2, 3 yummy cupcakes!"*
+### `PG_MATH_T1_M007` — Flying Bird Chirp (Scattered Counting 4 & Layout Transfer)
+* **Strand:** Sub-strand 1B — Non-Linear Counting 4
+* **Objective:** Count 4 objects in a scattered formation and transfer recognition to a horizontal layout.
+* **Target Quantity:** `4`
+* **Objects & Characters:** Flying Birds, Sky Clouds, Tree Branch, Leo 🦁.
+* **Activities & Mechanics:**
+  1. `multiple_choice` (Scattered): Count **4 scattered flying birds** in the sky.
+  2. `multiple_choice` (Layout Transfer): Select the tree branch picture showing **4 birds sitting in a line**.
+* **🎬 Movie Synergy:** Leo counts 4 birds soaring across clouds.
+* **📝 Assessment (Independent Turn):** Child counts 4 scattered butterflies, then picks 4 butterflies on a leaf.
 
 ---
 
-### Mission 9: `PG-MATH-1.2.9` — Farm Animal Counter
-* **Theme:** Counting 1, 2, 3 Farm Animals
-* **Educational Objective:** Count friendly farm animals (Cows, Sheep, Ducks).
-* **What We Test (Skills):** Farm animal counting up to 3.
-* **Objects & Characters:** Farm Cow, Sheep, Duck, Tractor, Leo 🦁.
-* **Recommended Question Count:** **7 Questions**.
-* **🎬 Movie Scriptwriter Brief:**
-  > *Story Concept:* Leo visits Old MacDonald's farm counting friendly animals: *"Moo! 1 cow, 2 sheep, 3 ducks!"*
+### `PG_MATH_T1_M008` — Yummy Cookie Tray (Quantity 5 & Finger Representation)
+* **Strand:** Sub-strand 1B — Quantity 5 & Body Representation
+* **Objective:** Count 5 objects and connect quantity 5 to the 5 fingers on one hand.
+* **Target Quantity:** `5`
+* **Objects & Characters:** Star Cookies, Baking Trays, Hand Icon (5 Fingers), Chef Leo 🦁.
+* **Activities & Mechanics:**
+  1. `multiple_choice`: Select the baking tray holding **5 warm star cookies**.
+  2. `matching`: Match a hand icon displaying **5 raised open fingers** to the tray with **5 star cookies**.
+* **🎬 Movie Synergy:** Chef Leo counts 5 cookies on a tray and holds up his 5 fingers.
+* **📝 Assessment (Independent Turn):** Child counts 5 freshly baked cupcakes and matches them to a 5-finger icon.
 
 ---
 
-### Mission 10: `PG-MATH-1.2.10` — Fruit Basket Counter
-* **Theme:** Review & Number 1-3 Counter Master
-* **Educational Objective:** Recap counting mixed fruit groups from 1 to 3.
-* **What We Test (Skills):** Mixed object counting and Number 1-3 Master Badge.
-* **Objects & Characters:** Fruit Basket, Apples, Bananas, Oranges, Master Trophy 🏆, Leo 🦁.
-* **Recommended Question Count:** **8 Questions**.
-* **🎬 Movie Scriptwriter Brief:**
-  > *Story Concept:* Fruit Counter Graduation! Leo awards the child the shiny Number 1-3 Master Badge 🏆 for counting all safari fruits!
+### `PG_MATH_T1_M009` — Farm Animal Parade (Complete 1 to 5 Range Review)
+* **Strand:** Sub-strand 1B — Group Discrimination 1 to 5
+* **Objective:** Sequentially count and match distinct animal groups covering all quantities 1 to 5.
+* **Target Quantity:** `1, 2, 3, 4, 5`
+* **Objects & Characters:** 1 Cow, 2 Pigs, 3 Sheep, 4 Chickens, 5 Ducks, Barn, Farmer Leo 🦁.
+* **Activities & Mechanics:**
+  1. `multiple_choice`: Select the pen with **4 clucking chickens**, then the pond with **5 yellow ducks**.
+  2. `matching`: Match animal groups (1 cow, 2 pigs, 3 sheep, 4 chickens, 5 ducks) to pastures with matching dot counts.
+* **🎬 Movie Synergy:** Farmer Leo visits farm pens 1 through 5 in order.
+* **📝 Assessment (Independent Turn):** Child identifies and matches 1 to 5 animal sets across farm pastures.
+
+---
+
+### `PG_MATH_T1_M010` — Celebration Review (Quantities 1 to 5 Progress Check)
+* **Strand:** Sub-strand 1B — Progress Check & Skill Transfer (1 to 5)
+* **Objective:** Verify quantity recognition (1–5) across multi-item party objects, finger counts, and varied arrangements.
+* **Target Quantity:** `1, 2, 3, 4, 5`
+* **Objects & Characters:** 1 Cake, 2 Juices, 3 Hats, 4 Presents, 5 Balloons, Leo 🦁 & Friends.
+* **Activities & Mechanics:**
+  1. `multiple_choice`: Select **4 presents** on the gift table, then **2 juice boxes** on the tray.
+  2. `matching`: Match finger icons (1–5 fingers) to party trays with matching item counts (1–5 items).
+* **🎬 Movie Synergy:** Leo celebrates counting 1 to 5 with safari friends.
+* **📝 Assessment (Independent Turn):** Child completes independent 5-item party progress check.

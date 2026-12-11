@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Superhero Shield Number Match 106,Tap the superhero shield with number 100!,sh100_q1.webp,audio_q1.mp3,1,100 🛡️,90,95,,,1,,,,,,,
-speak_repeat,Superhero Shield Number Match 106,Say out loud: ONE HUNDRED HERO SHIELD!,sh_speak.webp,audio_q2.mp3,1,One Hundred Hero Shield,,,,,,One Hundred Hero Shield,,,,,,
-matching,Superhero Shield Number Match 106,Match hero shields!,,,1,,,,,,100 🛡️,100,90 🛡️,90,80 🛡️,80,,
+multiple_choice,Superhero Shield Number Match,Which superhero shield matches 10 + 5?,p2_mth_m42_q1_img.webp,p2_mth_m42_q1_prompt.mp3,1,15,12,20,10,,,,,,,,,
+multiple_choice,Superhero Shield Number Match,Which superhero shield matches 20 - 5?,p2_mth_m42_q2_img.webp,p2_mth_m42_q2_prompt.mp3,2,10,15,25,18,,,,,,,,,
+multiple_choice,Superhero Shield Number Match,Which number is even on the superhero shield?,p2_mth_m42_q3_img.webp,p2_mth_m42_q3_prompt.mp3,3,7,9,14,11,,,,,,,,,
+sorting,Superhero Shield Number Match,Sort superhero shields into Even and Odd power levels!,p2_mth_m42_q4_img.webp,p2_mth_m42_q4_prompt.mp3,1,,,,,,,,🛡️ Shield 12,Even Number 🛡️,🛡️ Shield 15,Odd Number 🛡️,🛡️ Shield 20,Even Number 🛡️
+sorting,Superhero Shield Number Match,Match the addition equations to their superhero answers!,p2_mth_m42_q5_img.webp,p2_mth_m42_q5_prompt.mp3,1,,,,,,,,💥 10 + 4,14 💥,💥 10 + 8,18 💥,💥 10 + 10,20 💥
+sorting,Superhero Shield Number Match,Sort the superhero shields from smallest to largest number!,p2_mth_m42_q6_img.webp,p2_mth_m42_q6_prompt.mp3,1,,,,,,,,⚡ Shield 11,Smallest ⚡,⚡ Shield 15,Middle ⚡,⚡ Shield 19,Largest ⚡

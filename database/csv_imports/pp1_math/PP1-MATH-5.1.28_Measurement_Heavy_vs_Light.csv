@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Measurement Heavy vs Light,Which object is HEAVIER: Big Elephant or Small Feather?,heavy_q1.webp,audio_q1.mp3,1,🐘,Feather 🪶,Equal,,,1,,,,,,,
-speak_repeat,Measurement Heavy vs Light,Say out loud clearly: ELEPHANT IS HEAVY!,heavy_speak.webp,audio_q2.mp3,1,Elephant Is Heavy,,,,,,Elephant Is Heavy,,,,,,
-matching,Measurement Heavy vs Light,Match weights!,,,1,,,,,,ops,Elephant 🐘,Heavy,Feather 🪶,Light,Rock 🪨,Heavy,
+multiple_choice,Measurement Heavy vs Light,Look at the animals: Elephant A (heavy) and Feather B (light). Which item is HEAVY?,p1_mth_m28_q1_img.webp,p1_mth_m28_q1_prompt.mp3,1,Elephant A,Feather B,Both equal,Neither,,,,,,,,,,
+multiple_choice,Measurement Heavy vs Light,Look at the objects: Big Boulder A (heavy) and Cotton Ball B (light). Which object is LIGHT?,p1_mth_m28_q2_img.webp,p1_mth_m28_q2_prompt.mp3,2,Big Boulder A,Cotton Ball B,Both equal,Neither,,,,,,,,,,
+multiple_choice,Measurement Heavy vs Light,"On a balance scale, does the HEAVIER side tip down?",p1_mth_m28_q3_img.webp,p1_mth_m28_q3_prompt.mp3,1,Yes,No,Goes up,Stays middle,,,,,,,,,
+sorting,Measurement Heavy vs Light,Sort heavy items and light items!,p1_mth_m28_q4_img.webp,p1_mth_m28_q4_prompt.mp3,1,,,,,,,,🐘 Huge Elephant,Heavy Weight 🐘,🪨 Heavy Stone,Heavy Weight 🪨,🪶 Bird Feather,Light Weight 🪶
+sorting,Measurement Heavy vs Light,Sort weight terms!,p1_mth_m28_q5_img.webp,p1_mth_m28_q5_prompt.mp3,1,,,,,,,,🏋️ HEAVIER,Tips Scale Down ⬇️,🎈 LIGHTER,Rises Up Scale ⬆️,⚖️ EQUAL WEIGHT,Balanced Scale ⚖️
+sorting,Measurement Heavy vs Light,Sort objects by weight!,p1_mth_m28_q6_img.webp,p1_mth_m28_q6_prompt.mp3,1,,,,,,,,🚗 Real Car,Heavy Object 🚗,🍉 Watermelon,Medium Weight 🍉,🍃 Tree Leaf,Light Object 🍃

@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Superhero Sentence Building 50,"Which verb completes: ""The superhero girl ___ across the sky""?",fly_q1.webp,audio_q1.mp3,1,FLIES 🕊️,RUNS,SWIMS,,,1,,,,,,,
-speak_repeat,Superhero Sentence Building 50,Say out loud: SUPERHERO GIRL FLIES HIGH!,hero_speak.webp,audio_q2.mp3,1,Superhero Girl Flies High,,,,,,Superhero Girl Flies High,,,,,,
-matching,Superhero Sentence Building 50,Match hero sentences!,,,1,,,,,,Hero Girl 👧,Flies 🕊️,👦,Runs 🏃,🐕,Barks 🐶,,
+multiple_choice,Superhero Sentence Building 50,Which action verb completes: "The hero ___ fast"?,p2_eng_m50_q1_img.webp,p2_eng_m50_q1_prompt.mp3,1,flies,sleeps,cat,red,,,,,,,,,
+multiple_choice,Superhero Sentence Building 50,Which subject noun completes: "The ___ saves the town"?,p2_eng_m50_q2_img.webp,p2_eng_m50_q2_prompt.mp3,2,dog,hero,bird,fish,,,,,,,,,
+multiple_choice,Superhero Sentence Building 50,Which action verb completes: "Super girl ___ high"?,p2_eng_m50_q3_img.webp,p2_eng_m50_q3_prompt.mp3,3,swims,sits,jumps,runs,,,,,,,,,
+sorting,Superhero Sentence Building 50,Sort words to build sentence: The hero flies!,p2_eng_m50_q4_img.webp,p2_eng_m50_q4_prompt.mp3,1,,,,,,,,⚡ The,1st Word ⚡,🦸‍♂️ hero,2nd Word (Subject) 🦸‍♂️,✨ flies.,3rd Word (Verb) ✨
+sorting,Superhero Sentence Building 50,Match superhero subjects to action verbs!,p2_eng_m50_q5_img.webp,p2_eng_m50_q5_prompt.mp3,1,,,,,,,,🦸‍♂️ Hero,Flies 🦸‍♂️,🦸‍♀️ Supergirl,Jumps High 🦸‍♀️,🐕 Wonderdog,Barks 🐕
+sorting,Superhero Sentence Building 50,Sort sentence building blocks in superhero order!,p2_eng_m50_q6_img.webp,p2_eng_m50_q6_prompt.mp3,1,,,,,,,,🦸‍♂️ Subject Hero,1st 🦸‍♂️,💥 Action Verb,2nd 💥,✨ Period (.),3rd ✨

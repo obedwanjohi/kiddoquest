@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Noah Ark Safari 34,How many of each dino animal entered Noah's Ark?,ark_q1.webp,audio_q1.mp3,1,🦕,Ten,One,,,1,,,,,,,
-speak_repeat,Dinosaur Noah Ark Safari 34,Say out loud: TWO BY TWO INTO THE ARK!,ark_speak.webp,audio_q2.mp3,1,Two By Two Into The Ark,,,,,,Two By Two Into The Ark,,,,,,
-matching,Dinosaur Noah Ark Safari 34,Match Ark pairs!,,,1,,,,,,Noah ⛵,Obeyed,Ark 🪵,Safety,Rainbow 🌈,Promise,,
+multiple_choice,Dinosaur Noah Ark Safari,How did the dinosaurs march into the ark?,p2_cre_m34_q1_img.webp,p2_cre_m34_q1_prompt.mp3,2,3️⃣ Three By Three,🦕🦕 Two By Two,1️⃣ All Alone,🔟 Ten By Ten,,,,,,,,,
+multiple_choice,Dinosaur Noah Ark Safari,Who kept every creature safe inside the ark?,p2_cre_m34_q2_img.webp,p2_cre_m34_q2_prompt.mp3,1,🙏 God,⛈️ The Rain,🌊 The Sea,🌪️ The Wind,,,,,,,,,
+multiple_choice,Dinosaur Noah Ark Safari,What colorful promise shone after the rain stopped?,p2_cre_m34_q3_img.webp,p2_cre_m34_q3_prompt.mp3,3,⭐ A Star,🔥 A Fire,🌈 A Rainbow,☁️ A Cloud,,,,,,,,,
+sorting,Dinosaur Noah Ark Safari,Sort Noah's ark story!,p2_cre_m34_q4_img.webp,p2_cre_m34_q4_prompt.mp3,1,,,,,,,,🪵 Wooden Ark,Noah's Vessel 🪵,🦕 Dino Pairs,Boarded Ark 🦕,🌈 Sky Rainbow,God's Promise 🌈
+sorting,Dinosaur Noah Ark Safari,Sort the rainy flood days!,p2_cre_m34_q5_img.webp,p2_cre_m34_q5_prompt.mp3,1,,,,,,,,☁️ Dark Clouds,Stormy Sky ☁️,⛵ Floating Ark,Safe Shelter ⛵,🌤️ Bright Sun,Promise Returns 🌤️
+sorting,Dinosaur Noah Ark Safari,Sort the dino boarding steps!,p2_cre_m34_q6_img.webp,p2_cre_m34_q6_prompt.mp3,1,,,,,,,,🚶 Dino Line Up,Boarding Line 🚶,💑 Two By Two,Animal Pairs 💑,😊 Safe Inside,God's Shelter 😊

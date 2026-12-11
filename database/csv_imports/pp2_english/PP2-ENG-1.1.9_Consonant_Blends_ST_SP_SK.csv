@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Consonant Blends ST SP SK,Which blend starts the word STAR?,star.webp,audio_q1.mp3,1,ST ⭐,SP 🥄,SK 🛷,,,1,,,,,,,
-speak_repeat,Consonant Blends ST SP SK,Say out loud clearly: ST SAYS STAR!,star_speak.webp,audio_q2.mp3,1,St Says Star,,,,,,St Says Star,,,,,,
-matching,Consonant Blends ST SP SK,Match blends!,,,1,,,,,,STAR,⭐,SPOON,🥄,SKATE,🛷,,
+multiple_choice,Consonant Blends ST SP SK,Which word starts with the ST blend: S - T - A - R?,p2_eng_m9_q1_img.webp,p2_eng_m9_q1_prompt.mp3,1,Star,Spin,Skip,Sun,,,,,,,,,
+multiple_choice,Consonant Blends ST SP SK,Which word starts with the SP blend: S - P - I - N?,p2_eng_m9_q2_img.webp,p2_eng_m9_q2_prompt.mp3,2,Star,Spin,Skip,Stop,,,,,,,,,
+multiple_choice,Consonant Blends ST SP SK,Which word starts with the SK blend: S - K - I - P?,p2_eng_m9_q3_img.webp,p2_eng_m9_q3_prompt.mp3,3,Star,Spin,Skip,Step,,,,,,,,,
+sorting,Consonant Blends ST SP SK,Sort the letters to spell STAR!,p2_eng_m9_q4_img.webp,p2_eng_m9_q4_prompt.mp3,1,,,,,,,,🔤 ST,Blend Start 🔤,🔤 A,Vowel 🔤,🔤 R,Ending Sound 🔤
+sorting,Consonant Blends ST SP SK,Match consonant blend words to pictures!,p2_eng_m9_q5_img.webp,p2_eng_m9_q5_prompt.mp3,1,,,,,,,,⭐ Star,Glowing Star ⭐,🌀 Spin,Spinning Wheel 🌀,🦘 Skip,Skipping Rope 🦘
+sorting,Consonant Blends ST SP SK,Sort words by consonant blend type!,p2_eng_m9_q6_img.webp,p2_eng_m9_q6_prompt.mp3,1,,,,,,,,⭐ Star,ST Blend ⭐,🌀 Spin,SP Blend 🌀,🦘 Skip,SK Blend 🦘

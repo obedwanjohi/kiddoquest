@@ -1,9 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Bible Heroes Master,Who built the giant ark and brought animals two by two?,master_noah_ark.webp,audio_q1.mp3,1,Noah,David,Jonah,,,1,,,,,,,
-multiple_choice,Bible Heroes Master,Which young hero defeated giant Goliath with a sling?,master_david_sling.webp,audio_q2.mp3,1,David,Daniel,Samuel,,,1,,,,,,,
-multiple_choice,Bible Heroes Master,Who prayed to God and stayed safe in the lions' den?,master_daniel_lions.webp,audio_q3.mp3,1,Daniel,Moses,Joseph,,,1,,,,,,,
-multiple_choice,Bible Heroes Master,Touch the shiny Bible Heroes Master Trophy!,master_heroes_trophy.webp,audio_q4.mp3,1,🏆,Toy Box,Hat,,,1,,,,,,,
-speak_repeat,Bible Heroes Master,Say out loud clearly: BIBLE HEROES MASTER!,speak_heroes_master.webp,audio_q5.mp3,1,Bible Heroes Master,,,,,,Bible Heroes Master,,,,,,
-speak_repeat,Bible Heroes Master,Say out loud: HEROES OF FAITH AND COURAGE!,speak_heroes_faith.webp,audio_q6.mp3,1,Heroes Of Faith and Courage,,,,,,Heroes Of Faith and Courage,,,,,,
-matching,Bible Heroes Master,Match Bible heroes to stories!,,,1,,,,,,,,Noah,ARK,David,Five Smooth Stones,Daniel,Lions' Den
-matching,Bible Heroes Master,Match heroes master items!,,,1,,,,,,,,Samuel,Temple Servant,Jonah,FISH,Trophy,🏆
+multiple_choice,Bible Heroes Master,Who built the big ark?,pg_cre_m50_q1_img.webp,pg_cre_m50_q1_prompt.mp3,1,⛵ Noah,🎸 David,🐋 Jonah,🧥 Joseph,,,,,,,,,,
+multiple_choice,Bible Heroes Master,Who was kept safe with gentle lions?,pg_cre_m50_q2_img.webp,pg_cre_m50_q2_prompt.mp3,2,🧥 Joseph,🦁 Daniel,🧺 Moses,👂 Samuel,,,,,,,,,,
+multiple_choice,Bible Heroes Master,Who listened when God called at night?,pg_cre_m50_q3_img.webp,pg_cre_m50_q3_prompt.mp3,4,⛵ Noah,🎯 David,🐋 Jonah,👂 Samuel,,,,,,,,,,
+sorting,Bible Heroes Master,Sort the Bible heroes and their items!,pg_cre_m50_q4_img.webp,pg_cre_m50_q4_prompt.mp3,1,,,,,,,,⛵ Noah's Ark,Bible Hero 🏆,🪨 David's Sling,Bible Hero 🏆,🚀 Space Rocket,Not A Hero
+sorting,Bible Heroes Master,Sort more famous Bible hero stories!,pg_cre_m50_q5_img.webp,pg_cre_m50_q5_prompt.mp3,1,,,,,,,,🧺 Baby Moses Basket,Bible Story 📜,🧥 Joseph's Coat,Bible Story 📜,🤖 Robot Toy,Not A Bible Story
+sorting,Bible Heroes Master,Sort the master lesson badges!,pg_cre_m50_q6_img.webp,pg_cre_m50_q6_prompt.mp3,1,,,,,,,,🏆 Hero Master Badge,Master Badge 🏆,🌟 Trusting God,Master Badge 🏆,😠 Mean Words,Not A Badge ❌

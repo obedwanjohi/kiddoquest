@@ -1,4 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,CVC Word Family at Cat Hat,Combine sounds /c/ + /a/ + /t/! What word does it make?,cat_cvc.webp,audio_q1.mp3,1,CAT 🐱,DOG,SUN,,,1,,,,,,,
-speak_repeat,CVC Word Family at Cat Hat,Say out loud clearly: C-A-T SPELLS CAT!,cat_speak.webp,audio_q2.mp3,1,C-A-T Spells Cat,,,,,,C-A-T Spells Cat,,,,,,
-matching,CVC Word Family at Cat Hat,Match -at family words!,,,1,,,,,,C-A-T,Cat 🐱,H-A-T,Hat 🎩,M-A-T,Mat 🧹,,
+multiple_choice,CVC Word Family at Cat Hat,Which word belongs to the -at family: C + AT = ?,p1_eng_m27_q1_img.webp,p1_eng_m27_q1_prompt.mp3,1,Cat,Dog,Pig,Sun,,,,,,,,,,
+multiple_choice,CVC Word Family at Cat Hat,Which headwear belongs to the -at family: H + AT = ?,p1_eng_m27_q2_img.webp,p1_eng_m27_q2_prompt.mp3,2,Cap,Hat,Helmet,Hood,,,,,,,,,,
+multiple_choice,CVC Word Family at Cat Hat,Which furry animal belongs to the -at family: R + AT = ?,p1_eng_m27_q3_img.webp,p1_eng_m27_q3_prompt.mp3,2,Mouse,Rat,Bat,Cat,,,,,,,,,,
+sorting,CVC Word Family at Cat Hat,Sort -at family words and non-at words!,p1_eng_m27_q4_img.webp,p1_eng_m27_q4_prompt.mp3,1,,,,,,,,🐱 CAT,-at Family Word 🐈,👒 HAT,-at Family Word 👒,🐕 DOG,-og Family Word 🐕
+sorting,CVC Word Family at Cat Hat,Sort -at rhyming pairs!,p1_eng_m27_q5_img.webp,p1_eng_m27_q5_prompt.mp3,1,,,,,,,,🐱 CAT & 👒 HAT,-at Rhyme Pair 🎶,🦇 BAT & 🐀 RAT,-at Rhyme Pair 🎶,🛋️ MAT & 🐱 CAT,-at Rhyme Pair 🎶
+sorting,CVC Word Family at Cat Hat,Sort word ending rimes!,p1_eng_m27_q6_img.webp,p1_eng_m27_q6_prompt.mp3,1,,,,,,,,🔤 -AT Rime,Short A Ending 🔤,🔤 -AN Rime,Short A Ending 🔤,🔤 -IG Rime,Short I Ending 🔤
