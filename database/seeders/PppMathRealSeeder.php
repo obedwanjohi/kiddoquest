@@ -45,6 +45,21 @@ class PppMathRealSeeder extends Seeder
             ]
         );
 
+        // The kid-facing map only shows missions that belong to an AdventureWorld —
+        // a mission with no world is invisible in the UI, so every mission needs one.
+        $world = AdventureWorld::firstOrCreate(
+            ['slug' => 'leos-math-adventure'],
+            [
+                'name' => "Leo's Math Adventure",
+                'description' => 'Learn numbers, shapes, sizes, and sorting with Leo the Lion cub!',
+                'icon' => '🦁',
+                'theme_color' => '#F59E0B',
+                'subject_id' => $subject->id,
+                'sort_order' => 1,
+                'is_locked' => false,
+            ]
+        );
+
         $missions = [
             1 => ['title' => 'Match the Same', 'csv' => 'PG-MATH-M01_Match_the_Same.csv'],
             2 => ['title' => 'Find the Different One', 'csv' => 'PG-MATH-M02_Find_the_Different_One.csv'],
@@ -88,6 +103,7 @@ class PppMathRealSeeder extends Seeder
                 ['slug' => $slug],
                 [
                     'lesson_id' => $lesson->id,
+                    'adventure_world_id' => $world->id,
                     'question_bank_id' => $result['bank']->id,
                     'title' => $data['title'],
                     'display_title' => $data['title'],
