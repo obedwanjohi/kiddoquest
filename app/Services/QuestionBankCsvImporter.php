@@ -180,8 +180,13 @@ class QuestionBankCsvImporter
 
         fclose($handle);
 
+        // If every row threw (e.g. a bad fallback query, a bad media lookup), the CSV itself
+        // parsed fine but nothing was actually imported — that must not be reported as success.
+        $success = $importedCount > 0 || empty($errors);
+
         return [
-            'success' => true,
+            'success' => $success,
+            'message' => $success ? null : 'All rows failed to import: ' . implode(' | ', array_slice($errors, 0, 5)),
             'bank' => $bank,
             'imported_count' => $importedCount,
             'errors' => $errors,
@@ -253,9 +258,10 @@ class QuestionBankCsvImporter
             return $mediaMap->get($nameWithoutExt . '.jpg')->url;
         }
 
-        // 3. Match by original filename attribute in media records
-        $mediaByOrig = \App\Models\Media::where('original_filename', 'ilike', "{$nameWithoutExt}%")
-            ->orWhere('file_name', 'ilike', "{$nameWithoutExt}%")
+        // 3. Fuzzy match by file_name in media records ('original_filename' is not a real
+        // column on this table — querying it threw on every row that reached this far,
+        // silently failing the whole CSV import without raising success=false).
+        $mediaByOrig = \App\Models\Media::where('file_name', 'ilike', "{$nameWithoutExt}%")
             ->first();
 
         if ($mediaByOrig) {
