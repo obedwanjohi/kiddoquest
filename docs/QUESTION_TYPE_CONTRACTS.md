@@ -23,17 +23,24 @@ Same rendering as multiple_choice (reuses the exact same template). Options are 
 choices; `is_correct` on the right one.
 
 ## matching (QT-03)
-**One `QuestionOption` per PAIR — never two.** `content_type`/paired-rows are NOT used by the
-frontend at all (`hasMatchKeys` only checks `option.match_key` truthiness across the flat list).
-- `text` (or `image`) = the LEFT card's content for that pair.
-- `match_key` = a single string **`"<left label> <right label>"`** — e.g. `"🐶 Puppy"`. The
-  engine strips the left label as a prefix to derive the right-side display text.
-- **The right column is text-only — `image` is hardcoded `null` there.** There is currently NO way
-  to show an image on the right side. A "match this image to its identical twin image" activity
-  (two images, nothing textual) is **not representable** in the current engine — don't seed that
-  shape; either give the right side a textual name/label, or this needs a frontend change first.
-- If NO option has `match_key`, it falls back to splitting by `is_correct` (false→left, true→right)
-  — a different, weaker convention; avoid relying on it for new content.
+Two supported conventions — pick ONE per question, don't mix:
+
+**A. Paired-rows (use this for image-to-image, image-to-text, or text-to-text pairs — the only
+convention that can show a real image on BOTH sides, fixed Dec 2026):**
+- **Two `QuestionOption` rows per pair** — one `content_type: 'left'`, one `content_type: 'right'`.
+- Both share the same `match_key` (any shared string works, e.g. `"pair_1"`, `"pair_2"`...).
+- Each side keeps its own `text` and/or `image` independently — this is how "match the identical
+  image" (left = photo of a red ball, right = the same photo again) actually renders correctly.
+- For Playgroup (pre-literate children): keep `text` to single digits/letters only if used at all
+  (e.g. "1", "A") — never full words; prefer `image` on both sides.
+
+**B. Single-row-per-pair (legacy — text-label convention, right side can NEVER show an image):**
+- One `QuestionOption` per pair, no `content_type` set.
+- `match_key` = a single string **`"<left label> <right label>"`** (e.g. `"🐶 Puppy"`) — the engine
+  strips the left label as a prefix to derive the right-side display text.
+- Only use this when the right side is genuinely a short text/emoji label, never a real image.
+- If NO option has `match_key` at all, it falls back further to splitting by `is_correct`
+  (false→left, true→right) — a weaker convention; avoid relying on it for new content.
 
 ## drag_sort (QT-04) — "sort items into buckets"
 **This is the correct type for "sort by color/size into bins", not `matching`.**

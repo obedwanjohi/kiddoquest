@@ -575,6 +575,33 @@ function quizEngine(config) {
             this.matchedPairs = [];
             this.matchWrongPair = null;
 
+            // Paired-rows convention: one option per SIDE (content_type 'left'/'right'), joined by
+            // a shared match_key (e.g. "pair_1"). Each side keeps its own image/text — this is the
+            // only convention that supports a real image on the right column too.
+            const leftOpts = this.currentQuestion.options.filter(o => o.content_type === 'left');
+            const rightOpts = this.currentQuestion.options.filter(o => o.content_type === 'right');
+
+            if (leftOpts.length > 0 && leftOpts.length === rightOpts.length) {
+                this.matchLeftItems = leftOpts.map((o, i) => ({
+                    text: o.text,
+                    image: o.image,
+                    matchKey: (o.match_key || '').toString().trim().toLowerCase(),
+                    originalIndex: i,
+                }));
+
+                const rightMapped = rightOpts.map((o, i) => ({
+                    text: o.text,
+                    image: o.image,
+                    matchKey: (o.match_key || '').toString().trim().toLowerCase(),
+                    originalIndex: i,
+                }));
+
+                this.matchRightItems = this.shuffleArray([...rightMapped]);
+                return;
+            }
+
+            // Single-row-per-pair convention: match_key = "<left label> <right label>" as one
+            // string (e.g. "🐶 Puppy") — right side is always text-derived, never an image.
             const hasMatchKeys = this.currentQuestion.options.some(o => o.match_key || o.matchKey);
 
             if (hasMatchKeys) {
