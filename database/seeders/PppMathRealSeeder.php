@@ -33,6 +33,18 @@ class PppMathRealSeeder extends Seeder
             return;
         }
 
+        $topicName = 'Same, Different, Sizes & Sorting (Missions 1 to 5)';
+        $topic = Topic::firstOrCreate(
+            ['slug' => Str::slug($topicName)],
+            [
+                'subject_id' => $subject->id,
+                'name' => $topicName,
+                'description' => "Strand: {$topicName}",
+                'sort_order' => 1,
+                'status' => 'published',
+            ]
+        );
+
         $missions = [
             1 => ['title' => 'Match the Same', 'csv' => 'PG-MATH-M01_Match_the_Same.csv'],
             2 => ['title' => 'Find the Different One', 'csv' => 'PG-MATH-M02_Find_the_Different_One.csv'],
@@ -48,7 +60,7 @@ class PppMathRealSeeder extends Seeder
 
             $lesson = Lesson::firstOrCreate(
                 ['slug' => $slug],
-                ['title' => $data['title'], 'sort_order' => $num]
+                ['topic_id' => $topic->id, 'title' => $data['title'], 'sort_order' => $num]
             );
 
             // Clear this mission's OWN previous question bank before re-importing, so re-running
