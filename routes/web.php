@@ -544,18 +544,44 @@ Route::prefix('admin')->name('admin.')->middleware('admin.auth')->group(function
 
     // Disposable question-type test missions (pattern_completion, count_and_tap, fill_in_blank)
     Route::get('/seed-qt-tests', function() {
-        \Illuminate\Support\Facades\Artisan::call('db:seed', ['--class' => 'QtTypeTestSeeder', '--force' => true]);
-        return redirect()->route('admin.adventure-worlds.index')->with('success', '🧪 Question-type test missions seeded! Look for "QT Type Tests" world.');
+        try {
+            $exitCode = \Illuminate\Support\Facades\Artisan::call('db:seed', ['--class' => 'QtTypeTestSeeder', '--force' => true]);
+            $output = \Illuminate\Support\Facades\Artisan::output();
+        } catch (\Throwable $e) {
+            return '<h1>❌ Seeding threw an exception</h1><pre>' . htmlspecialchars($e->getMessage() . "\n\n" . $e->getTraceAsString()) . '</pre>';
+        }
+
+        if ($exitCode !== 0) {
+            return '<h1>❌ Seeding failed (exit code ' . $exitCode . ')</h1><pre>' . htmlspecialchars($output) . '</pre>';
+        }
+
+        return '<h1>✅ Seeding ran (exit 0)</h1><pre>' . htmlspecialchars($output) . '</pre><p><a href="' . route('admin.adventure-worlds.index') . '">Go to Adventure Worlds</a></p>';
     })->name('admin.seed-qt-tests');
 
     // Fast Dedicated Playgroup Math Seeder
     Route::get('/seed-math', function() {
-        \Illuminate\Support\Facades\Artisan::call('db:seed', ['--class' => 'PppMathRealSeeder', '--force' => true]);
-        return redirect()->route('admin.adventure-worlds.index')->with('success', '✨ Playgroup Mathematics missions 1-5 seeded successfully!');
+        try {
+            $exitCode = \Illuminate\Support\Facades\Artisan::call('db:seed', ['--class' => 'PppMathRealSeeder', '--force' => true]);
+            $output = \Illuminate\Support\Facades\Artisan::output();
+        } catch (\Throwable $e) {
+            return '<h1>❌ Seeding threw an exception</h1><pre>' . htmlspecialchars($e->getMessage() . "\n\n" . $e->getTraceAsString()) . '</pre>';
+        }
+        if ($exitCode !== 0) {
+            return '<h1>❌ Seeding failed (exit code ' . $exitCode . ')</h1><pre>' . htmlspecialchars($output) . '</pre>';
+        }
+        return redirect()->route('admin.adventure-worlds.index')->with('success', '✨ Playgroup Mathematics missions 1-5 seeded successfully! Output: ' . $output);
     })->name('admin.seed-math');
 
     Route::get('/seed-worlds', function() {
-        \Illuminate\Support\Facades\Artisan::call('db:seed', ['--class' => 'PppMathRealSeeder', '--force' => true]);
+        try {
+            $exitCode = \Illuminate\Support\Facades\Artisan::call('db:seed', ['--class' => 'PppMathRealSeeder', '--force' => true]);
+            $output = \Illuminate\Support\Facades\Artisan::output();
+        } catch (\Throwable $e) {
+            return '<h1>❌ Seeding threw an exception</h1><pre>' . htmlspecialchars($e->getMessage() . "\n\n" . $e->getTraceAsString()) . '</pre>';
+        }
+        if ($exitCode !== 0) {
+            return '<h1>❌ Seeding failed (exit code ' . $exitCode . ')</h1><pre>' . htmlspecialchars($output) . '</pre>';
+        }
         return redirect()->route('admin.adventure-worlds.index')->with('success', '✨ Playgroup Mathematics missions 1-5 & media seeded successfully!');
     })->name('adventure-worlds.seed');
     Route::post('/adventure-worlds/{world}/move', [App\Http\Controllers\Admin\AdventureWorldController::class, 'move'])->name('adventure-worlds.move');
