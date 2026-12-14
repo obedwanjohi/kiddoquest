@@ -116,12 +116,16 @@ class QuestionBankCsvImporter
                 // Map legacy/alias slugs
                 if ($qTypeSlug === 'tap_answer' || $qTypeSlug === 'listen_choose') {
                     $qTypeSlug = 'multiple_choice';
-                } elseif ($qTypeSlug === 'pattern') {
+                } elseif ($qTypeSlug === 'pattern' || $qTypeSlug === 'pattern_completion') {
                     $qTypeSlug = 'complete_pattern';
                 } elseif ($qTypeSlug === 'sorting') {
                     // CSV authors use "sorting" for pair_N_left/right exercises (sort into bins,
                     // match by size, etc.) — structurally identical to "matching" rows.
                     $qTypeSlug = 'matching';
+                } elseif ($qTypeSlug === 'count_and_tap') {
+                    $qTypeSlug = 'count_objects';
+                } elseif ($qTypeSlug === 'fill_in_blank') {
+                    $qTypeSlug = 'fill_blank';
                 }
 
                 $quizType = $quizTypes->get($qTypeSlug) ?? $quizTypes->first();

@@ -542,6 +542,12 @@ Route::get('/seed-tracing', function(\Illuminate\Http\Request $request) {
 Route::prefix('admin')->name('admin.')->middleware('admin.auth')->group(function () {
     Route::get('/dashboard', [App\Http\Controllers\Admin\AdminDashboardController::class, 'index'])->name('dashboard');
 
+    // Disposable question-type test missions (pattern_completion, count_and_tap, fill_in_blank)
+    Route::get('/seed-qt-tests', function() {
+        \Illuminate\Support\Facades\Artisan::call('db:seed', ['--class' => 'QtTypeTestSeeder', '--force' => true]);
+        return redirect()->route('admin.adventure-worlds.index')->with('success', '🧪 Question-type test missions seeded! Look for "QT Type Tests" world.');
+    })->name('admin.seed-qt-tests');
+
     // Fast Dedicated Playgroup Math Seeder
     Route::get('/seed-math', function() {
         \Illuminate\Support\Facades\Artisan::call('db:seed', ['--class' => 'PppMathRealSeeder', '--force' => true]);
