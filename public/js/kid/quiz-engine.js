@@ -73,12 +73,21 @@ function quizEngine(config) {
         speakTargetWord: '',      // the word the child must say
         speakLastHeard: '',       // last transcript received
 
-        // Tracing (QT-12) — practice only (no scoring)
+        // Tracing (QT-12) — practice only, never blocks advancing, but now scored
+        // for honest feedback (stars + live %) instead of an always-perfect result.
         tracingStrokes: 0,        // how many strokes the child drew
         tracingStatus: '',        // status message
         tracingCompleted: false,  // question done
         tracingCanvasEl: null,    // canvas DOM reference
         tracingDemoPlaying: false, // animated demo is playing
+        tracingHasTarget: false,   // false for image-based tracing (no scorable target)
+        tracingTargetMask: null,   // Uint8Array — which canvas pixels belong to the character
+        tracingTargetTotal: 0,      // how many pixels are in the target mask
+        tracingCoverage: 0,          // 0-100 — % of the character the child has traced over
+        tracingAccuracy: 0,           // 0-100 — % of the child's own ink that landed on the character
+        tracingScore: 0,               // 0-100 — combined live score, drives the progress ring
+        tracingStars: 0,                // 0-3 — stars earned this attempt
+        tracingShowResult: false,        // show the result card overlay
 
         // Spot / Find (QT-13)
         spotFoundIndices: [],     // indices of options tapped correctly so far
@@ -201,7 +210,8 @@ function quizEngine(config) {
                 this.tracingStatus = '✏️ Trace with your finger!';
                 this.tracingCompleted = false;
                 this.tracingDemoPlaying = false;
-                
+                this.initTracingTarget();
+
                 // Redraw the canvas for the new letter/number if it already exists
                 if (this.tracingCanvasEl) {
                     this.$nextTick(() => {
@@ -1753,7 +1763,11 @@ function quizEngine(config) {
         },
 
         // ---- TRACING (QT-12) — PRACTICE ONLY (no scoring) ----
-        // Kids trace freely for practice. No accuracy judgment, no auto-complete.
+        // Kids trace freely for practice — it never blocks advancing. But the
+        // child's own strokes are now scored against the character's shape
+        // (pixel-coverage, see initTracingTarget/updateTracingScore below) so
+        // the live ring and the final stars reflect how close the trace was,
+        // instead of always showing a perfect result.
         // A "Watch How!" button plays an animated stroke demo.
         // The child taps "I'm Done!" when finished — always encouraging.
 
@@ -1765,6 +1779,7 @@ function quizEngine(config) {
                 canvasEl.height = size;
                 this.tracingCanvasEl = canvasEl;
                 this.drawTracingGuide(ctx, size);
+                this.initTracingTarget();
 
                 // Event listeners for touch + mouse
                 let isDrawing = false;
@@ -1796,7 +1811,10 @@ function quizEngine(config) {
                     e.preventDefault(); isDrawing = false;
                     this.tracingStrokes++;
                     lastPos = null;
-                    // Encouraging feedback (no judgment!)
+                    this.updateTracingScore();
+
+                    // Status stays encouraging regardless of score — only the live
+                    // ring and the final result card show the real number.
                     if (this.tracingStrokes === 1) {
                         this.tracingStatus = '✏️ Great! Keep going!';
                     } else {
@@ -1830,18 +1848,7 @@ function quizEngine(config) {
             }
 
             // Otherwise, draw the text guide
-            let character = this.currentQuestion.metadata?.character;
-            if (!character) {
-                const p = this.currentQuestion.prompt || '';
-                if (p.length > 0 && p.length <= 5) {
-                    character = p;
-                } else {
-                    // Try to guess from prompt like "Trace the letter B" or "Trace number 5"
-                    const promptMatch = p.match(/(?:letter|number)\s+([a-zA-Z0-9])/i) 
-                                     || p.match(/trace\s+([a-zA-Z0-9])/i);
-                    character = promptMatch ? promptMatch[1].toUpperCase() : 'A';
-                }
-            }
+            const character = this.getTracingCharacter();
 
             const fontSize = 200;
             const cx = size / 2;
@@ -1863,6 +1870,104 @@ function quizEngine(config) {
 
             // Restore child stroke style
             ctx.strokeStyle = '#7C3AED';
+        },
+
+        // Resolve the character being traced (uppercase letter, lowercase letter,
+        // or digit) from metadata, or guess it from the prompt text as a fallback.
+        getTracingCharacter() {
+            let character = this.currentQuestion.metadata?.character;
+            if (!character) {
+                const p = this.currentQuestion.prompt || '';
+                if (p.length > 0 && p.length <= 5) {
+                    character = p;
+                } else {
+                    const promptMatch = p.match(/(?:letter|number)\s+([a-zA-Z0-9])/i)
+                                     || p.match(/trace\s+([a-zA-Z0-9])/i);
+                    character = promptMatch ? promptMatch[1].toUpperCase() : 'A';
+                }
+            }
+            return character;
+        },
+
+        // ---- SCORED TRACING (pixel-coverage accuracy) ----
+        // The target mask is just the character rendered solid on an offscreen
+        // canvas, generalizing to any letter/number for free (no hand-authored
+        // paths needed). The child's ink is a known solid color (#7C3AED), so a
+        // tight color match on the real canvas tells us which pixels they drew —
+        // comparing those against the mask gives both a coverage % (how much of
+        // the letter they traced) and an accuracy % (how much of their ink
+        // actually landed on it).
+        computeTracingTargetMask(character, size) {
+            const off = document.createElement('canvas');
+            off.width = size;
+            off.height = size;
+            const octx = off.getContext('2d');
+            octx.clearRect(0, 0, size, size);
+            octx.font = 'bold 200px Arial, sans-serif';
+            octx.textAlign = 'center';
+            octx.textBaseline = 'middle';
+            octx.lineWidth = 34; // generous tolerance for little fingers
+            octx.lineCap = 'round';
+            octx.lineJoin = 'round';
+            octx.strokeStyle = '#000';
+            octx.strokeText(character, size / 2, size / 2 + 10);
+
+            const data = octx.getImageData(0, 0, size, size).data;
+            const mask = new Uint8Array(size * size);
+            let total = 0;
+            for (let p = 0, i = 0; i < data.length; i += 4, p++) {
+                if (data[i + 3] > 40) {
+                    mask[p] = 1;
+                    total++;
+                }
+            }
+            return { mask, total };
+        },
+
+        // Builds (or clears) the scoring target for the current question, and
+        // resets the score/result state — called whenever a tracing question starts.
+        initTracingTarget() {
+            this.tracingHasTarget = !this.currentQuestion.image;
+            this.tracingCoverage = 0;
+            this.tracingAccuracy = 0;
+            this.tracingScore = 0;
+            this.tracingStars = 0;
+            this.tracingShowResult = false;
+
+            if (this.tracingHasTarget) {
+                const { mask, total } = this.computeTracingTargetMask(this.getTracingCharacter(), 300);
+                this.tracingTargetMask = mask;
+                this.tracingTargetTotal = total;
+            } else {
+                this.tracingTargetMask = null;
+                this.tracingTargetTotal = 0;
+            }
+        },
+
+        // Live recompute after every stroke — cheap at 300x300, so safe to call often.
+        updateTracingScore() {
+            if (!this.tracingHasTarget || !this.tracingCanvasEl || !this.tracingTargetMask) return;
+
+            const size = 300;
+            const ctx = this.tracingCanvasEl.getContext('2d');
+            const data = ctx.getImageData(0, 0, size, size).data;
+
+            let drawnTotal = 0;
+            let covered = 0;
+            for (let p = 0, i = 0; i < data.length; i += 4, p++) {
+                const r = data[i], g = data[i + 1], b = data[i + 2], a = data[i + 3];
+                // Child's ink is solid #7C3AED (124, 58, 237) — distinct enough from
+                // the guide's faint fill / light dashed outline for a tight match.
+                const isChildInk = a > 180 && Math.abs(r - 124) < 30 && Math.abs(g - 58) < 30 && Math.abs(b - 237) < 30;
+                if (isChildInk) {
+                    drawnTotal++;
+                    if (this.tracingTargetMask[p]) covered++;
+                }
+            }
+
+            this.tracingCoverage = this.tracingTargetTotal > 0 ? Math.round((covered / this.tracingTargetTotal) * 100) : 0;
+            this.tracingAccuracy = drawnTotal > 0 ? Math.round((covered / drawnTotal) * 100) : 0;
+            this.tracingScore = Math.round(this.tracingCoverage * 0.6 + this.tracingAccuracy * 0.4);
         },
 
         // ---- STROKE PATHS (real writing order) ----
@@ -1911,12 +2016,7 @@ function quizEngine(config) {
 
             const ctx = this.tracingCanvasEl.getContext('2d');
             const size = 300;
-            let character = this.currentQuestion.metadata?.character;
-            if (!character) {
-                const promptMatch = this.currentQuestion.prompt?.match(/(?:letter|number)\s+([a-zA-Z0-9])/i) 
-                                 || this.currentQuestion.prompt?.match(/trace\s+([a-zA-Z0-9])/i);
-                character = promptMatch ? promptMatch[1].toUpperCase() : 'A';
-            }
+            const character = this.getTracingCharacter();
 
             // Get stroke paths; fall back to a simple down-stroke if undefined
             const allPaths = this.tracingStrokePaths();
@@ -2013,6 +2113,9 @@ function quizEngine(config) {
                         this.drawTracingGuide(ctx, size);
                         this.tracingDemoPlaying = false;
                         this.tracingStrokes = 0;
+                        this.tracingCoverage = 0;
+                        this.tracingAccuracy = 0;
+                        this.tracingScore = 0;
                         this.tracingStatus = '✏️ Now you try!';
                     }, 900);
                 }
@@ -2027,24 +2130,45 @@ function quizEngine(config) {
             const size = 300;
             this.drawTracingGuide(ctx, size);
             this.tracingStrokes = 0;
+            this.tracingCoverage = 0;
+            this.tracingAccuracy = 0;
+            this.tracingScore = 0;
             this.tracingStatus = '✏️ Try again!';
         },
 
-        // "I'm Done!" — always encouraging, no score (practice activity)
+        // "I'm Done!" — never blocks advancing (practice activity), but the
+        // result is now honest: stars and message scale with how closely the
+        // child actually traced the character, via a result card reveal.
         doneTracing() {
             if (this.answered) return;
             this.resetIdleTimer();
+            this.updateTracingScore();
+
+            // Image-based tracing has no scorable target — always full marks.
+            const score = this.tracingHasTarget ? this.tracingScore : 100;
+            this.tracingScore = score;
+            this.tracingStars = score >= 75 ? 3 : (score >= 45 ? 2 : 1);
+
+            const messages = {
+                3: ['Perfect tracing! 🌟', 'Wow, amazing! 🏆', 'You nailed it! ✨'],
+                2: ['Great job! Keep practicing! ⭐', 'Nice tracing! 👏', 'Getting so good at this! 💪'],
+                1: ['Good try! Trace along the dashed line next time! 💪', "Keep practicing — you'll get it! 🌱", 'Nice start! Follow the lines next time! ✏️'],
+            };
+            const pool = messages[this.tracingStars];
+            const message = pool[Math.floor(Math.random() * pool.length)];
+
             this.tracingCompleted = true;
             this.answered = true;
             this.leoCelebrating = true;
-            this.leoMessage = 'Great practice! ✏️ Try on paper too! 📝';
+            this.leoMessage = message;
+            this.tracingShowResult = true;
 
             if (window.KidQuizEvents) {
                 window.KidQuizEvents.emit(window.KidQuizEvents.EVENTS.ANSWER_CORRECT, {
                     index: -1, firstTry: true,
                 });
             }
-            this.spawnConfetti(15);
+            this.spawnConfetti(this.tracingStars >= 2 ? 20 : 10);
 
             this.answerLog.push({
                 question_id: this.currentQuestion.id,
@@ -2052,9 +2176,14 @@ function quizEngine(config) {
                 type: 'tracing',
                 practice: true,
                 strokes: this.tracingStrokes,
+                score: score,
+                stars: this.tracingStars,
             });
 
-            setTimeout(() => { this.nextQuestion(); }, 2000);
+            setTimeout(() => { this.leoCelebrating = false; }, 700);
+
+            // ✨ AUTO-ADVANCE after 2.8s — gives the result card time to land
+            setTimeout(() => { this.nextQuestion(); }, 2800);
         },
 
         // ---- SUBMIT QUIZ (via AJAX JSON POST -> Returns HTTP 200 OK) ----
