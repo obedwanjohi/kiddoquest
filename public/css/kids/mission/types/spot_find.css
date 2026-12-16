@@ -1,0 +1,96 @@
+/* SPOT & FIND STYLES */
+
+.spot-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+}
+
+.spot-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    width: 100%;
+    max-width: 420px;
+}
+
+.spot-tile {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    background: white;
+    border-radius: 16px;
+    border: 3px solid #8EC5FC;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.1s, border-color 0.2s, background 0.2s;
+}
+
+.spot-tile:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 rgba(0,0,0,0.1);
+}
+
+.spot-tile.found {
+    border-color: #58cc02;
+    background: #d7ffb8;
+    pointer-events: none;
+}
+
+.spot-tile.wrong {
+    border-color: #ff4b4b;
+    background: #ffe3e3;
+    animation: spot-shake 0.4s;
+}
+
+.spot-tile:disabled {
+    pointer-events: none;
+}
+
+.spot-tile-img {
+    max-width: 70%;
+    max-height: 70%;
+    object-fit: contain;
+}
+
+.spot-tile-text {
+    font-size: 30px;
+    font-weight: 900;
+    color: #3c3c3c;
+}
+
+.spot-check {
+    position: absolute;
+    top: 4px;
+    right: 8px;
+    font-size: 20px;
+    color: #58cc02;
+    font-weight: 900;
+}
+
+.spot-progress {
+    font-size: 18px;
+    font-weight: 900;
+    color: #3c3c3c;
+}
+
+@keyframes spot-shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+}
+
+/* Landscape Tweaks */
+@media (min-width: 500px) and (orientation: landscape) {
+    .spot-grid {
+        max-width: 340px;
+        gap: 8px;
+    }
+    .spot-tile-text {
+        font-size: 22px;
+    }
+}

@@ -80,6 +80,12 @@ function quizEngine(config) {
         tracingCanvasEl: null,    // canvas DOM reference
         tracingDemoPlaying: false, // animated demo is playing
 
+        // Spot / Find (QT-13)
+        spotFoundIndices: [],     // indices of options tapped correctly so far
+        spotWrongIndex: null,      // index of a currently-wrong tap, flashed then cleared
+        spotTotalTargets: 0,        // how many correct targets exist in this question
+        spotAnswered: false,
+
         // Spelling (QT-14)
         spellMode: 'tiles',       // 'tiles' (easy tier) or 'keyboard' (medium/hard tier)
         spellWord: '',             // target word, lowercase letters only
@@ -207,6 +213,11 @@ function quizEngine(config) {
             // Initialize spelling if this is a spelling question
             if (this.currentQuestion.type === 'spelling') {
                 this.initSpelling();
+            }
+
+            // Initialize spot & find if this is a spot_find question
+            if (this.currentQuestion.type === 'spot_find') {
+                this.initSpotFind();
             }
 
             if (window.KidQuizEvents) {
@@ -1206,6 +1217,177 @@ function quizEngine(config) {
 
             // ✨ AUTO-ADVANCE after reveal — give 3s to study the correct spelling
             setTimeout(() => { this.nextQuestion(); }, 3000);
+        },
+
+        // ---- MEMORY MATCH LOGIC (QT-11) ----
+        // Classic concentration game: each option becomes 2 identical face-down
+        // cards; the child flips two at a time looking for pairs.
+        initMemoryMatch() {
+            this.memoryAnswered = false;
+            this.memoryChecking = false;
+            this.memoryFlippedIndices = [];
+            this.memoryMatchedPairs = 0;
+
+            const items = this.currentQuestion.options.map((o, i) => ({
+                text: o.text, image: o.image, pairKey: i,
+            }));
+            this.memoryTotalPairs = items.length;
+
+            const cards = [];
+            items.forEach((item) => {
+                cards.push({ ...item, matched: false, flipped: false });
+                cards.push({ ...item, matched: false, flipped: false });
+            });
+            this.memoryCards = this.shuffleArray(cards);
+        },
+
+        flipMemoryCard(cardIndex) {
+            this.resetIdleTimer();
+            if (this.memoryAnswered || this.memoryChecking) return;
+            if (this.memoryCards[cardIndex].matched || this.memoryCards[cardIndex].flipped) return;
+            if (this.memoryFlippedIndices.length >= 2) return;
+
+            this.memoryCards[cardIndex].flipped = true;
+            this.memoryFlippedIndices.push(cardIndex);
+
+            if (this.memoryFlippedIndices.length === 2) {
+                this.memoryChecking = true;
+                setTimeout(() => this.checkMemoryPair(), 700);
+            }
+        },
+
+        checkMemoryPair() {
+            const [a, b] = this.memoryFlippedIndices;
+            const cardA = this.memoryCards[a];
+            const cardB = this.memoryCards[b];
+
+            if (cardA.pairKey === cardB.pairKey) {
+                cardA.matched = true;
+                cardB.matched = true;
+                this.memoryMatchedPairs++;
+                this.spawnConfetti(8);
+
+                if (window.KidQuizEvents) {
+                    window.KidQuizEvents.emit(window.KidQuizEvents.EVENTS.ANSWER_CORRECT, {
+                        index: -1, firstTry: true,
+                    });
+                }
+            } else {
+                cardA.flipped = false;
+                cardB.flipped = false;
+
+                if (window.KidQuizEvents) {
+                    window.KidQuizEvents.emit(window.KidQuizEvents.EVENTS.ANSWER_INCORRECT, {
+                        index: -1, attempts: 1,
+                    });
+                }
+            }
+
+            this.memoryFlippedIndices = [];
+            this.memoryChecking = false;
+
+            if (this.memoryMatchedPairs === this.memoryTotalPairs) {
+                this.finishMemoryMatch();
+            }
+        },
+
+        finishMemoryMatch() {
+            this.memoryAnswered = true;
+            this.answered = true;
+            this.score++;
+            this.leoCelebrating = true;
+            this.leoMessage = "Amazing memory! You found them all! ⭐";
+
+            this.answerLog.push({
+                question_id: this.currentQuestion.id,
+                correct: true,
+                type: 'memory_match',
+            });
+
+            setTimeout(() => { this.leoCelebrating = false; }, 600);
+
+            // ✨ AUTO-ADVANCE after 2s
+            setTimeout(() => { this.nextQuestion(); }, 2000);
+        },
+
+        getMemoryCardClass(cardIndex) {
+            const card = this.memoryCards[cardIndex];
+            if (card.matched) return 'matched';
+            if (card.flipped) return 'flipped';
+            return '';
+        },
+
+        // ---- SPOT & FIND LOGIC (QT-13) ----
+        // A grid of tiles; the child must tap every tile marked correct in the
+        // CSV (correct_answer holds a comma-separated list of option numbers,
+        // e.g. "1,3" finds options 1 and 3 among the tray). Wrong taps flash
+        // red and clear — no penalty, no lock-out.
+        initSpotFind() {
+            this.spotAnswered = false;
+            this.spotFoundIndices = [];
+            this.spotWrongIndex = null;
+            this.spotTotalTargets = this.currentQuestion.options.filter(o => o.is_correct).length;
+        },
+
+        tapSpotOption(index) {
+            this.resetIdleTimer();
+            if (this.spotAnswered) return;
+            if (this.spotWrongIndex !== null) return;
+            if (this.spotFoundIndices.includes(index)) return;
+
+            const option = this.currentQuestion.options[index];
+
+            if (option.is_correct) {
+                this.spotFoundIndices.push(index);
+                this.spawnConfetti(6);
+
+                if (window.KidQuizEvents) {
+                    window.KidQuizEvents.emit(window.KidQuizEvents.EVENTS.ANSWER_CORRECT, {
+                        index, firstTry: true,
+                    });
+                }
+
+                if (this.spotFoundIndices.length === this.spotTotalTargets) {
+                    this.finishSpotFind();
+                }
+            } else {
+                this.spotWrongIndex = index;
+                this.leoMessage = "Not that one — look again! 👀";
+
+                if (window.KidQuizEvents) {
+                    window.KidQuizEvents.emit(window.KidQuizEvents.EVENTS.ANSWER_INCORRECT, {
+                        index, attempts: 1,
+                    });
+                }
+
+                setTimeout(() => { this.spotWrongIndex = null; }, 600);
+            }
+        },
+
+        finishSpotFind() {
+            this.spotAnswered = true;
+            this.answered = true;
+            this.score++;
+            this.leoCelebrating = true;
+            this.leoMessage = "You found them all! Amazing eyes! ⭐";
+
+            this.answerLog.push({
+                question_id: this.currentQuestion.id,
+                found: [...this.spotFoundIndices],
+                correct: true,
+                type: 'spot_find',
+            });
+
+            setTimeout(() => { this.leoCelebrating = false; }, 600);
+
+            // ✨ AUTO-ADVANCE after 2s
+            setTimeout(() => { this.nextQuestion(); }, 2000);
+        },
+
+        getSpotOptionClass(index) {
+            if (this.spotFoundIndices.includes(index)) return 'found';
+            if (this.spotWrongIndex === index) return 'wrong';
+            return '';
         },
 
         // ---- SPEAK & REPEAT LOGIC (QT-07) ----

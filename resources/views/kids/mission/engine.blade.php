@@ -13,6 +13,8 @@
 <link rel="stylesheet" href="{{ asset('css/kids/mission/types/tracing.css') }}?v={{ time() }}">
 <link rel="stylesheet" href="{{ asset('css/kids/mission/types/speak_repeat.css') }}?v={{ time() }}">
 <link rel="stylesheet" href="{{ asset('css/kids/mission/types/spelling.css') }}?v={{ time() }}">
+<link rel="stylesheet" href="{{ asset('css/kids/mission/types/memory_match.css') }}?v={{ time() }}">
+<link rel="stylesheet" href="{{ asset('css/kids/mission/types/spot_find.css') }}?v={{ time() }}">
 @endpush
 
 @section('kid-content')
@@ -143,6 +145,8 @@
                 @include('kids.mission.types.tracing')
                 @include('kids.mission.types.speak_repeat')
                 @include('kids.mission.types.spelling')
+                @include('kids.mission.types.memory_match')
+                @include('kids.mission.types.spot_find')
                 <!-- OTHER QUESTION TYPES WILL GO HERE LATER -->
                 <template x-if="!['multiple_choice','tap_answer','listen_choose','fill_blank','drag_sequence','drag_sort','matching','true_false','pattern','count_objects','count-objects','tracing','speak_repeat','speak-repeat'].includes(currentQuestion.type)">
                     <div style="text-align:center; padding: 20px;">

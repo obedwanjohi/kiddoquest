@@ -430,6 +430,28 @@ class QuestionBankCsvImporter
             return;
         }
 
+        if ($type === 'spot_find') {
+            // Multi-correct: correct_answer holds a comma-separated list of option
+            // numbers (e.g. "1,3") — every other option is a distractor.
+            $correctIndexes = array_map('trim', explode(',', $correctAnswer));
+
+            for ($i = 1; $i <= 6; $i++) {
+                $val = $data["option_{$i}"] ?? $data["item_{$i}"] ?? null;
+
+                if ($val !== null && $val !== '') {
+                    $isImg = $this->isImageValue($val);
+                    QuestionOption::create([
+                        'question_id' => $question->id,
+                        'text_value' => $isImg ? null : $val,
+                        'image_url' => $isImg ? $this->resolveMediaUrl($val, $mediaMap) : null,
+                        'is_correct' => in_array((string) $i, $correctIndexes),
+                        'sort_order' => $i,
+                    ]);
+                }
+            }
+            return;
+        }
+
         // Standard 4-Option Layout (multiple_choice, count_objects, complete_pattern, fill_blank, drag_sequence, etc.)
         for ($i = 1; $i <= 4; $i++) {
             $val = $data["option_{$i}"] ?? $data["item_{$i}"] ?? null;

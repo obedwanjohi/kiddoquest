@@ -53,6 +53,18 @@ class QtTypeTestSeeder extends Seeder
                 'csv' => 'test_spelling.csv',
                 'video' => '/videos/ppp_math/movie_01.mp4',
             ],
+            [
+                'title' => 'QT Test — Memory Match',
+                'subject_slug' => Str::slug('Language & Phonics Activities') . '-pp2',
+                'csv' => 'test_memory_match.csv',
+                'video' => '/videos/ppp_math/movie_01.mp4',
+            ],
+            [
+                'title' => 'QT Test — Spot & Find',
+                'subject_slug' => Str::slug('Language & Phonics Activities') . '-pp2',
+                'csv' => 'test_spot_find.csv',
+                'video' => '/videos/ppp_math/movie_01.mp4',
+            ],
         ];
 
         $importer = new QuestionBankCsvImporter();

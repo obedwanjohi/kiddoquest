@@ -109,15 +109,18 @@ Route::get('/purge-cre-db', function() {
 });
 
 Route::get('/seed-speak-repeat', function(\Illuminate\Http\Request $request) {
-    $tier = $request->query('tier'); // easy, medium, hard, all
+    $tier = $request->query('tier'); // easy, medium, hard, or omit for all three
     $seeder = new \Database\Seeders\SpeakRepeatWorldSeeder();
     $seeder->run($tier);
 
+    // One mission per tier (not 10) — each holds a handful of words, all using
+    // real, already-existing images so nothing is broken. Scaling to more words
+    // per tier is a content pass (new word list + new images), same as Spelling's.
     $tierLabel = match($tier) {
-        'easy' => '🟢 Easy Tier (Missions 1 to 10)',
-        'medium' => '🟡 Medium Tier (Missions 11 to 20)',
-        'hard' => '🔴 Hard Tier (Missions 21 to 30)',
-        default => '🎉 All 30 Vocabulary Missions (Easy, Medium, Hard)',
+        'easy' => '🟢 Easy Tier (Cat, Cow, Pig, Sun)',
+        'medium' => '🟡 Medium Tier (Apple, Banana, Grape, Lion)',
+        'hard' => '🔴 Hard Tier (Elephant, Monkey, Tiger)',
+        default => '🎉 All 3 Tiers (Easy, Medium, Hard)',
     };
 
     return "<h1>🎙️ Speak & Repeat Safari — {$tierLabel} Seeded Successfully!</h1><p>👉 <a href='/kids'>Click here to play & test pronunciation</a></p>";

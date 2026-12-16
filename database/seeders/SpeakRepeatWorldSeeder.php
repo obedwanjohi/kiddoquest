@@ -17,9 +17,45 @@ use Illuminate\Support\Str;
 
 class SpeakRepeatWorldSeeder extends Seeder
 {
+    /**
+     * Difficulty tiers, not grade levels — same cross-level world for every child.
+     * Each word uses a real, already-existing image (no new assets generated here).
+     */
+    protected array $tiers = [
+        'easy' => [
+            'title' => '🟢 Easy — Animals & Objects 🎙️',
+            'display_title' => "Say 'Cat', 'Cow', 'Pig' & 'Sun'",
+            'words' => [
+                ['word' => 'Cat', 'image' => '/images/speak/cat.jpg'],
+                ['word' => 'Cow', 'image' => '/images/speak/cow.jpg'],
+                ['word' => 'Pig', 'image' => '/images/test_assets/pig.png'],
+                ['word' => 'Sun', 'image' => '/images/test_assets/sun.png'],
+            ],
+        ],
+        'medium' => [
+            'title' => '🟡 Medium — Fruits & Animals 🎙️',
+            'display_title' => "Say 'Apple', 'Banana', 'Grape' & 'Lion'",
+            'words' => [
+                ['word' => 'Apple', 'image' => '/images/test_assets/apple.png'],
+                ['word' => 'Banana', 'image' => '/images/test_assets/banana.png'],
+                ['word' => 'Grape', 'image' => '/images/test_assets/grape.png'],
+                ['word' => 'Lion', 'image' => '/images/test_assets/lion.png'],
+            ],
+        ],
+        'hard' => [
+            'title' => '🔴 Hard — Big Animals 🎙️',
+            'display_title' => "Say 'Elephant', 'Monkey' & 'Tiger'",
+            'words' => [
+                ['word' => 'Elephant', 'image' => '/images/test_assets/elephant.png'],
+                ['word' => 'Monkey', 'image' => '/images/test_assets/monkey.png'],
+                ['word' => 'Tiger', 'image' => '/images/test_assets/tiger.png'],
+            ],
+        ],
+    ];
+
     public function run(?string $tier = null): void
     {
-        $pgLevel = \App\Models\Level::where('code', 'PG')->first() 
+        $pgLevel = \App\Models\Level::where('code', 'PG')->first()
             ?? \App\Models\Level::where('slug', 'like', '%play%')->first();
 
         $vocabSubject = Subject::where('slug', 'like', '%english%')
@@ -62,84 +98,87 @@ class SpeakRepeatWorldSeeder extends Seeder
 
         $speakTypeId = $speakType->id;
 
-        // 🎯 2-QUESTION PROOF OF CONCEPT FOR MISSION 1 (Cat 🐱 & Cow 🐮)
-        $title = "🟢 Easy — Animals (Cat & Cow) 🎙️";
+        $tierOrder = ['easy' => 1, 'medium' => 2, 'hard' => 3];
+        $tiersToSeed = $tier ? [$tier => $this->tiers[$tier] ?? null] : $this->tiers;
 
-        $qBank = QuestionBank::firstOrCreate(
-            ['name' => "Speak & Repeat Bank — Cat & Cow"],
-            [
-                'subject_id' => $vocabSubject->id,
-                'description' => "Speak & Repeat practice for target words Cat and Cow",
-            ]
-        );
+        foreach ($tiersToSeed as $tierKey => $tierData) {
+            if (!$tierData) {
+                $this->command?->warn("Unknown Speak & Repeat tier: {$tierKey}");
+                continue;
+            }
 
-        // Wipe old questions and pivot records before seeding fresh
-        DB::table('question_bank_questions')->where('question_bank_id', $qBank->id)->delete();
-        QuizQuestion::where('question_bank_id', $qBank->id)->forceDelete();
+            $title = $tierData['title'];
+            $slug = Str::slug($title);
 
-        $lesson = Lesson::firstOrCreate(
-            ['slug' => Str::slug($title)],
-            [
-                'topic_id' => $topic->id,
-                'title' => $title,
-                'sort_order' => 1,
-            ]
-        );
+            $qBank = QuestionBank::firstOrCreate(
+                ['name' => "Speak & Repeat Bank — {$tierKey}"],
+                [
+                    'subject_id' => $vocabSubject->id,
+                    'description' => "Speak & Repeat practice — {$tierKey} tier",
+                ]
+            );
 
-        $mission = Mission::withTrashed()->updateOrCreate(
-            ['slug' => Str::slug($title)],
-            [
-                'adventure_world_id' => $speakWorld->id,
-                'lesson_id' => $lesson->id,
-                'question_bank_id' => $qBank->id,
-                'title' => $title,
-                'display_title' => "Say 'Cat' 🐱 & 'Cow' 🐮",
-                'description' => "Practice repeating 'Cat' and 'Cow' aloud!",
-                'video_url' => "/videos/vocab_m1_intro.mp4",
-                'status' => 'published',
-                'sort_order' => 1,
-                'deleted_at' => null,
-            ]
-        );
+            // Wipe old questions and pivot records before seeding fresh
+            DB::table('question_bank_questions')->where('question_bank_id', $qBank->id)->delete();
+            QuizQuestion::where('question_bank_id', $qBank->id)->forceDelete();
 
-        // --- QUESTION 1: CAT ---
-        $q1 = QuizQuestion::create([
-            'question_bank_id' => $qBank->id,
-            'quiz_type_id' => $speakTypeId,
-            'prompt' => "Listen carefully and say out loud: Cat!",
-            'prompt_audio_url' => "/audio/m11/speak_cat.mp3",
-            'prompt_image_url' => "/images/speak/cat.jpg",
-            'points' => 10,
-            'sort_order' => 1,
-        ]);
+            $lesson = Lesson::firstOrCreate(
+                ['slug' => $slug],
+                [
+                    'topic_id' => $topic->id,
+                    'title' => $title,
+                    'sort_order' => $tierOrder[$tierKey],
+                ]
+            );
 
-        QuestionOption::create([
-            'question_id' => $q1->id,
-            'text_value' => 'Cat',
-            'image_url' => '/images/speak/cat.jpg',
-            'audio_url' => '/audio/m11/speak_cat.mp3',
-            'is_correct' => true,
-            'sort_order' => 1,
-        ]);
+            $mission = Mission::withTrashed()->updateOrCreate(
+                ['slug' => $slug],
+                [
+                    'adventure_world_id' => $speakWorld->id,
+                    'lesson_id' => $lesson->id,
+                    'question_bank_id' => $qBank->id,
+                    'title' => $title,
+                    'display_title' => $tierData['display_title'],
+                    'description' => "Practice saying each word out loud! ({$tierKey} tier)",
+                    'video_url' => '/videos/ppp_math/movie_01.mp4',
+                    'status' => 'published',
+                    'sort_order' => $tierOrder[$tierKey],
+                    'pass_threshold_percent' => 60,
+                    'stars_reward' => 3,
+                    'deleted_at' => null,
+                ]
+            );
+            if ($mission->trashed()) {
+                $mission->restore();
+            }
 
-        // --- QUESTION 2: COW ---
-        $q2 = QuizQuestion::create([
-            'question_bank_id' => $qBank->id,
-            'quiz_type_id' => $speakTypeId,
-            'prompt' => "Listen carefully and say out loud: Cow!",
-            'prompt_audio_url' => "/audio/m11/speak_cow.mp3",
-            'prompt_image_url' => "/images/speak/cow.jpg",
-            'points' => 10,
-            'sort_order' => 2,
-        ]);
+            foreach ($tierData['words'] as $i => $wordData) {
+                $word = $wordData['word'];
 
-        QuestionOption::create([
-            'question_id' => $q2->id,
-            'text_value' => 'Cow',
-            'image_url' => '/images/speak/cow.jpg',
-            'audio_url' => '/audio/m11/speak_cow.mp3',
-            'is_correct' => true,
-            'sort_order' => 1,
-        ]);
+                $q = QuizQuestion::create([
+                    'question_bank_id' => $qBank->id,
+                    'quiz_type_id' => $speakTypeId,
+                    'prompt' => "Listen carefully and say out loud: {$word}!",
+                    'prompt_image_url' => $wordData['image'],
+                    'points' => 10,
+                    'sort_order' => $i + 1,
+                    'scoring_config' => ['target_word' => $word],
+                    'metadata' => ['tier' => $tierKey],
+                ]);
+
+                QuestionOption::create([
+                    'question_id' => $q->id,
+                    'text_value' => $word,
+                    'image_url' => $wordData['image'],
+                    'is_correct' => true,
+                    'sort_order' => 1,
+                ]);
+
+                // Also attach to the pivot table like the CSV importer does.
+                $qBank->assignedQuestions()->attach($q->id, ['sort_order' => $i + 1]);
+            }
+
+            $this->command?->line("  ↳ Speak & Repeat ({$tierKey}): " . count($tierData['words']) . ' words');
+        }
     }
 }

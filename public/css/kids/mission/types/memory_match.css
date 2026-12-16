@@ -1,0 +1,92 @@
+/* MEMORY MATCH STYLES */
+
+.memory-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    width: 100%;
+    max-width: 420px;
+}
+
+.memory-card {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    perspective: 600px;
+}
+
+.memory-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.4s;
+    transform-style: preserve-3d;
+}
+
+.memory-card.flipped .memory-card-inner,
+.memory-card.matched .memory-card-inner {
+    transform: rotateY(180deg);
+}
+
+.memory-card-back,
+.memory-card-front {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    backface-visibility: hidden;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.1);
+}
+
+.memory-card-back {
+    background: #1cb0f6;
+    font-size: 28px;
+}
+
+.memory-card-front {
+    background: white;
+    transform: rotateY(180deg);
+    border: 3px solid #58cc02;
+}
+
+.memory-card.matched .memory-card-front {
+    border-color: #58cc02;
+    background: #d7ffb8;
+}
+
+.memory-card-img {
+    max-width: 75%;
+    max-height: 75%;
+    object-fit: contain;
+}
+
+.memory-card-text {
+    font-size: 26px;
+    font-weight: 900;
+    color: #3c3c3c;
+}
+
+/* Landscape Tweaks */
+@media (min-width: 500px) and (orientation: landscape) {
+    .memory-grid {
+        max-width: 360px;
+        gap: 6px;
+    }
+    .memory-card-back {
+        font-size: 20px;
+    }
+    .memory-card-text {
+        font-size: 18px;
+    }
+}
