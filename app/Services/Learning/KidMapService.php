@@ -56,9 +56,11 @@ class KidMapService
                 }
             });
 
-            // Always unlock Tracing Worlds, Speak Repeat Safari & Master QA Lab for all levels
+            // Always unlock Tracing Worlds, Speak Repeat Safari, Master QA Lab & the
+            // disposable QT Type Tests world for all levels — none of these are tied
+            // to one grade, and QT Type Tests isn't real curriculum at all.
             $query->orWhereIn('slug', [
-                'line-tracing-trail', 'letter-tracing-safari', 'number-tracing-kingdom', 'speak-repeat-safari', 'master-qa-lab-world',
+                'line-tracing-trail', 'letter-tracing-safari', 'number-tracing-kingdom', 'speak-repeat-safari', 'master-qa-lab-world', 'qt-type-tests',
             ]);
 
             // Match Playgroup world slugs directly for Play Group profiles
