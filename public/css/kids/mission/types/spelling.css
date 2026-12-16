@@ -1,0 +1,192 @@
+/* SPELLING STYLES */
+
+.spell-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    align-items: center;
+}
+
+/* Word Slots */
+.spell-slots-row {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.spell-slot {
+    width: 55px;
+    height: 70px;
+    background: white;
+    border-radius: 12px;
+    border: 3px solid #8EC5FC;
+    box-shadow: inset 0 4px 0 rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.spell-slot.filled {
+    border: 3px solid #1cb0f6; /* Blue */
+    box-shadow: 0 6px 0 rgba(0,0,0,0.1);
+}
+
+.spell-slot.revealed {
+    border: 3px solid #58cc02; /* Green — the correct spelling being shown */
+    background: #d7ffb8;
+}
+
+.spell-slot-letter {
+    font-size: 32px;
+    font-weight: 900;
+    color: #3c3c3c;
+}
+
+/* Tiles Tray (Easy tier) */
+.spell-tiles-tray {
+    background: white;
+    border-radius: 25px;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.spell-tile {
+    width: 55px;
+    height: 65px;
+    background: white;
+    border-radius: 12px;
+    border: 3px solid #1cb0f6;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.1);
+    font-size: 28px;
+    font-weight: 900;
+    color: #3c3c3c;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.spell-tile:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 rgba(0,0,0,0.1);
+}
+
+.spell-tile.used {
+    opacity: 0.25;
+    pointer-events: none;
+    transform: scale(0.9);
+    box-shadow: 0 2px 0 rgba(0,0,0,0.05);
+}
+
+.spell-backspace-btn {
+    width: 55px;
+    height: 65px;
+    background: #fff0f0;
+    border-radius: 12px;
+    border: 3px solid #ff4b4b;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.1);
+    font-size: 24px;
+    color: #ff4b4b;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.spell-backspace-btn:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 rgba(0,0,0,0.1);
+}
+
+.spell-backspace-btn:disabled {
+    opacity: 0.3;
+    pointer-events: none;
+}
+
+/* Virtual Keyboard (Medium/Hard tier) */
+.spell-keyboard {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    width: 100%;
+    max-width: 480px;
+}
+
+.spell-keyboard-row {
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+.spell-key {
+    min-width: 34px;
+    height: 48px;
+    padding: 0 8px;
+    background: white;
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 4px 0 rgba(0,0,0,0.1);
+    font-size: 18px;
+    font-weight: 900;
+    color: #3c3c3c;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.spell-key:active:not(:disabled) {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 rgba(0,0,0,0.1);
+}
+
+.spell-key:disabled {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.spell-key-backspace {
+    background: #fff0f0;
+    color: #ff4b4b;
+    min-width: 50px;
+}
+
+/* Landscape Tweaks */
+@media (min-width: 500px) and (orientation: landscape) {
+    .spell-container {
+        gap: 8px;
+        justify-content: center;
+        height: 100%;
+        overflow: hidden;
+    }
+    .spell-slot {
+        width: 44px;
+        height: 56px;
+        border-width: 2px;
+    }
+    .spell-slot-letter {
+        font-size: 24px;
+    }
+    .spell-tiles-tray, .spell-tile, .spell-backspace-btn {
+        padding: 8px;
+    }
+    .spell-tile, .spell-backspace-btn {
+        width: 44px;
+        height: 52px;
+    }
+    .spell-key {
+        height: 38px;
+        min-width: 28px;
+        font-size: 15px;
+    }
+}

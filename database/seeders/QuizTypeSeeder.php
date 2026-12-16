@@ -166,6 +166,18 @@ class QuizTypeSeeder extends Seeder
                 'is_scoring_type' => true,
                 'sort_order' => 13,
             ],
+            [
+                'code' => 'QT-14',
+                'name' => 'Spelling',
+                'slug' => 'spelling',
+                'description' => 'Child builds/types the target word — letter tiles (easy tier) or a full keyboard (medium/hard tiers); wrong answers reveal the correct spelling.',
+                'icon' => '🔤',
+                'interaction_mode' => 'type',
+                'has_options' => false,
+                'has_media_prompt' => true,
+                'is_scoring_type' => true,
+                'sort_order' => 14,
+            ],
         ];
 
         foreach ($types as $type) {

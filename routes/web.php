@@ -545,6 +545,10 @@ Route::prefix('admin')->name('admin.')->middleware('admin.auth')->group(function
     // Disposable question-type test missions (pattern_completion, count_and_tap, fill_in_blank)
     Route::get('/seed-qt-tests', function() {
         try {
+            // Make sure any newly-added QuizType rows (e.g. QT-14 Spelling) exist before
+            // importing test CSVs that reference them. Idempotent — updateOrCreate by code.
+            \Illuminate\Support\Facades\Artisan::call('db:seed', ['--class' => 'QuizTypeSeeder', '--force' => true]);
+
             $exitCode = \Illuminate\Support\Facades\Artisan::call('db:seed', ['--class' => 'QtTypeTestSeeder', '--force' => true]);
             $output = \Illuminate\Support\Facades\Artisan::output();
         } catch (\Throwable $e) {

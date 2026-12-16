@@ -320,6 +320,13 @@ class QuestionBankCsvImporter
             $config['target_char'] = $data['target_letter'] ?? $data['target_char'] ?? 'A';
         } elseif ($type === 'speak_repeat') {
             $config['target_word'] = $data['target_word'] ?? ($data['prompt'] ?? 'Apple');
+        } elseif ($type === 'spelling') {
+            $config['word'] = strtolower(trim($data['target_word'] ?? ($data['prompt'] ?? 'cat')));
+            // 'tiles' (easy tier, letters already given to tap in order) or 'keyboard'
+            // (medium/hard tier, real typing). CSV column: input_mode (defaults to tiles).
+            $config['input_mode'] = in_array(strtolower(trim($data['input_mode'] ?? '')), ['keyboard', 'tiles'])
+                ? strtolower(trim($data['input_mode']))
+                : 'tiles';
         } elseif ($type === 'drag_sort') {
             $config['category_a'] = $data['category_a'] ?? 'Fruits';
             $config['category_b'] = $data['category_b'] ?? 'Animals';

@@ -1,0 +1,5 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,target_word,input_mode
+spelling,QT Test Spelling,Spell the word for this picture!,/images/speak/cat.jpg,,cat,tiles
+spelling,QT Test Spelling,Spell the word for this picture!,/images/speak/cow.jpg,,cow,tiles
+spelling,QT Test Spelling,Type the word for this picture!,/images/speak/cat.jpg,,cat,keyboard
+spelling,QT Test Spelling,Type the word for this picture!,/images/speak/cow.jpg,,cow,keyboard

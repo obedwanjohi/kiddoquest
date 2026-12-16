@@ -80,6 +80,16 @@ function quizEngine(config) {
         tracingCanvasEl: null,    // canvas DOM reference
         tracingDemoPlaying: false, // animated demo is playing
 
+        // Spelling (QT-14)
+        spellMode: 'tiles',       // 'tiles' (easy tier) or 'keyboard' (medium/hard tier)
+        spellWord: '',             // target word, lowercase letters only
+        spellTyped: [],             // letters placed so far, in order
+        spellTiles: [],              // tiles mode only: [{letter, used}], shuffled letters of the word
+        spellPlacedTiles: [],         // tiles mode only: tile index used for each position in spellTyped
+        spellKeyboardRows: [],         // keyboard mode only: rows of letter keys
+        spellAnswered: false,
+        spellRevealed: false,
+
         // Celebration
         celebrating: false,
         celebrationData: {},
@@ -192,6 +202,11 @@ function quizEngine(config) {
                         this.drawTracingGuide(this.tracingCanvasEl.getContext('2d'), 300);
                     });
                 }
+            }
+
+            // Initialize spelling if this is a spelling question
+            if (this.currentQuestion.type === 'spelling') {
+                this.initSpelling();
             }
 
             if (window.KidQuizEvents) {
@@ -1050,6 +1065,147 @@ function quizEngine(config) {
 
             // ✨ AUTO-ADVANCE after 2.5s (so kid sees the green/red feedback)
             setTimeout(() => { this.nextQuestion(); }, 2500);
+        },
+
+        // ---- SPELLING LOGIC (QT-14) ----
+        // Easy tier: child taps letter tiles (only the word's own letters, shuffled)
+        // into slots in order. Medium/Hard tier: child types on a full virtual keyboard.
+        // Both modes build the same `spellTyped` array. A wrong attempt reveals the
+        // correct spelling immediately (no retries), mirroring revealAnswer() above.
+        initSpelling() {
+            this.spellAnswered = false;
+            this.spellRevealed = false;
+            this.spellTyped = [];
+            this.spellPlacedTiles = [];
+
+            const scoring = this.currentQuestion.scoring_config || {};
+            this.spellWord = (scoring.word || this.currentQuestion.prompt || '').toLowerCase().replace(/[^a-z]/g, '');
+            this.spellMode = scoring.input_mode === 'keyboard' ? 'keyboard' : 'tiles';
+
+            if (this.spellMode === 'tiles') {
+                const letters = this.spellWord.split('');
+                this.spellTiles = this.shuffleArray(letters.map((letter) => ({ letter, used: false })));
+            } else {
+                this.spellKeyboardRows = [
+                    ['q', 'w', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p'],
+                    ['a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l'],
+                    ['z', 'x', 'c', 'v', 'b', 'n', 'm'],
+                ];
+            }
+        },
+
+        // Tiles mode: tap an unused tile to append its letter to the word being built.
+        tapSpellTile(tileIndex) {
+            this.resetIdleTimer();
+            if (this.spellAnswered) return;
+            if (this.spellTiles[tileIndex].used) return;
+            if (this.spellTyped.length >= this.spellWord.length) return;
+
+            this.spellTiles[tileIndex].used = true;
+            this.spellPlacedTiles.push(tileIndex);
+            this.spellTyped.push(this.spellTiles[tileIndex].letter);
+
+            if (this.spellTyped.length === this.spellWord.length) {
+                setTimeout(() => this.checkSpelling(), 300);
+            }
+        },
+
+        // Keyboard mode: tap a key to type a letter; keys can be reused like a real keyboard.
+        tapSpellKey(letter) {
+            this.resetIdleTimer();
+            if (this.spellAnswered) return;
+            if (this.spellTyped.length >= this.spellWord.length) return;
+
+            this.spellTyped.push(letter);
+
+            if (this.spellTyped.length === this.spellWord.length) {
+                setTimeout(() => this.checkSpelling(), 300);
+            }
+        },
+
+        // Shared backspace: undoes the last placed letter in either mode.
+        backspaceSpell() {
+            this.resetIdleTimer();
+            if (this.spellAnswered) return;
+            if (this.spellTyped.length === 0) return;
+
+            this.spellTyped.pop();
+
+            if (this.spellMode === 'tiles') {
+                const tileIndex = this.spellPlacedTiles.pop();
+                this.spellTiles[tileIndex].used = false;
+            }
+        },
+
+        getSpellTileClass(tileIndex) {
+            return this.spellTiles[tileIndex].used ? 'used' : '';
+        },
+
+        getSpellSlotClass(slotIndex) {
+            if (this.spellRevealed) return 'revealed filled';
+            return this.spellTyped[slotIndex] !== undefined ? 'filled' : '';
+        },
+
+        checkSpelling() {
+            this.resetIdleTimer();
+            if (this.spellAnswered) return;
+            if (this.spellTyped.length !== this.spellWord.length) return;
+
+            this.spellAnswered = true;
+            this.answered = true;
+
+            const isCorrect = this.spellTyped.join('') === this.spellWord;
+
+            this.answerLog.push({
+                question_id: this.currentQuestion.id,
+                typed: this.spellTyped.join(''),
+                correct: isCorrect,
+                revealed: !isCorrect,
+                type: 'spelling',
+            });
+
+            if (isCorrect) {
+                this.score++;
+                this.leoCelebrating = true;
+                this.leoMessage = "Perfect spelling! You're a star! ⭐";
+
+                if (window.KidQuizEvents) {
+                    window.KidQuizEvents.emit(window.KidQuizEvents.EVENTS.ANSWER_CORRECT, {
+                        index: -1, firstTry: true,
+                    });
+                }
+
+                this.spawnConfetti(20);
+                setTimeout(() => { this.leoCelebrating = false; }, 600);
+
+                // ✨ AUTO-ADVANCE after 1.8s
+                setTimeout(() => { this.nextQuestion(); }, 1800);
+            } else {
+                this.leoMessage = "Not quite — here's the right spelling! 💪";
+
+                if (window.KidQuizEvents) {
+                    window.KidQuizEvents.emit(window.KidQuizEvents.EVENTS.ANSWER_INCORRECT, {
+                        index: -1, attempts: 1,
+                    });
+                }
+
+                // No retries for Spelling — reveal the correct word right away.
+                setTimeout(() => this.revealSpelling(), 600);
+            }
+        },
+
+        revealSpelling() {
+            this.spellRevealed = true;
+            this.spellTyped = this.spellWord.split('');
+
+            if (window.KidQuizEvents) {
+                window.KidQuizEvents.emit(window.KidQuizEvents.EVENTS.ANSWER_REVEALED, {
+                    word: this.spellWord,
+                });
+            }
+
+            // ✨ AUTO-ADVANCE after reveal — give 3s to study the correct spelling
+            setTimeout(() => { this.nextQuestion(); }, 3000);
         },
 
         // ---- SPEAK & REPEAT LOGIC (QT-07) ----

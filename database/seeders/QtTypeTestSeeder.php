@@ -47,6 +47,12 @@ class QtTypeTestSeeder extends Seeder
                 'csv' => 'test_math_variety_demo.csv',
                 'video' => '/videos/ppp_math/movie_01.mp4',
             ],
+            [
+                'title' => 'QT Test — Spelling',
+                'subject_slug' => Str::slug('Language & Phonics Activities') . '-pp2',
+                'csv' => 'test_spelling.csv',
+                'video' => '/videos/ppp_math/movie_01.mp4',
+            ],
         ];
 
         $importer = new QuestionBankCsvImporter();
