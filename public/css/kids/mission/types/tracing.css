@@ -18,13 +18,49 @@
     flex-direction: column;
     align-items: center;
     width: 100%;
-    max-width: 280px; /* Reduced for portrait */
+    max-width: 320px; /* widened slightly to fit the reference panel beside the trace canvas */
+}
+
+.tracing-canvases-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* ---- REFERENCE PANEL ("how to draw it") ---- */
+.tracing-reference-wrap {
+    position: relative;
+    width: 32%;
+    flex-shrink: 0;
+}
+
+.tracing-reference-wrap canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 14px;
+    background: #f8fafc;
+    border: 2px solid #e2e8f0;
+    cursor: default;
+    pointer-events: none;
+}
+
+.tracing-reference-label {
+    margin-top: 5px;
+    text-align: center;
+    font-size: 9px;
+    font-weight: 800;
+    color: #94a3b8;
+    letter-spacing: 0.02em;
 }
 
 .tracing-canvas-wrap {
     position: relative;
-    width: 100%;
-    margin-bottom: 15px;
+    flex: 1;
+    min-width: 0;
 }
 
 .tracing-board canvas {
@@ -245,6 +281,23 @@
         gap: 15px;
     }
 
+    .tracing-canvases-row {
+        flex-direction: column;
+        align-items: center;
+        width: 140px;
+        gap: 6px;
+        margin-bottom: 0;
+    }
+
+    .tracing-reference-wrap {
+        width: 56px;
+    }
+
+    .tracing-reference-label {
+        font-size: 7px;
+        margin-top: 2px;
+    }
+
     .tracing-canvas-wrap {
         width: 140px;
         margin-bottom: 0;
@@ -253,6 +306,11 @@
     .tracing-board canvas {
         width: 140px !important;
         height: 140px !important;
+    }
+
+    .tracing-reference-wrap canvas {
+        width: 56px !important;
+        height: 56px !important;
     }
 
     .tracing-score-ring {

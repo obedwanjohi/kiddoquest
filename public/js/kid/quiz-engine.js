@@ -1781,9 +1781,13 @@ function quizEngine(config) {
                 this.drawTracingGuide(ctx, size);
                 this.initTracingTarget();
 
-                // Event listeners for touch + mouse
+                // Event listeners for touch + mouse. Drawing uses quadratic-curve
+                // smoothing through a 3-point rolling window (standard freehand-
+                // canvas technique) instead of raw point-to-point lines — raw
+                // lineTo on every jittery touchmove is what made strokes look
+                // scribbled/"rubbed" rather than like a clean pen line.
                 let isDrawing = false;
-                let lastPos = null;
+                let tracePoints = [];
                 const getPos = (e) => {
                     const rect = canvasEl.getBoundingClientRect();
                     const sx = size / rect.width;
@@ -1792,25 +1796,49 @@ function quizEngine(config) {
                     const py = e.touches ? e.touches[0].clientY : e.clientY;
                     return { x: (px - rect.left) * sx, y: (py - rect.top) * sy };
                 };
+                const setPenStyle = () => {
+                    // Set explicitly every stroke — don't rely on whatever the
+                    // guide's dashed-line drawing left on the shared context.
+                    ctx.strokeStyle = '#7C3AED';
+                    ctx.lineWidth = 13;
+                    ctx.lineCap = 'round';
+                    ctx.lineJoin = 'round';
+                };
                 const start = (e) => {
                     e.preventDefault(); isDrawing = true;
                     this.resetIdleTimer();
                     const p = getPos(e);
-                    lastPos = p;
-                    ctx.beginPath(); ctx.moveTo(p.x, p.y);
+                    tracePoints = [p, p];
+                    setPenStyle();
+                    // A single tap with no movement should still leave a dot.
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, ctx.lineWidth / 2, 0, Math.PI * 2);
+                    ctx.fillStyle = ctx.strokeStyle;
+                    ctx.fill();
                 };
                 const move = (e) => {
                     if (!isDrawing) return;
                     e.preventDefault();
                     const p = getPos(e);
-                    ctx.lineTo(p.x, p.y); ctx.stroke();
-                    lastPos = p;
+                    tracePoints.push(p);
+                    if (tracePoints.length > 3) tracePoints.shift();
+
+                    if (tracePoints.length === 3) {
+                        const [p0, p1, p2] = tracePoints;
+                        const mid1 = { x: (p0.x + p1.x) / 2, y: (p0.y + p1.y) / 2 };
+                        const mid2 = { x: (p1.x + p2.x) / 2, y: (p1.y + p2.y) / 2 };
+                        setPenStyle();
+                        ctx.beginPath();
+                        ctx.moveTo(mid1.x, mid1.y);
+                        ctx.quadraticCurveTo(p1.x, p1.y, mid2.x, mid2.y);
+                        ctx.stroke();
+                    }
                 };
                 const end = (e) => {
                     if (!isDrawing) return;
                     e.preventDefault(); isDrawing = false;
                     this.tracingStrokes++;
-                    lastPos = null;
+                    tracePoints = [];
                     this.updateTracingScore();
 
                     // Status stays encouraging regardless of score — only the live
@@ -1829,6 +1857,19 @@ function quizEngine(config) {
                 canvasEl.addEventListener('mousemove', move);
                 canvasEl.addEventListener('mouseup', end);
                 canvasEl.addEventListener('mouseleave', end);
+            });
+        },
+
+        // Separate canvas that shows how to draw the character: each stroke in
+        // its own color, numbered start badge, arrowhead at the end. Stays up
+        // beside the blank trace canvas as a permanent reference — it only gets
+        // wiped/rebuilt when a new tracing question starts.
+        initTracingReferenceCanvas(canvasEl) {
+            this.$nextTick(() => {
+                canvasEl.width = 300;
+                canvasEl.height = 300;
+                this.tracingRefCanvasEl = canvasEl;
+                this.drawTracingReference();
             });
         },
 
@@ -1868,8 +1909,11 @@ function quizEngine(config) {
             ctx.strokeText(character, cx, cy);
             ctx.setLineDash([]);
 
-            // Restore child stroke style
+            // Restore child pen style (this used to only restore strokeStyle,
+            // leaving lineWidth stuck at 2 from the dashed text above — every
+            // child stroke was drawing at 2px instead of the intended weight).
             ctx.strokeStyle = '#7C3AED';
+            ctx.lineWidth = 13;
         },
 
         // Resolve the character being traced (uppercase letter, lowercase letter,
@@ -1942,6 +1986,91 @@ function quizEngine(config) {
                 this.tracingTargetMask = null;
                 this.tracingTargetTotal = 0;
             }
+
+            this.drawTracingReference();
+        },
+
+        // ---- ANNOTATED REFERENCE PANEL ----
+        tracingStrokeColors() {
+            return ['#1CB0F6', '#FF9600', '#58CC02', '#CE82FF', '#FF4B4B'];
+        },
+
+        drawTracingReferenceBackground(ctx, size, character) {
+            ctx.clearRect(0, 0, size, size);
+            ctx.font = 'bold 200px Arial, sans-serif';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillStyle = 'rgba(148, 130, 212, 0.10)';
+            ctx.fillText(character, size / 2, size / 2 + 10);
+        },
+
+        drawTracingBadge(ctx, x, y, number, color) {
+            ctx.save();
+            ctx.beginPath();
+            ctx.arc(x, y, 12, 0, Math.PI * 2);
+            ctx.fillStyle = color;
+            ctx.fill();
+            ctx.lineWidth = 2;
+            ctx.strokeStyle = 'white';
+            ctx.stroke();
+            ctx.fillStyle = 'white';
+            ctx.font = 'bold 15px Arial';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(String(number), x, y + 1);
+            ctx.restore();
+        },
+
+        drawTracingArrow(ctx, fromX, fromY, toX, toY, color) {
+            const angle = Math.atan2(toY - fromY, toX - fromX);
+            const size = 11;
+            ctx.save();
+            ctx.translate(toX, toY);
+            ctx.rotate(angle);
+            ctx.beginPath();
+            ctx.moveTo(4, 0);
+            ctx.lineTo(4 - size * 1.4, -size * 0.6);
+            ctx.lineTo(4 - size * 1.4, size * 0.6);
+            ctx.closePath();
+            ctx.fillStyle = color;
+            ctx.fill();
+            ctx.restore();
+        },
+
+        // The static "how to draw it" card: every stroke drawn in its own color,
+        // a numbered badge at its start, an arrowhead at its end. Called whenever
+        // a tracing question starts, and again once playTracingDemo() finishes
+        // animating, so the fully-annotated character just stays there.
+        drawTracingReference() {
+            if (!this.tracingRefCanvasEl || !this.tracingHasTarget) return;
+
+            const ctx = this.tracingRefCanvasEl.getContext('2d');
+            const size = 300;
+            const character = this.getTracingCharacter();
+            const allPaths = this.tracingStrokePaths();
+            const strokes = allPaths[character] || [[[150, 100], [150, 220]]];
+            const palette = this.tracingStrokeColors();
+
+            this.drawTracingReferenceBackground(ctx, size, character);
+
+            strokes.forEach((stroke, si) => {
+                const color = palette[si % palette.length];
+                ctx.strokeStyle = color;
+                ctx.lineWidth = 11;
+                ctx.lineCap = 'round';
+                ctx.lineJoin = 'round';
+                ctx.beginPath();
+                ctx.moveTo(stroke[0][0], stroke[0][1]);
+                for (let i = 1; i < stroke.length; i++) {
+                    ctx.lineTo(stroke[i][0], stroke[i][1]);
+                }
+                ctx.stroke();
+
+                const end = stroke[stroke.length - 1];
+                const beforeEnd = stroke[stroke.length - 2] || stroke[0];
+                this.drawTracingArrow(ctx, beforeEnd[0], beforeEnd[1], end[0], end[1], color);
+                this.drawTracingBadge(ctx, stroke[0][0], stroke[0][1], si + 1, color);
+            });
         },
 
         // Live recompute after every stroke — cheap at 300x300, so safe to call often.
@@ -2219,99 +2348,106 @@ function quizEngine(config) {
             };
         },
 
-        // Animated demo: pencil follows real stroke paths (accurate writing order)
+        // Animated demo: pencil follows real stroke paths, drawn in color on the
+        // reference panel (NOT the child's own trace canvas — watching the demo
+        // no longer wipes whatever the child has already drawn). Each stroke
+        // gets its number badge as soon as it starts, and its arrowhead once it
+        // finishes; when the animation ends it settles into the exact same
+        // static card drawTracingReference() draws, so nothing jumps.
         playTracingDemo() {
-            if (!this.tracingCanvasEl || this.answered) return;
+            if (!this.tracingRefCanvasEl || !this.tracingHasTarget || this.tracingDemoPlaying) return;
             this.resetIdleTimer();
             this.tracingDemoPlaying = true;
             this.tracingStatus = '👀 Watch how to write it!';
 
-            const ctx = this.tracingCanvasEl.getContext('2d');
+            const ctx = this.tracingRefCanvasEl.getContext('2d');
             const size = 300;
             const character = this.getTracingCharacter();
-
-            // Get stroke paths; fall back to a simple down-stroke if undefined
             const allPaths = this.tracingStrokePaths();
             const strokes = allPaths[character] || [[[150, 100], [150, 220]]];
+            const palette = this.tracingStrokeColors();
 
-            // Precompute: total distance across all strokes, and per-segment lengths
-            const segs = []; // {x1,y1,x2,y2,len,strokeIdx}
-            let totalLen = 0;
-            strokes.forEach((stroke, si) => {
+            const strokeLens = strokes.map((stroke) => {
+                let len = 0;
                 for (let i = 0; i < stroke.length - 1; i++) {
-                    const [x1, y1] = stroke[i];
-                    const [x2, y2] = stroke[i + 1];
-                    const len = Math.hypot(x2 - x1, y2 - y1);
-                    segs.push({ x1, y1, x2, y2, len, strokeIdx: si });
-                    totalLen += len;
+                    len += Math.hypot(stroke[i + 1][0] - stroke[i][0], stroke[i + 1][1] - stroke[i][1]);
                 }
+                return len;
             });
+            const totalLen = strokeLens.reduce((a, b) => a + b, 0);
 
-            const speed = 100; // pixels per second — slow so kids can follow along
-            const duration = (totalLen / speed) * 1000; // ms
+            const speed = 110; // pixels per second — slow so kids can follow along
+            const duration = Math.max(400, (totalLen / speed) * 1000);
             const startTime = performance.now();
-            let drawnUpTo = 0; // distance already committed to the canvas
 
-            // Helper: draw all segments fully up to a given distance
-            const drawAccumulated = (distLimit) => {
-                let d = 0;
-                ctx.strokeStyle = '#7C3AED';
-                ctx.lineWidth = 16;
-                ctx.lineCap = 'round';
-                ctx.lineJoin = 'round';
-                ctx.setLineDash([]);
-                strokes.forEach((stroke) => {
+            // Draws every stroke up to distLimit (in color, with badge/arrow as
+            // each stroke starts/finishes) and returns the current pen tip position.
+            const drawUpTo = (distLimit) => {
+                this.drawTracingReferenceBackground(ctx, size, character);
+                let distSoFar = 0;
+                let px = strokes[0][0][0];
+                let py = strokes[0][0][1];
+
+                strokes.forEach((stroke, si) => {
+                    const color = palette[si % palette.length];
+                    const budget = distLimit - distSoFar;
+                    if (budget <= 0) {
+                        distSoFar += strokeLens[si];
+                        return;
+                    }
+
+                    ctx.strokeStyle = color;
+                    ctx.lineWidth = 11;
+                    ctx.lineCap = 'round';
+                    ctx.lineJoin = 'round';
                     ctx.beginPath();
                     ctx.moveTo(stroke[0][0], stroke[0][1]);
-                    let segD = 0;
-                    let started = true;
+
+                    let d = 0;
+                    let strokeComplete = true;
                     for (let i = 0; i < stroke.length - 1; i++) {
                         const [x1, y1] = stroke[i];
                         const [x2, y2] = stroke[i + 1];
                         const segLen = Math.hypot(x2 - x1, y2 - y1);
-                        if (d + segLen <= distLimit) {
+                        if (d + segLen <= budget) {
                             ctx.lineTo(x2, y2);
                             d += segLen;
+                            px = x2; py = y2;
                         } else {
-                            // partial segment
-                            const remain = distLimit - d;
-                            const t = segLen > 0 ? remain / segLen : 0;
-                            const px = x1 + (x2 - x1) * t;
-                            const py = y1 + (y2 - y1) * t;
+                            const t = segLen > 0 ? (budget - d) / segLen : 0;
+                            px = x1 + (x2 - x1) * t;
+                            py = y1 + (y2 - y1) * t;
                             ctx.lineTo(px, py);
-                            d += remain;
-                            started = false;
+                            strokeComplete = false;
                             break;
                         }
                     }
                     ctx.stroke();
+
+                    // Badge appears the moment this stroke starts drawing.
+                    this.drawTracingBadge(ctx, stroke[0][0], stroke[0][1], si + 1, color);
+
+                    // Arrowhead only once the stroke has fully finished.
+                    if (strokeComplete) {
+                        const end = stroke[stroke.length - 1];
+                        const beforeEnd = stroke[stroke.length - 2] || stroke[0];
+                        this.drawTracingArrow(ctx, beforeEnd[0], beforeEnd[1], end[0], end[1], color);
+                    }
+
+                    distSoFar += strokeLens[si];
                 });
+
+                return { px, py };
             };
 
             const animate = (now) => {
                 const elapsed = now - startTime;
                 const dist = Math.min(totalLen, (elapsed / duration) * totalLen);
+                const { px, py } = drawUpTo(dist);
 
-                // Redraw guide + accumulated strokes up to current distance
-                this.drawTracingGuide(ctx, size);
-                drawAccumulated(dist);
-
-                // Find current pencil position (at the leading edge)
-                let d = 0, px = 0, py = 0;
-                for (const s of segs) {
-                    if (d + s.len >= dist) {
-                        const t = s.len > 0 ? (dist - d) / s.len : 0;
-                        px = s.x1 + (s.x2 - s.x1) * t;
-                        py = s.y1 + (s.y2 - s.y1) * t;
-                        break;
-                    }
-                    d += s.len;
-                    px = s.x2; py = s.y2;
-                }
-
-                // Draw the moving pencil at the leading edge
+                // Moving pencil at the leading edge
                 ctx.save();
-                ctx.font = '32px Arial';
+                ctx.font = '30px Arial';
                 ctx.textAlign = 'center';
                 ctx.textBaseline = 'middle';
                 ctx.fillText('✏️', px, py - 4);
@@ -2320,16 +2456,12 @@ function quizEngine(config) {
                 if (dist < totalLen) {
                     requestAnimationFrame(animate);
                 } else {
-                    // Demo complete — hold for a moment, then clear for child to try
                     setTimeout(() => {
-                        this.drawTracingGuide(ctx, size);
                         this.tracingDemoPlaying = false;
-                        this.tracingStrokes = 0;
-                        this.tracingCoverage = 0;
-                        this.tracingAccuracy = 0;
-                        this.tracingScore = 0;
                         this.tracingStatus = '✏️ Now you try!';
-                    }, 900);
+                        // Settle into the clean static reference card.
+                        this.drawTracingReference();
+                    }, 500);
                 }
             };
             requestAnimationFrame(animate);
