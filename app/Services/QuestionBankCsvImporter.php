@@ -330,6 +330,10 @@ class QuestionBankCsvImporter
         } elseif ($type === 'drag_sort') {
             $config['category_a'] = $data['category_a'] ?? 'Fruits';
             $config['category_b'] = $data['category_b'] ?? 'Animals';
+        } elseif ($type === 'math_entry') {
+            // Digits only — strips any stray non-numeric characters from the CSV cell.
+            $answer = preg_replace('/[^0-9]/', '', (string) ($data['correct_answer'] ?? $data['target_word'] ?? '0'));
+            $config['answer'] = $answer !== '' ? $answer : '0';
         }
 
         return $config;

@@ -105,6 +105,12 @@ function quizEngine(config) {
         spellAnswered: false,
         spellRevealed: false,
 
+        // Math Entry (QT-15)
+        mathAnswer: '',    // target numeral as a string of digits, e.g. "12"
+        mathTyped: [],      // digits typed so far, in order
+        mathAnswered: false,
+        mathRevealed: false,
+
         // Celebration
         celebrating: false,
         celebrationData: {},
@@ -223,6 +229,11 @@ function quizEngine(config) {
             // Initialize spelling if this is a spelling question
             if (this.currentQuestion.type === 'spelling') {
                 this.initSpelling();
+            }
+
+            // Initialize math entry if this is a math_entry question
+            if (this.currentQuestion.type === 'math_entry') {
+                this.initMathEntry();
             }
 
             // Initialize spot & find if this is a spot_find question
@@ -1226,6 +1237,108 @@ function quizEngine(config) {
             }
 
             // ✨ AUTO-ADVANCE after reveal — give 3s to study the correct spelling
+            setTimeout(() => { this.nextQuestion(); }, 3000);
+        },
+
+        // ---- MATH ENTRY LOGIC (QT-15) ----
+        // Simpler than Spelling: a number keypad only has 10 digits + backspace,
+        // so unlike the full alphabet there's no need for a separate easy-tier
+        // tiles mode — one keypad works for every tier. Same shared pattern
+        // otherwise: known answer length shown as empty slots, auto-check once
+        // filled, wrong answers reveal the correct number immediately.
+        initMathEntry() {
+            this.mathAnswered = false;
+            this.mathRevealed = false;
+            this.mathTyped = [];
+
+            const scoring = this.currentQuestion.scoring_config || {};
+            const digits = String(scoring.answer ?? '0').replace(/[^0-9]/g, '');
+            this.mathAnswer = digits !== '' ? digits : '0';
+        },
+
+        tapMathKey(digit) {
+            this.resetIdleTimer();
+            if (this.mathAnswered) return;
+            if (this.mathTyped.length >= this.mathAnswer.length) return;
+
+            this.mathTyped.push(digit);
+
+            if (this.mathTyped.length === this.mathAnswer.length) {
+                setTimeout(() => this.checkMathEntry(), 300);
+            }
+        },
+
+        backspaceMathEntry() {
+            this.resetIdleTimer();
+            if (this.mathAnswered) return;
+            if (this.mathTyped.length === 0) return;
+            this.mathTyped.pop();
+        },
+
+        getMathSlotClass(slotIndex) {
+            if (this.mathRevealed) return 'revealed filled';
+            return this.mathTyped[slotIndex] !== undefined ? 'filled' : '';
+        },
+
+        checkMathEntry() {
+            this.resetIdleTimer();
+            if (this.mathAnswered) return;
+            if (this.mathTyped.length !== this.mathAnswer.length) return;
+
+            this.mathAnswered = true;
+            this.answered = true;
+
+            const isCorrect = this.mathTyped.join('') === this.mathAnswer;
+
+            this.answerLog.push({
+                question_id: this.currentQuestion.id,
+                typed: this.mathTyped.join(''),
+                correct: isCorrect,
+                revealed: !isCorrect,
+                type: 'math_entry',
+            });
+
+            if (isCorrect) {
+                this.score++;
+                this.leoCelebrating = true;
+                this.leoMessage = "Perfect math! You're a star! ⭐";
+
+                if (window.KidQuizEvents) {
+                    window.KidQuizEvents.emit(window.KidQuizEvents.EVENTS.ANSWER_CORRECT, {
+                        index: -1, firstTry: true,
+                    });
+                }
+
+                this.spawnConfetti(20);
+                setTimeout(() => { this.leoCelebrating = false; }, 600);
+
+                // ✨ AUTO-ADVANCE after 1.8s
+                setTimeout(() => { this.nextQuestion(); }, 1800);
+            } else {
+                this.leoMessage = "Not quite — here's the right answer! 💪";
+
+                if (window.KidQuizEvents) {
+                    window.KidQuizEvents.emit(window.KidQuizEvents.EVENTS.ANSWER_INCORRECT, {
+                        index: -1, attempts: 1,
+                    });
+                }
+
+                // No retries — reveal the correct answer right away.
+                setTimeout(() => this.revealMathEntry(), 600);
+            }
+        },
+
+        revealMathEntry() {
+            this.mathRevealed = true;
+            this.mathTyped = this.mathAnswer.split('');
+
+            if (window.KidQuizEvents) {
+                window.KidQuizEvents.emit(window.KidQuizEvents.EVENTS.ANSWER_REVEALED, {
+                    answer: this.mathAnswer,
+                });
+            }
+
+            // ✨ AUTO-ADVANCE after reveal — give 3s to study the correct answer
             setTimeout(() => { this.nextQuestion(); }, 3000);
         },
 

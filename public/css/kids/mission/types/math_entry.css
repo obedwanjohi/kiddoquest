@@ -1,0 +1,127 @@
+/* MATH ENTRY STYLES */
+
+.math-entry-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    align-items: center;
+}
+
+/* Answer Slots */
+.math-entry-slots-row {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.math-entry-slot {
+    width: 60px;
+    height: 75px;
+    background: white;
+    border-radius: 12px;
+    border: 3px solid #8EC5FC;
+    box-shadow: inset 0 4px 0 rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.math-entry-slot.filled {
+    border: 3px solid #1cb0f6; /* Blue */
+    box-shadow: 0 6px 0 rgba(0,0,0,0.1);
+}
+
+.math-entry-slot.revealed {
+    border: 3px solid #58cc02; /* Green — the correct answer being shown */
+    background: #d7ffb8;
+}
+
+.math-entry-slot-digit {
+    font-size: 34px;
+    font-weight: 900;
+    color: #3c3c3c;
+}
+
+/* Number Keypad */
+.math-entry-keypad {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    width: 100%;
+    max-width: 280px;
+}
+
+.math-entry-keypad-row {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    width: 100%;
+}
+
+.math-entry-key {
+    flex: 1;
+    max-width: 80px;
+    height: 58px;
+    background: white;
+    border-radius: 14px;
+    border: none;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.1);
+    font-size: 26px;
+    font-weight: 900;
+    color: #3c3c3c;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.math-entry-key:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 rgba(0,0,0,0.1);
+}
+
+.math-entry-key:disabled {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.math-entry-key-backspace {
+    background: #fff0f0;
+    color: #ff4b4b;
+    font-size: 22px;
+}
+
+/* Landscape Tweaks */
+@media (min-width: 500px) and (orientation: landscape) {
+    .math-entry-container {
+        gap: 8px;
+        justify-content: center;
+        height: 100%;
+        overflow: hidden;
+    }
+    .math-entry-slot {
+        width: 46px;
+        height: 58px;
+        border-width: 2px;
+    }
+    .math-entry-slot-digit {
+        font-size: 24px;
+    }
+    .math-entry-keypad {
+        max-width: 200px;
+        gap: 6px;
+    }
+    .math-entry-keypad-row {
+        gap: 6px;
+    }
+    .math-entry-key {
+        height: 40px;
+        font-size: 18px;
+        border-radius: 10px;
+    }
+}

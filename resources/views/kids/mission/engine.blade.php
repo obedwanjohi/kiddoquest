@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="{{ asset('css/kids/mission/types/spelling.css') }}?v={{ time() }}">
 <link rel="stylesheet" href="{{ asset('css/kids/mission/types/memory_match.css') }}?v={{ time() }}">
 <link rel="stylesheet" href="{{ asset('css/kids/mission/types/spot_find.css') }}?v={{ time() }}">
+<link rel="stylesheet" href="{{ asset('css/kids/mission/types/math_entry.css') }}?v={{ time() }}">
 @endpush
 
 @section('kid-content')
@@ -147,6 +148,7 @@
                 @include('kids.mission.types.spelling')
                 @include('kids.mission.types.memory_match')
                 @include('kids.mission.types.spot_find')
+                @include('kids.mission.types.math_entry')
                 <!-- OTHER QUESTION TYPES WILL GO HERE LATER -->
                 <template x-if="!['multiple_choice','tap_answer','listen_choose','fill_blank','drag_sequence','drag_sort','matching','true_false','pattern','count_objects','count-objects','tracing','speak_repeat','speak-repeat'].includes(currentQuestion.type)">
                     <div style="text-align:center; padding: 20px;">

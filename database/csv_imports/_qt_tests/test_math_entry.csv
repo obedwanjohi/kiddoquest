@@ -1,0 +1,5 @@
+question_type,lesson_title,prompt,correct_answer
+math_entry,QT Test Math Entry,"3 + 4 = ?",7
+math_entry,QT Test Math Entry,"9 + 8 = ?",17
+math_entry,QT Test Math Entry,"15 - 6 = ?",9
+math_entry,QT Test Math Entry,"6 x 3 = ?",18

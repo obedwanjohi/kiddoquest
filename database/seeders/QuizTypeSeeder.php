@@ -178,6 +178,18 @@ class QuizTypeSeeder extends Seeder
                 'is_scoring_type' => true,
                 'sort_order' => 14,
             ],
+            [
+                'code' => 'QT-15',
+                'name' => 'Math Entry (Type the Answer)',
+                'slug' => 'math-entry',
+                'description' => 'Child types the numeric answer to a problem on a number keypad instead of picking from options — tests real computation, not guessing.',
+                'icon' => '🧮',
+                'interaction_mode' => 'type',
+                'has_options' => false,
+                'has_media_prompt' => false,
+                'is_scoring_type' => true,
+                'sort_order' => 15,
+            ],
         ];
 
         foreach ($types as $type) {
