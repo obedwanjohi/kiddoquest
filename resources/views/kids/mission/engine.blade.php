@@ -150,7 +150,7 @@
                 @include('kids.mission.types.spot_find')
                 @include('kids.mission.types.math_entry')
                 <!-- OTHER QUESTION TYPES WILL GO HERE LATER -->
-                <template x-if="!['multiple_choice','tap_answer','listen_choose','fill_blank','drag_sequence','drag_sort','matching','true_false','pattern','count_objects','count-objects','tracing','speak_repeat','speak-repeat'].includes(currentQuestion.type)">
+                <template x-if="!['multiple_choice','tap_answer','listen_choose','fill_blank','drag_sequence','drag_sort','matching','true_false','pattern','count_objects','count-objects','tracing','speak_repeat','speak-repeat','spelling','memory_match','spot_find','math_entry'].includes(currentQuestion.type)">
                     <div style="text-align:center; padding: 20px;">
                         <h3>Type: <span x-text="currentQuestion.type"></span></h3>
                         <p>Layout not ported yet. Please test multiple_choice.</p>
