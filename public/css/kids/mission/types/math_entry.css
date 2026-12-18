@@ -96,32 +96,34 @@
     font-size: 22px;
 }
 
-/* Landscape Tweaks */
+/* Landscape Tweaks — sized to fit without scrolling. Mobile browsers keep
+   their address bar in the landscape viewport, leaving much less usable
+   height than the viewport width alone suggests, so this stays compact
+   rather than relying on overflow (a prior version used overflow:hidden
+   here, which silently cropped the 0/backspace row instead of fitting it). */
 @media (min-width: 500px) and (orientation: landscape) {
     .math-entry-container {
-        gap: 8px;
+        gap: 5px;
         justify-content: center;
-        height: 100%;
-        overflow: hidden;
     }
     .math-entry-slot {
-        width: 46px;
-        height: 58px;
+        width: 34px;
+        height: 42px;
         border-width: 2px;
     }
     .math-entry-slot-digit {
-        font-size: 24px;
+        font-size: 18px;
     }
     .math-entry-keypad {
-        max-width: 200px;
-        gap: 6px;
+        max-width: 170px;
+        gap: 4px;
     }
     .math-entry-keypad-row {
-        gap: 6px;
+        gap: 4px;
     }
     .math-entry-key {
-        height: 40px;
-        font-size: 18px;
-        border-radius: 10px;
+        height: 28px;
+        font-size: 14px;
+        border-radius: 7px;
     }
 }
