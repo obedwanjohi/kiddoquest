@@ -71,6 +71,12 @@ class QtTypeTestSeeder extends Seeder
                 'csv' => 'test_math_entry.csv',
                 'video' => '/videos/ppp_math/movie_01.mp4',
             ],
+            [
+                'title' => 'QT Test — ALL TYPES (one of every question type)',
+                'subject_slug' => Str::slug('Mathematics Activities') . '-pg',
+                'csv' => 'test_all_types.csv',
+                'video' => '/videos/ppp_math/movie_01.mp4',
+            ],
         ];
 
         $importer = new QuestionBankCsvImporter();

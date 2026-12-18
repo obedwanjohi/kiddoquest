@@ -167,6 +167,10 @@ class QuestionBankCsvImporter
                         'lesson_title' => $data['lesson_title'] ?? null,
                         'line_number' => $lineNum,
                         'raw_type' => $qTypeSlug,
+                        // Tracing reads this directly (the character to trace) — tracing
+                        // missions were always hand-seeded in PHP before; this lets a
+                        // tracing row go through the normal CSV path too.
+                        'character' => $qTypeSlug === 'tracing' ? ($data['character'] ?? null) : null,
                     ],
                 ]);
 

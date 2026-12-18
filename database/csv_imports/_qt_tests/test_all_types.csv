@@ -1,0 +1,16 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,option_5,option_6,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,category_a,category_b,cat_a_items,cat_b_items,blank_text,target_letter,input_mode,character
+multiple_choice,QT Test All Types,Tap the apple!,,,2,/images/test_assets/banana.png,/images/test_assets/apple.png,/images/test_assets/pig.png,/images/test_assets/sun.png,,,,,,,,,,,,,,,,,
+listen_choose,QT Test All Types,Listen and tap the correct animal!,,,1,/images/test_assets/cow.png,/images/test_assets/lion.png,/images/test_assets/tiger.png,/images/test_assets/monkey.png,,,,,,,,,,,,,,,,,
+true_false,QT Test All Types,True or False: The sun is hot!,,,true,,,,,,,,,,,,,,,,,,,,,
+matching,QT Test All Types,Match the identical pictures!,,,,,,,,,,,,,/images/test_assets/apple.png,/images/test_assets/apple.png,/images/test_assets/cow.png,/images/test_assets/cow.png,,,,,,,,
+drag_sort,QT Test All Types,Sort into Fruits and Animals!,,,,,,,,,,,,,,,,,Fruits,Animals,"/images/test_assets/apple.png,/images/test_assets/banana.png","/images/test_assets/cow.png,/images/test_assets/pig.png",,,,
+drag_sequence,QT Test All Types,"Put the numbers in order, smallest to biggest!",,,,1,2,3,4,,,,,,,,,,,,,,,,,
+fill_blank,QT Test All Types,Fill in the missing letter!,,,1,T,S,R,P,,,,,,,,,,,,,,CA_,T,,
+count_objects,QT Test All Types,How many apples do you see?,,,2,2,3,4,5,,,🍎,3,,,,,,,,,,,,,
+pattern,QT Test All Types,What comes next in the pattern? 🔴🔵🔴🔵❓,,,1,🔴,🔵,🟢,🟡,,,,,,,,,,,,,,,,,
+speak_repeat,QT Test All Types,Say out loud: Cat!,/images/speak/cat.jpg,,,,,,,,,,,Cat,,,,,,,,,,,,
+tracing,QT Test All Types,Trace the letter A!,,,,,,,,,,,,,,,,,,,,,,,,A
+memory_match,QT Test All Types,Flip the cards and find the matching pairs!,,,,/images/test_assets/apple.png,/images/test_assets/banana.png,/images/test_assets/pig.png,/images/test_assets/sun.png,,,,,,,,,,,,,,,,,
+spot_find,QT Test All Types,Tap every apple you can find!,,,"1,3",/images/test_assets/apple.png,/images/test_assets/banana.png,/images/test_assets/apple.png,/images/test_assets/pig.png,/images/test_assets/sun.png,/images/test_assets/tiger.png,,,,,,,,,,,,,,,
+spelling,QT Test All Types,Spell the word for this picture!,/images/speak/cow.jpg,,,,,,,,,,,cow,,,,,,,,,,,keyboard,
+math_entry,QT Test All Types,4 + 5 = ?,,,9,,,,,,,,,,,,,,,,,,,,,
