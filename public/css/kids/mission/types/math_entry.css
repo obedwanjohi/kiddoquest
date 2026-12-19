@@ -47,26 +47,22 @@
     color: #3c3c3c;
 }
 
-/* Number Keypad */
+/* Number Keypad — a flat wrapping list (see blade) so the number of keys
+   per row is purely a CSS decision: 3-per-row in portrait (4 rows total),
+   5/6-per-row in landscape (2 rows total) to fit a mobile browser's much
+   shorter landscape height budget. */
 .math-entry-keypad {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    flex-wrap: wrap;
     gap: 10px;
-    align-items: center;
+    justify-content: center;
     width: 100%;
     max-width: 280px;
 }
 
-.math-entry-keypad-row {
-    display: flex;
-    flex-direction: row;
-    gap: 10px;
-    justify-content: center;
-    width: 100%;
-}
-
 .math-entry-key {
-    flex: 1;
+    flex: 0 0 calc(33.333% - 7px);
     max-width: 80px;
     height: 58px;
     background: white;
@@ -96,34 +92,31 @@
     font-size: 22px;
 }
 
-/* Landscape Tweaks — sized to fit without scrolling. Mobile browsers keep
-   their address bar in the landscape viewport, leaving much less usable
-   height than the viewport width alone suggests, so this stays compact
-   rather than relying on overflow (a prior version used overflow:hidden
-   here, which silently cropped the 0/backspace row instead of fitting it). */
+/* Landscape Tweaks — 2 rows of ~5-6 keys instead of 4 rows of 3, since a
+   mobile browser's address bar eats into the landscape viewport, leaving
+   much less usable height than the viewport width alone suggests. */
 @media (min-width: 500px) and (orientation: landscape) {
     .math-entry-container {
         gap: 5px;
         justify-content: center;
     }
     .math-entry-slot {
-        width: 34px;
-        height: 42px;
+        width: 32px;
+        height: 40px;
         border-width: 2px;
     }
     .math-entry-slot-digit {
-        font-size: 18px;
+        font-size: 17px;
     }
     .math-entry-keypad {
-        max-width: 170px;
-        gap: 4px;
-    }
-    .math-entry-keypad-row {
+        max-width: 260px;
         gap: 4px;
     }
     .math-entry-key {
-        height: 28px;
-        font-size: 14px;
-        border-radius: 7px;
+        flex: 0 0 calc(16.666% - 4px);
+        max-width: none;
+        height: 26px;
+        font-size: 13px;
+        border-radius: 6px;
     }
 }

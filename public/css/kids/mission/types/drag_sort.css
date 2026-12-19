@@ -157,44 +157,49 @@
 }
 
 
-/* Landscape Tweaks */
+/* Landscape Tweaks — the buckets needed a scroll to reach at all before;
+   mobile browsers keep their address bar in the landscape viewport, so the
+   real height budget is much smaller than the viewport width implies. */
 @media (min-width: 500px) and (orientation: landscape) {
     .drag-sort-container {
-        gap: 15px;
+        gap: 8px;
+        margin-top: 0;
     }
     .sort-tray {
-        padding: 5px;
-        gap: 8px;
+        padding: 4px;
+        min-height: 0;
+        gap: 6px;
         background: transparent;
         box-shadow: none;
     }
     .sort-chip {
-        width: 50px;
-        height: 50px;
-        font-size: 25px;
-        border-radius: 12px;
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+        border-radius: 10px;
     }
     .sort-buckets-row {
-        gap: 10px;
+        gap: 8px;
     }
     .sort-bucket {
-        min-height: 90px;
-        padding: 5px;
-        border-radius: 15px;
+        min-height: 60px;
+        padding: 4px;
+        border-radius: 12px;
     }
     .bucket-title {
-        font-size: 14px;
-        padding: 2px 8px;
-        margin-top: -16px;
+        font-size: 12px;
+        padding: 2px 6px;
+        margin-top: -14px;
     }
     .bucket-items {
         gap: 4px;
-        margin-top: 5px;
+        margin-top: 4px;
+        min-height: 30px;
     }
     .bucket-item {
-        width: 35px;
-        height: 35px;
-        font-size: 18px;
-        border-radius: 8px;
+        width: 28px;
+        height: 28px;
+        font-size: 14px;
+        border-radius: 7px;
     }
 }

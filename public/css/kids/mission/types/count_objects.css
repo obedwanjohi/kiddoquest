@@ -111,25 +111,29 @@
 .count-option-btn.color-2 { border-color: #ff4b4b; }
 .count-option-btn.color-3 { border-color: #ffc800; }
 
+/* The options row never got its own landscape size before (stayed at the
+   full 65px portrait size), and the display card's min-height plus that
+   full-size row together ran past a mobile browser's landscape height
+   budget — hence needing a scroll to reach the number choices. */
 @media (min-width: 500px) and (orientation: landscape) {
     .count-objects-layout {
-        gap: 10px;
+        gap: 6px;
     }
     .count-display-card {
-        padding: 15px;
-        min-height: 120px;
-        gap: 15px;
+        padding: 8px;
+        min-height: 70px;
+        gap: 8px;
     }
     .count-item {
-        font-size: 45px;
+        font-size: 28px;
     }
     .count-options-row {
-        gap: 10px;
+        gap: 8px;
     }
     .count-option-btn {
-        width: 65px;
-        height: 65px;
-        border-radius: 15px;
-        font-size: 28px;
+        width: 42px;
+        height: 42px;
+        border-radius: 10px;
+        font-size: 18px;
     }
 }
