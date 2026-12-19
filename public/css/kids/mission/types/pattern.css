@@ -38,14 +38,17 @@
 .pattern-options-row {
     display: flex;
     flex-direction: row;
-    gap: 15px;
+    gap: 10px;
     justify-content: center;
     flex-wrap: wrap;
 }
 
 .pattern-option-btn {
-    width: 90px;
-    height: 90px;
+    /* 90px tiles at 15px gap needed ~405px for 4-in-a-row — wider than a
+       phone's portrait content width, so the 4th option wrapped alone onto
+       its own row. Shrunk so 4 reliably fit on one line. */
+    width: 72px;
+    height: 72px;
     background: white;
     border-radius: 20px;
     display: flex;
@@ -57,7 +60,7 @@
     transition: transform 0.1s;
     user-select: none;
     position: relative;
-    font-size: 40px;
+    font-size: 32px;
 }
 
 .pattern-option-btn:active {

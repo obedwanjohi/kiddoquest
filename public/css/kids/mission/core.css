@@ -141,6 +141,7 @@ body, html {
     background: var(--btn-yellow);
     width: 36px;
     height: 36px;
+    flex-shrink: 0; /* without this, a tight speech-bubble row can squash it into an oval */
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -314,17 +315,28 @@ body, html {
         justify-content: center;
         max-height: none;
         overflow-y: visible;
-        gap: 8px;
-        padding: 5px;
+        gap: 6px;
+        padding: 4px;
     }
+    /* Fixed flex-basis forces a clean 2x2 grid for the usual 4 options —
+       plain flex-wrap at 95px/card could fit 3 per row depending on the
+       exact landscape width, wrapping the 4th alone onto its own row, and
+       the whole block was taller than a mobile browser's landscape
+       viewport budget (address bar eats into it) even when it wrapped evenly. */
     .vertical-card {
-        height: 85px;
-        width: 95px;
+        flex: 0 0 calc(50% - 3px); /* exact half minus half the 6px row/column gap */
+        height: 60px;
+        width: auto;
         margin: 0 !important;
-        border-radius: 15px;
+        border-radius: 14px;
     }
     .vertical-card .card-img {
-        max-height: 45px;
+        max-height: 34px;
+    }
+    .vertical-card .index-num {
+        top: 6px;
+        left: 10px;
+        font-size: 14px;
     }
 }
 
