@@ -95,28 +95,31 @@
 /* Landscape Tweaks — 2 rows of ~5-6 keys instead of 4 rows of 3, since a
    mobile browser's address bar eats into the landscape viewport, leaving
    much less usable height than the viewport width alone suggests. */
+/* The 2-row restructure (see blade) is what actually fixed the overflow —
+   it didn't also need keys this tiny, which just left the container mostly
+   empty. Sized back up now that the row count itself is doing the work. */
 @media (min-width: 500px) and (orientation: landscape) {
     .math-entry-container {
-        gap: 5px;
+        gap: 8px;
         justify-content: center;
     }
     .math-entry-slot {
-        width: 32px;
-        height: 40px;
+        width: 46px;
+        height: 60px;
         border-width: 2px;
     }
     .math-entry-slot-digit {
-        font-size: 17px;
+        font-size: 26px;
     }
     .math-entry-keypad {
-        max-width: 260px;
-        gap: 4px;
+        max-width: 320px;
+        gap: 8px;
     }
     .math-entry-key {
-        flex: 0 0 calc(16.666% - 4px);
+        flex: 0 0 calc(16.666% - 7px);
         max-width: none;
-        height: 26px;
-        font-size: 13px;
-        border-radius: 6px;
+        height: 42px;
+        font-size: 19px;
+        border-radius: 9px;
     }
 }

@@ -161,21 +161,23 @@
     min-width: 50px;
 }
 
-/* Landscape Tweaks */
+/* Landscape Tweaks. The keyboard is 3 rows (qwertyuiop / asdfghjkl / zxcvbnm)
+   — overflow:hidden on a too-short container was silently cropping rows 2
+   and 3 instead of showing them (only the top row + the picture were
+   visible). Removed that, and tightened row/keyboard gaps so all 3 rows
+   fit without needing to shrink the keys down to illegibly small. */
 @media (min-width: 500px) and (orientation: landscape) {
     .spell-container {
-        gap: 8px;
+        gap: 6px;
         justify-content: center;
-        height: 100%;
-        overflow: hidden;
     }
     .spell-slot {
-        width: 44px;
-        height: 56px;
+        width: 40px;
+        height: 50px;
         border-width: 2px;
     }
     .spell-slot-letter {
-        font-size: 24px;
+        font-size: 22px;
     }
     .spell-tiles-tray, .spell-tile, .spell-backspace-btn {
         padding: 8px;
@@ -184,9 +186,16 @@
         width: 44px;
         height: 52px;
     }
+    .spell-keyboard {
+        gap: 4px;
+    }
+    .spell-keyboard-row {
+        gap: 4px;
+    }
     .spell-key {
-        height: 38px;
-        min-width: 28px;
-        font-size: 15px;
+        height: 32px;
+        min-width: 26px;
+        padding: 0 4px;
+        font-size: 14px;
     }
 }
