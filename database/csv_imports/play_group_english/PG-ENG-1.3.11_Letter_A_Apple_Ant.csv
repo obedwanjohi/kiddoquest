@@ -6,4 +6,5 @@ speak_repeat,Letter A Apple Ant,Say the letter sound out loud: /a/ /a/ APPLE!,sp
 speak_repeat,Letter A Apple Ant,Say out loud clearly: LETTER A!,speak_letter_a.webp,audio_q5.mp3,1,Letter A,,,,,,Letter A,,,,,,
 matching,Letter A Apple Ant,Match letter A to words starting with A!,,,1,,,,,,,,A,letter_a_card.webp,Apple,apple_a.webp,Ant,ant_a.webp
 matching,Letter A Apple Ant,Match letter A sound /a/!,,,1,,,,,,,,A,letter_a_card.webp,sound /a/,Apple,words,Ant
+spelling,Letter A Apple Ant,Spell the word for this picture!,apple_a.webp,audio_q2.mp3,,,,,,,,apple,,,,,,
 
