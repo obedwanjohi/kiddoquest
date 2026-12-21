@@ -2,3 +2,4 @@ question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,optio
 multiple_choice,Space Alien 3D Shape Search 114,Which space satellite is shaped like a CUBE?,sat_q1.webp,audio_q1.mp3,1,🛰️,🪐,🚀,,,1,,,,,,,
 speak_repeat,Space Alien 3D Shape Search 114,Say out loud: SATELLITE IS A CUBE!,sat_speak.webp,audio_q2.mp3,1,Satellite Is A Cube,,,,,,Satellite Is A Cube,,,,,,
 matching,Space Alien 3D Shape Search 114,Match space 3D shapes!,,,1,,,,,,Satellite 🛰️,Cube,Planet 🪐,Sphere,Rocket 🚀,Cone,,
+memory_match,Space Alien 3D Shape Search 114,Flip the cards and find the matching space shapes!,,,1,🛰️,🪐,🚀,,,,,,,,,,
