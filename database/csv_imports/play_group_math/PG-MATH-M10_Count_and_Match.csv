@@ -1,0 +1,5 @@
+question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
+matching,Count and Match,Match each number to the right amount of apples!,,,1,,,,,,,,1,🍎,2,🍎🍎,3,🍎🍎🍎
+matching,Count and Match,Match each number to the right amount of stars!,,,1,,,,,,,,4,⭐⭐⭐⭐,5,⭐⭐⭐⭐⭐,2,⭐⭐
+count_objects,Count and Match,How many balloons do you see?,,,4,2,3,4,5,🎈,5,,,,,,,
+count_objects,Count and Match,How many balloons do you see?,,,1,2,3,4,5,🎈,2,,,,,,,

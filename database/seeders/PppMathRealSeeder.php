@@ -45,6 +45,22 @@ class PppMathRealSeeder extends Seeder
             ]
         );
 
+        // Counting content was deliberately absent until now — missions 1-5 only
+        // covered sorting/classification, no numbers at all. This is a distinct
+        // topic/slug from the old swept dummy counting content above so it can
+        // never collide with sweepDummyContent()'s deletion list.
+        $countingTopicName = 'Counting & Numbers 1 to 5 (Missions 6 to 10)';
+        $countingTopic = Topic::firstOrCreate(
+            ['slug' => Str::slug($countingTopicName)],
+            [
+                'subject_id' => $subject->id,
+                'name' => $countingTopicName,
+                'description' => "Strand: {$countingTopicName}",
+                'sort_order' => 2,
+                'status' => 'published',
+            ]
+        );
+
         // The kid-facing map only shows missions that belong to an AdventureWorld —
         // a mission with no world is invisible in the UI, so every mission needs one.
         $world = AdventureWorld::firstOrCreate(
@@ -66,16 +82,25 @@ class PppMathRealSeeder extends Seeder
             3 => ['title' => 'Big and Small', 'csv' => 'PG-MATH-M03_Big_and_Small.csv'],
             4 => ['title' => 'Sort by Color', 'csv' => 'PG-MATH-M04_Sort_by_Color.csv'],
             5 => ['title' => 'Sort by Size', 'csv' => 'PG-MATH-M05_Sort_by_Size.csv'],
+            // Counting content — no Capcut movie exists for these yet, so they
+            // reuse Mission 1's movie as a placeholder intro until real ones
+            // are filmed. Flagged clearly, not meant to look finished.
+            6 => ['title' => 'Counting 1 to 3', 'csv' => 'PG-MATH-M06_Counting_1_to_3.csv', 'no_movie' => true],
+            7 => ['title' => 'Counting 4 and 5', 'csv' => 'PG-MATH-M07_Counting_4_and_5.csv', 'no_movie' => true],
+            8 => ['title' => 'Which Number Is This', 'csv' => 'PG-MATH-M08_Which_Number_Is_This.csv', 'no_movie' => true],
+            9 => ['title' => 'More or Less', 'csv' => 'PG-MATH-M09_More_or_Less.csv', 'no_movie' => true],
+            10 => ['title' => 'Count and Match', 'csv' => 'PG-MATH-M10_Count_and_Match.csv', 'no_movie' => true],
         ];
 
         $importer = new QuestionBankCsvImporter();
 
         foreach ($missions as $num => $data) {
             $slug = Str::slug($data['title']);
+            $missionTopic = $num <= 5 ? $topic : $countingTopic;
 
             $lesson = Lesson::firstOrCreate(
                 ['slug' => $slug],
-                ['topic_id' => $topic->id, 'title' => $data['title'], 'sort_order' => $num]
+                ['topic_id' => $missionTopic->id, 'title' => $data['title'], 'sort_order' => $num]
             );
 
             // Clear this mission's OWN previous question bank before re-importing, so re-running
@@ -98,6 +123,9 @@ class PppMathRealSeeder extends Seeder
             }
 
             $movieNum = str_pad((string) $num, 2, '0', STR_PAD_LEFT);
+            $videoUrl = !empty($data['no_movie'])
+                ? '/videos/ppp_math/movie_01.mp4' // placeholder — no real movie filmed for this one yet
+                : '/videos/ppp_math/movie_' . $movieNum . '.mp4';
 
             $mission = Mission::withTrashed()->updateOrCreate(
                 ['slug' => $slug],
@@ -108,7 +136,7 @@ class PppMathRealSeeder extends Seeder
                     'title' => $data['title'],
                     'display_title' => $data['title'],
                     'description' => "Learn {$data['title']} with Leo the Lion!",
-                    'video_url' => '/videos/ppp_math/movie_' . $movieNum . '.mp4',
+                    'video_url' => $videoUrl,
                     'status' => 'published',
                     'sort_order' => $num,
                     'pass_threshold_percent' => 60,
