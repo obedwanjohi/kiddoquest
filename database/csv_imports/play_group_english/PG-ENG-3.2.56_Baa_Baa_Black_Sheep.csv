@@ -5,4 +5,5 @@ multiple_choice,Baa Baa Black Sheep,Touch the soft wool bag from the black sheep
 speak_repeat,Baa Baa Black Sheep,Say out loud clearly: BAA BAA BLACK SHEEP!,speak_baa_baa.webp,audio_q4.mp3,1,Baa Baa Black Sheep,,,,,,Baa Baa Black Sheep,,,,,,
 speak_repeat,Baa Baa Black Sheep,Say out loud: THREE BAGS FULL!,speak_three_bags.webp,audio_q5.mp3,1,Three Bags Full,,,,,,Three Bags Full,,,,,,
 matching,Baa Baa Black Sheep,Match song lines!,,,1,,,,,,,,Baa Baa,Black Sheep,Have You Any,Wool,Three Bags,Full
-matching,Baa Baa Black Sheep,Match sheep rhyme items!,,,1,,,,,,,,Sheep,Sheep,Wool,Wool,Bag,Bag
+matching,Baa Baa Black Sheep,Match sheep rhyme items!,,,1,,,,,,,,Sheep,song_sheep.webp,Wool,song_wool_bags.webp,Bag,song_wool.webp
+

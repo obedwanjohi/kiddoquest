@@ -5,4 +5,5 @@ multiple_choice,Tortoise and Hare,Touch the finish line ribbon from the race!,ra
 speak_repeat,Tortoise and Hare,Say out loud clearly: SLOW AND STEADY!,speak_slow_steady.webp,audio_q4.mp3,1,Slow and Steady,,,,,,Slow and Steady,,,,,,
 speak_repeat,Tortoise and Hare,Say out loud: WINS THE RACE!,speak_wins_race.webp,audio_q5.mp3,1,Wins The Race,,,,,,Wins The Race,,,,,,
 matching,Tortoise and Hare,Match race traits to animals!,,,1,,,,,,,,Tortoise,Slow and Steady,Hare,Fast Runner,Race,Finish Line
-matching,Tortoise and Hare,Match story items!,,,1,,,,,,,,Tortoise,Tortoise,Hare,Hare,Ribbon,Ribbon
+matching,Tortoise and Hare,Match story items!,,,1,,,,,,,,Tortoise,race_tortoise.webp,Hare,race_hare_sleep.webp,Ribbon,race_finish.webp
+

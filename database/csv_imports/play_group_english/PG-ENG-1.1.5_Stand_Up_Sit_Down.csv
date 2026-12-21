@@ -5,5 +5,5 @@ multiple_choice,Stand Up Sit Down,Which picture shows Leo sitting down?,leo_sitt
 multiple_choice,Stand Up Sit Down,Which picture shows standing up high?,leo_standing.webp,audio_q4.mp3,1,Standing Leo,Sitting Leo,Sleeping Leo,,,1,,,,,,,
 speak_repeat,Stand Up Sit Down,Say out loud clearly: STAND UP!,speak_stand_up.webp,audio_q5.mp3,1,Stand Up,,,,,,Stand Up,,,,,,
 speak_repeat,Stand Up Sit Down,Say out loud: SIT DOWN!,speak_sit_down.webp,audio_q6.mp3,1,Sit Down,,,,,,Sit Down,,,,,,
-matching,Stand Up Sit Down,Match opposite commands!,,,1,,,,,,,,Stand Up,Stand Up,Sit Down,Sit Down,Clap Hands,Clap Hands
-matching,Stand Up Sit Down,Match action words!,,,1,,,,,,,,Up,Up,Down,Down,Stop,Stop
+matching,Stand Up Sit Down,Match opposite commands!,,,1,,,,,,,,Stand Up,stand_up.webp,Sit Down,sit_down.webp,Clap Hands,Sound
+matching,Stand Up Sit Down,Match action words!,,,1,,,,,,,,Up,Sky,Down,Ground,Stop,Still

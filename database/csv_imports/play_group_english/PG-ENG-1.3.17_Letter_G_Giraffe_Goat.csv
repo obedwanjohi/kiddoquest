@@ -4,5 +4,6 @@ multiple_choice,Letter G Girl,Touch the happy girl starting with letter G!,girl_
 multiple_choice,Letter G Girl,Listen to the song: G G G - /g/ /g/ /g/ - Girl!,girl_song.webp,audio_q3.mp3,1,Girl,Dog,Frog,,,1,,,,,,,
 speak_repeat,Letter G Girl,Say the phonics song chant: G G G - GIRL!,speak_girl_g.webp,audio_q4.mp3,1,Girl,,,,,,Girl,,,,,,
 speak_repeat,Letter G Girl,Say out loud clearly: LETTER G!,speak_letter_g.webp,audio_q5.mp3,1,Letter G,,,,,,Letter G,,,,,,
-matching,Letter G Girl,Match letter G to Girl!,,,1,,,,,,,,G,G,Girl,Girl,sound /g/,Girl
-matching,Letter G Girl,Match letter G sound /g/!,,,1,,,,,,,,G,G,/g/ /g/ /g/,Girl,Girl,Girl
+matching,Letter G Girl,Match letter G to Girl!,,,1,,,,,,,,G,letter_g_card.webp,Girl,girl_g.webp,sound /g/,Girl
+matching,Letter G Girl,Match letter G sound /g/!,,,1,,,,,,,,G,letter_g_card.webp,/g/ /g/ /g/,Girl,Girl,girl_g.webp
+

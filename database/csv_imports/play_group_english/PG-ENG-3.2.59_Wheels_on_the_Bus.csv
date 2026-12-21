@@ -6,4 +6,4 @@ multiple_choice,Wheels on the Bus,Touch the big yellow bus!,bus_yellow.webp,audi
 speak_repeat,Wheels on the Bus,Say out loud clearly: THE WHEELS ON THE BUS!,speak_wheels_bus.webp,audio_q5.mp3,1,The Wheels On The Bus,,,,,,The Wheels On The Bus,,,,,,
 speak_repeat,Wheels on the Bus,Say out loud: GO ROUND AND ROUND!,speak_round_round.webp,audio_q6.mp3,1,Go Round And Round,,,,,,Go Round And Round,,,,,,
 matching,Wheels on the Bus,Match bus actions!,,,1,,,,,,,,Wheels,Round and Round,Wipers,Swish Swish,Horn,Beep Beep
-matching,Wheels on the Bus,Match bus song items!,,,1,,,,,,,,Vehicle,Bus,Wheel,Wheel,Driver,Driver
+matching,Wheels on the Bus,Match bus song items!,,,1,,,,,,,,Vehicle,Bus,Wheel,bus_wheels.webp,Driver,Seat

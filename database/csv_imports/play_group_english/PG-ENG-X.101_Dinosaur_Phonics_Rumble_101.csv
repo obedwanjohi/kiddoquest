@@ -6,4 +6,5 @@ multiple_choice,Dinosaur Phonics Rumble,Which egg hatches into a baby dinosaur?,
 speak_repeat,Dinosaur Phonics Rumble,Say out loud clearly: DINOSAUR PHONICS RUMBLE!,speak_dino_rumble.webp,audio_q5.mp3,1,Dinosaur Phonics Rumble,,,,,,Dinosaur Phonics Rumble,,,,,,
 speak_repeat,Dinosaur Phonics Rumble,Say out loud: STOMP AND ROAR!,speak_stomp_roar.webp,audio_q6.mp3,1,Stomp and Roar,,,,,,Stomp and Roar,,,,,,
 matching,Dinosaur Phonics Rumble,Match dino sounds to letters!,,,1,,,,,,,,D,/d/,T,/t/,R,/r/
-matching,Dinosaur Phonics Rumble,Match dino rumble items!,,,1,,,,,,,,Dino,Dino,T-Rex,T-Rex,Egg,Dino Egg
+matching,Dinosaur Phonics Rumble,Match dino rumble items!,,,1,,,,,,,,Dino,rumble_dino.webp,T-Rex,rumble_trex.webp,Egg,Dino Egg
+

@@ -4,5 +4,6 @@ multiple_choice,Letter I Igloo Insect,Touch the ice home starting with letter I!
 multiple_choice,Letter I Igloo Insect,Touch the tiny bug starting with letter I!,insect_i.webp,audio_q3.mp3,1,Insect,Cat,Dog,,,1,,,,,,,
 speak_repeat,Letter I Igloo Insect,Say the letter sound out loud: /i/ /i/ IGLOO!,speak_igloo_i.webp,audio_q4.mp3,1,Igloo,,,,,,Igloo,,,,,,
 speak_repeat,Letter I Igloo Insect,Say out loud clearly: LETTER I!,speak_letter_i.webp,audio_q5.mp3,1,Letter I,,,,,,Letter I,,,,,,
-matching,Letter I Igloo Insect,Match letter I to words starting with I!,,,1,,,,,,,,I,I,Igloo,Igloo,Insect,Insect
-matching,Letter I Igloo Insect,Match letter I sound /i/!,,,1,,,,,,,,I,I,sound /i/,Igloo,words,Insect
+matching,Letter I Igloo Insect,Match letter I to words starting with I!,,,1,,,,,,,,I,letter_i_card.webp,Igloo,igloo_i.webp,Insect,insect_i.webp
+matching,Letter I Igloo Insect,Match letter I sound /i/!,,,1,,,,,,,,I,letter_i_card.webp,sound /i/,Igloo,words,Insect
+

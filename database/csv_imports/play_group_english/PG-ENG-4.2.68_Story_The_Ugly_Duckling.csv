@@ -5,4 +5,5 @@ multiple_choice,The Ugly Duckling,Touch the little grey duckling before he grew 
 speak_repeat,The Ugly Duckling,Say out loud clearly: BEAUTIFUL WHITE SWAN!,speak_beautiful_swan.webp,audio_q4.mp3,1,Beautiful White Swan,,,,,,Beautiful White Swan,,,,,,
 speak_repeat,The Ugly Duckling,Say out loud: THE UGLY DUCKLING!,speak_ugly_duckling.webp,audio_q5.mp3,1,The Ugly Duckling,,,,,,The Ugly Duckling,,,,,,
 matching,The Ugly Duckling,Match growth stages!,,,1,,,,,,,,Little,Grey Duckling,Grew Into,Beautiful Swan,Swam In,Blue Pond
-matching,The Ugly Duckling,Match story birds!,,,1,,,,,,,,Duckling,Duckling,Swan,Swan,Pond,Pond
+matching,The Ugly Duckling,Match story birds!,,,1,,,,,,,,Duckling,duckling_grey.webp,Swan,duckling_swan.webp,Pond,duckling_pond.webp
+

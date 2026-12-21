@@ -5,4 +5,5 @@ multiple_choice,Pirate Phonics Code,Which secret code unlocks the pirate cave do
 speak_repeat,Pirate Phonics Code,Say out loud clearly: UNLOCK THE TREASURE CODE!,speak_unlock_code.webp,audio_q4.mp3,1,Unlock The Treasure Code,,,,,,Unlock The Treasure Code,,,,,,
 speak_repeat,Pirate Phonics Code,Say out loud: PIRATE PHONICS CODE!,speak_pirate_code.webp,audio_q5.mp3,1,Pirate Phonics Code,,,,,,Pirate Phonics Code,,,,,,
 matching,Pirate Phonics Code,Match pirate sounds to code clues!,,,1,,,,,,,,/m/,Treasure Map,/c/,Gold Coin,/k/,Cave Key
-matching,Pirate Phonics Code,Match secret code items!,,,1,,,,,,,,Map,Map,Coin,Coin,Key,Key
+matching,Pirate Phonics Code,Match secret code items!,,,1,,,,,,,,Map,pirate_map_m.webp,Coin,pirate_coin_c.webp,Key,pirate_cave_key.webp
+

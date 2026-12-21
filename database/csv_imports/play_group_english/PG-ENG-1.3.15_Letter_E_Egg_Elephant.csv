@@ -4,5 +4,6 @@ multiple_choice,Letter E Egg Elephant,Touch the food object starting with letter
 multiple_choice,Letter E Egg Elephant,Touch the big animal starting with letter E!,elephant_e.webp,audio_q3.mp3,1,Elephant,Dog,Cat,,,1,,,,,,,
 speak_repeat,Letter E Egg Elephant,Say the letter sound out loud: /e/ /e/ EGG!,speak_egg_e.webp,audio_q4.mp3,1,Egg,,,,,,Egg,,,,,,
 speak_repeat,Letter E Egg Elephant,Say out loud clearly: LETTER E!,speak_letter_e.webp,audio_q5.mp3,1,Letter E,,,,,,Letter E,,,,,,
-matching,Letter E Egg Elephant,Match letter E to words starting with E!,,,1,,,,,,,,E,E,Egg,Egg,Elephant,Elephant
-matching,Letter E Egg Elephant,Match letter E sound /e/!,,,1,,,,,,,,E,E,sound /e/,Egg,words,Elephant
+matching,Letter E Egg Elephant,Match letter E to words starting with E!,,,1,,,,,,,,E,letter_e_card.webp,Egg,egg_e.webp,Elephant,elephant_e.webp
+matching,Letter E Egg Elephant,Match letter E sound /e/!,,,1,,,,,,,,E,letter_e_card.webp,sound /e/,Egg,words,Elephant
+

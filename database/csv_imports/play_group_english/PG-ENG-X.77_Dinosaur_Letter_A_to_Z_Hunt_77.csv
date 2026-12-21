@@ -5,4 +5,5 @@ multiple_choice,Dinosaur Letter Hunt,Find the dinosaur nest hidden under giant l
 speak_repeat,Dinosaur Letter Hunt,Say out loud clearly: DINOSAUR LETTER HUNT!,speak_dino_hunt.webp,audio_q4.mp3,1,Dinosaur Letter Hunt,,,,,,Dinosaur Letter Hunt,,,,,,
 speak_repeat,Dinosaur Letter Hunt,Say out loud: FOUND THE LETTER EGG!,speak_found_egg.webp,audio_q5.mp3,1,Found The Letter Egg,,,,,,Found The Letter Egg,,,,,,
 matching,Dinosaur Letter Hunt,Match dinosaur letter items!,,,1,,,,,,,,Egg,A,Fossil,B,Nest,C
-matching,Dinosaur Letter Hunt,Match hunt items!,,,1,,,,,,,,Dino,Dino,Egg,Egg,Fossil,Fossil
+matching,Dinosaur Letter Hunt,Match hunt items!,,,1,,,,,,,,Dino,speak_dino_hunt.webp,Egg,dino_egg_a.webp,Fossil,dino_fossil_b.webp
+

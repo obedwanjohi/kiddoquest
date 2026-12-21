@@ -5,4 +5,5 @@ multiple_choice,Humpty Dumpty,Who came to help Humpty Dumpty?,humpty_horses.webp
 speak_repeat,Humpty Dumpty,Say out loud clearly: HUMPTY DUMPTY SAT ON A WALL!,speak_humpty_wall.webp,audio_q4.mp3,1,Humpty Dumpty Sat On A Wall,,,,,,Humpty Dumpty Sat On A Wall,,,,,,
 speak_repeat,Humpty Dumpty,Say out loud: HUMPTY DUMPTY HAD A GREAT FALL!,speak_humpty_fall.webp,audio_q5.mp3,1,Humpty Dumpty Had A Great Fall,,,,,,Humpty Dumpty Had A Great Fall,,,,,,
 matching,Humpty Dumpty,Match Humpty Dumpty story lines!,,,1,,,,,,,,Humpty Dumpty,Sat On A Wall,Humpty Dumpty,Had A Great Fall,King's Horses,King's Men
-matching,Humpty Dumpty,Match Humpty story items!,,,1,,,,,,,,Humpty,Humpty,Wall,Wall,Horse,Horse
+matching,Humpty Dumpty,Match Humpty story items!,,,1,,,,,,,,Humpty,humpty_wall.webp,Wall,humpty_wall.webp,Horse,humpty_horses.webp
+

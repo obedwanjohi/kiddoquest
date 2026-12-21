@@ -5,4 +5,5 @@ multiple_choice,Vocabulary Word Builder,Touch the comfortable walking shoes!,bui
 speak_repeat,Vocabulary Word Builder,Say out loud clearly: VOCABULARY WORD BUILDER!,speak_word_builder.webp,audio_q4.mp3,1,Vocabulary Word Builder,,,,,,Vocabulary Word Builder,,,,,,
 speak_repeat,Vocabulary Word Builder,Say out loud: I KNOW MY WORDS!,speak_know_my_words.webp,audio_q5.mp3,1,I Know My Words,,,,,,I Know My Words,,,,,,
 matching,Vocabulary Word Builder,Match categories to items!,,,1,,,,,,,,Toy,Ball,School,Book,Clothes,Shoes
-matching,Vocabulary Word Builder,Match everyday items!,,,1,,,,,,,,Ball,Ball,Book,Book,Shoes,Shoes
+matching,Vocabulary Word Builder,Match everyday items!,,,1,,,,,,,,Ball,builder_ball.webp,Book,builder_book.webp,Shoes,builder_shoes.webp
+

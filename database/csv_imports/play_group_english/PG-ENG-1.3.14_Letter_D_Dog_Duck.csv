@@ -4,5 +4,6 @@ multiple_choice,Letter D Dog Duck,Touch the playful puppy that starts with lette
 multiple_choice,Letter D Dog Duck,Touch the yellow bird that swims starting with letter D!,duck_d.webp,audio_q3.mp3,1,Duck,Apple,Car,,,1,,,,,,,
 speak_repeat,Letter D Dog Duck,Say the letter sound out loud: /d/ /d/ DOG!,speak_dog_d.webp,audio_q4.mp3,1,Dog,,,,,,Dog,,,,,,
 speak_repeat,Letter D Dog Duck,Say out loud clearly: LETTER D!,speak_letter_d.webp,audio_q5.mp3,1,Letter D,,,,,,Letter D,,,,,,
-matching,Letter D Dog Duck,Match letter D to words starting with D!,,,1,,,,,,,,D,D,Dog,Dog,Duck,Duck
-matching,Letter D Dog Duck,Match letter D sound /d/!,,,1,,,,,,,,D,D,sound /d/,Dog,words,Duck
+matching,Letter D Dog Duck,Match letter D to words starting with D!,,,1,,,,,,,,D,letter_d_card.webp,Dog,dog_d.webp,Duck,duck_d.webp
+matching,Letter D Dog Duck,Match letter D sound /d/!,,,1,,,,,,,,D,letter_d_card.webp,sound /d/,Dog,words,Duck
+

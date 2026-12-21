@@ -5,5 +5,6 @@ multiple_choice,Open and Close,Which gift box is OPEN?,gift_open.webp,audio_q3.m
 multiple_choice,Open and Close,Which book is CLOSED?,book_closed.webp,audio_q4.mp3,1,Closed Book,Open Book,Yellow Star,,,1,,,,,,,
 speak_repeat,Open and Close,Say out loud clearly: OPEN!,speak_open.webp,audio_q5.mp3,1,Open,,,,,,Open,,,,,,
 speak_repeat,Open and Close,Say out loud: CLOSE THE BOX!,speak_close_box.webp,audio_q6.mp3,1,Close The Box,,,,,,Close The Box,,,,,,
-matching,Open and Close,Match open and closed pairs!,,,1,,,,,,,,Open Box,Open Box,Closed Box,Closed Box,Open Door,Open Door
-matching,Open and Close,Match opposite action words!,,,1,,,,,,,,Open,Open,Close,Close,In,In
+matching,Open and Close,Match open and closed pairs!,,,1,,,,,,,,Open Box,box_open.webp,Closed Door,door_closed.webp,Open Gift,gift_open.webp
+matching,Open and Close,Match opposite action words!,,,1,,,,,,,,Open,box_open.webp,Close,speak_close_box.webp,In,Out
+

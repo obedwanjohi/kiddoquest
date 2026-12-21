@@ -5,4 +5,5 @@ multiple_choice,Twinkle Twinkle Little Star,The star shines up above the world s
 speak_repeat,Twinkle Twinkle Little Star,Say out loud clearly: TWINKLE TWINKLE LITTLE STAR!,speak_twinkle_song.webp,audio_q4.mp3,1,Twinkle Twinkle Little Star,,,,,,Twinkle Twinkle Little Star,,,,,,
 speak_repeat,Twinkle Twinkle Little Star,Say out loud: LIKE A DIAMOND IN THE SKY!,speak_diamond_sky.webp,audio_q5.mp3,1,Like A Diamond In The Sky,,,,,,Like A Diamond In The Sky,,,,,,
 matching,Twinkle Twinkle Little Star,Match nursery rhyme lines!,,,1,,,,,,,,Twinkle,Star,Up Above,World,Diamond,Sky
-matching,Twinkle Twinkle Little Star,Match sky pictures to words!,,,1,,,,,,,,Star,Star,Sky,Sky,Moon,Moon
+matching,Twinkle Twinkle Little Star,Match sky pictures to words!,,,1,,,,,,,,Star,song_star.webp,Sky,speak_diamond_sky.webp,Moon,Night
+

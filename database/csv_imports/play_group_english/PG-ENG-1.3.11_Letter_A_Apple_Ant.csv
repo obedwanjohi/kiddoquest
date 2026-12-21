@@ -4,5 +4,6 @@ multiple_choice,Letter A Apple Ant,Touch the red picture that starts with letter
 multiple_choice,Letter A Apple Ant,Touch the tiny insect that starts with letter A!,ant_a.webp,audio_q3.mp3,1,Ant,Dog,Bird,,,1,,,,,,,
 speak_repeat,Letter A Apple Ant,Say the letter sound out loud: /a/ /a/ APPLE!,speak_apple.webp,audio_q4.mp3,1,Apple,,,,,,Apple,,,,,,
 speak_repeat,Letter A Apple Ant,Say out loud clearly: LETTER A!,speak_letter_a.webp,audio_q5.mp3,1,Letter A,,,,,,Letter A,,,,,,
-matching,Letter A Apple Ant,Match letter A to words starting with A!,,,1,,,,,,,,A,A,Apple,Apple,Ant,Ant
-matching,Letter A Apple Ant,Match letter A sound /a/!,,,1,,,,,,,,A,A,sound /a/,Apple,words,Ant
+matching,Letter A Apple Ant,Match letter A to words starting with A!,,,1,,,,,,,,A,letter_a_card.webp,Apple,apple_a.webp,Ant,ant_a.webp
+matching,Letter A Apple Ant,Match letter A sound /a/!,,,1,,,,,,,,A,letter_a_card.webp,sound /a/,Apple,words,Ant
+

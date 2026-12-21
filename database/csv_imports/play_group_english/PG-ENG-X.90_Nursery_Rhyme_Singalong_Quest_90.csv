@@ -5,4 +5,5 @@ multiple_choice,Nursery Rhyme Quest,Complete the song: The Wheels on the...?,que
 speak_repeat,Nursery Rhyme Quest,Say out loud clearly: NURSERY RHYME QUEST!,speak_rhyme_quest.webp,audio_q4.mp3,1,Nursery Rhyme Quest,,,,,,Nursery Rhyme Quest,,,,,,
 speak_repeat,Nursery Rhyme Quest,Say out loud: SINGALONG CONCERT!,speak_singalong_concert.webp,audio_q5.mp3,1,Singalong Concert,,,,,,Singalong Concert,,,,,,
 matching,Nursery Rhyme Quest,Match song beginnings to missing words!,,,1,,,,,,,,Twinkle Twinkle,Star,Baa Baa,Black Sheep,Wheels on the,Bus
-matching,Nursery Rhyme Quest,Match song items!,,,1,,,,,,,,Star,Star,Sheep,Sheep,Bus,Bus
+matching,Nursery Rhyme Quest,Match song items!,,,1,,,,,,,,Star,quest_star.webp,Sheep,quest_sheep.webp,Bus,quest_bus.webp
+

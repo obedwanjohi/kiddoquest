@@ -5,4 +5,5 @@ multiple_choice,Circus Rhyme Carnival,Touch the yummy bag of circus popcorn!,car
 speak_repeat,Circus Rhyme Carnival,Say out loud clearly: RING THE CARNIVAL BELL!,speak_ring_bell.webp,audio_q4.mp3,1,Ring The Carnival Bell,,,,,,Ring The Carnival Bell,,,,,,
 speak_repeat,Circus Rhyme Carnival,Say out loud: CIRCUS RHYME CARNIVAL!,speak_rhyme_carnival.webp,audio_q5.mp3,1,Circus Rhyme Carnival,,,,,,Circus Rhyme Carnival,,,,,,
 matching,Circus Rhyme Carnival,Match carnival rhyming targets!,,,1,,,,,,,,Cat,Hat Target,Dog,Frog Target,Sun,Fun Target
-matching,Circus Rhyme Carnival,Match carnival treats!,,,1,,,,,,,,Bell,Ring Bell,Popcorn,Popcorn,Ticket,Ticket
+matching,Circus Rhyme Carnival,Match carnival treats!,,,1,,,,,,,,Bell,Ring Bell,Popcorn,carnival_popcorn.webp,Ticket,Entry Pass
+

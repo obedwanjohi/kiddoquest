@@ -5,4 +5,5 @@ multiple_choice,Rhyme Time Star Car,Which picture rhymes with CAR?,rhyme_jar.web
 speak_repeat,Rhyme Time Star Car,Say out loud clearly: STAR AND CAR!,speak_star_car.webp,audio_q4.mp3,1,Star and Car,,,,,,Star and Car,,,,,,
 speak_repeat,Rhyme Time Star Car,Say out loud: TWINKLE STAR!,speak_twinkle_star.webp,audio_q5.mp3,1,Twinkle Star,,,,,,Twinkle Star,,,,,,
 matching,Rhyme Time Star Car,Match rhyming words!,,,1,,,,,,,,Star,Car,Car,Jar,Star,Jar
-matching,Rhyme Time Star Car,Match rhymes to pictures!,,,1,,,,,,,,Star,Star,Car,Car,Jar,Jar
+matching,Rhyme Time Star Car,Match rhymes to pictures!,,,1,,,,,,,,Star,rhyme_star.webp,Car,rhyme_car.webp,Jar,rhyme_jar.webp
+

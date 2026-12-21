@@ -6,4 +6,5 @@ multiple_choice,Three Little Pigs,Which house was made of wooden sticks?,story_s
 speak_repeat,Three Little Pigs,Say out loud clearly: THREE LITTLE PIGS!,speak_three_pigs.webp,audio_q5.mp3,1,Three Little Pigs,,,,,,Three Little Pigs,,,,,,
 speak_repeat,Three Little Pigs,Say out loud: STURDY BRICK HOUSE!,speak_brick_house.webp,audio_q6.mp3,1,Sturdy Brick House,,,,,,Sturdy Brick House,,,,,,
 matching,Three Little Pigs,Match pigs to their house materials!,,,1,,,,,,,,First Pig,Straw,Second Pig,Sticks,Third Pig,Bricks
-matching,Three Little Pigs,Match story items!,,,1,,,,,,,,Pigs,Pigs,Wolf,Wolf,House,House
+matching,Three Little Pigs,Match story items!,,,1,,,,,,,,Pigs,speak_three_pigs.webp,Wolf,story_wolf.webp,House,story_brick_house.webp
+

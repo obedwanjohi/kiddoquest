@@ -5,4 +5,5 @@ multiple_choice,Underwater Phonics Reef,Touch Submarine Leo exploring the ocean 
 speak_repeat,Underwater Phonics Reef,Say out loud clearly: UNDERWATER PHONICS REEF!,speak_underwater_reef.webp,audio_q4.mp3,1,Underwater Phonics Reef,,,,,,Underwater Phonics Reef,,,,,,
 speak_repeat,Underwater Phonics Reef,Say out loud: FISH AND OCTOPUS!,speak_fish_octopus.webp,audio_q5.mp3,1,Fish and Octopus,,,,,,Fish and Octopus,,,,,,
 matching,Underwater Phonics Reef,Match ocean letters to animals!,,,1,,,,,,,,F,Fish,O,Octopus,S,Submarine
-matching,Underwater Phonics Reef,Match ocean items!,,,1,,,,,,,,Fish,Fish,Octopus,Octopus,Reef,Coral Reef
+matching,Underwater Phonics Reef,Match ocean items!,,,1,,,,,,,,Fish,reef_fish_f.webp,Octopus,reef_octopus_o.webp,Reef,Coral Reef
+

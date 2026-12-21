@@ -6,4 +6,5 @@ multiple_choice,Goldilocks Three Bears,Which bed was cozy and just right?,goldi_
 speak_repeat,Goldilocks Three Bears,Say out loud clearly: THREE BEARS!,speak_three_bears.webp,audio_q5.mp3,1,Three Bears,,,,,,Three Bears,,,,,,
 speak_repeat,Goldilocks Three Bears,Say out loud: JUST RIGHT!,speak_just_right.webp,audio_q6.mp3,1,Just Right,,,,,,Just Right,,,,,,
 matching,Goldilocks Three Bears,Match bears to porridge bowls!,,,1,,,,,,,,Papa Bear,Hot Bowl,Mama Bear,Cold Bowl,Baby Bear,Just Right
-matching,Goldilocks Three Bears,Match story items!,,,1,,,,,,,,Goldilocks,Goldilocks,Porridge,Porridge,Bed,Bed
+matching,Goldilocks Three Bears,Match story items!,,,1,,,,,,,,Goldilocks,goldi_character.webp,Porridge,goldi_porridge.webp,Bed,goldi_bed.webp
+

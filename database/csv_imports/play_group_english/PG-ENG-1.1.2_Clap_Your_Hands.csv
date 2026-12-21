@@ -5,4 +5,4 @@ multiple_choice,Clap Your Hands,Listen: Touch your head!,touch_head.webp,audio_q
 speak_repeat,Clap Your Hands,Say out loud clearly: CLAP!,speak_clap.webp,audio_q4.mp3,1,Clap,,,,,,Clap,,,,,,
 speak_repeat,Clap Your Hands,Say out loud: CLAP YOUR HANDS!,speak_clap_hands.webp,audio_q5.mp3,1,Clap Your Hands,,,,,,Clap Your Hands,,,,,,
 matching,Clap Your Hands,Match action words to action icons!,,,1,,,,,,,,Clap,Clap Hands,Stomp,Stomp Feet,Wave,Wave Hands
-matching,Clap Your Hands,Match body parts!,,,1,,,,,,,,Hands,Hands,Feet,Feet,Head,Head
+matching,Clap Your Hands,Match body parts!,,,1,,,,,,,,Hands,clap_hands.webp,Feet,stomp_feet.webp,Head,touch_head.webp

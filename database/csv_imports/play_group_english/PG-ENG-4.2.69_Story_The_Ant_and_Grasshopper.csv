@@ -5,4 +5,5 @@ multiple_choice,Ant and Grasshopper,What grain did the ant carry to his nest for
 speak_repeat,Ant and Grasshopper,Say out loud clearly: WORK HARD AND PREPARE!,speak_work_hard.webp,audio_q4.mp3,1,Work Hard and Prepare,,,,,,Work Hard and Prepare,,,,,,
 speak_repeat,Ant and Grasshopper,Say out loud: THE ANT AND GRASSHOPPER!,speak_ant_grasshopper.webp,audio_q5.mp3,1,The Ant and Grasshopper,,,,,,The Ant and Grasshopper,,,,,,
 matching,Ant and Grasshopper,Match habits to characters!,,,1,,,,,,,,Ant,Worked Hard,Grasshopper,Sang Songs,Winter,Shared Food
-matching,Ant and Grasshopper,Match story items!,,,1,,,,,,,,Ant,Ant,Grasshopper,Grasshopper,Corn,Grain
+matching,Ant and Grasshopper,Match story items!,,,1,,,,,,,,Ant,ant_working.webp,Grasshopper,grasshopper_singing.webp,Corn,Grain
+
