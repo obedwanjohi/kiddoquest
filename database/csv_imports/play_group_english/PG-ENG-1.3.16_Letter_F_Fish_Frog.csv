@@ -6,4 +6,4 @@ speak_repeat,Letter F Fish Frog,Say the letter sound out loud: /f/ /f/ FISH!,spe
 speak_repeat,Letter F Fish Frog,Say out loud clearly: LETTER F!,speak_letter_f.webp,audio_q5.mp3,1,Letter F,,,,,,Letter F,,,,,,
 matching,Letter F Fish Frog,Match letter F to words starting with F!,,,1,,,,,,,,F,letter_f_card.webp,Fish,fish_f.webp,Frog,frog_f.webp
 matching,Letter F Fish Frog,Match letter F sound /f/!,,,1,,,,,,,,F,letter_f_card.webp,sound /f/,Fish,words,Frog
-
+spelling,Letter F Fish Frog,Spell the word for this picture!,fish_f.webp,audio_q2.mp3,,,,,,,,fish,,,,,,

@@ -6,4 +6,4 @@ speak_repeat,Letter D Dog Duck,Say the letter sound out loud: /d/ /d/ DOG!,speak
 speak_repeat,Letter D Dog Duck,Say out loud clearly: LETTER D!,speak_letter_d.webp,audio_q5.mp3,1,Letter D,,,,,,Letter D,,,,,,
 matching,Letter D Dog Duck,Match letter D to words starting with D!,,,1,,,,,,,,D,letter_d_card.webp,Dog,dog_d.webp,Duck,duck_d.webp
 matching,Letter D Dog Duck,Match letter D sound /d/!,,,1,,,,,,,,D,letter_d_card.webp,sound /d/,Dog,words,Duck
-
+spelling,Letter D Dog Duck,Spell the word for this picture!,dog_d.webp,audio_q2.mp3,,,,,,,,dog,,,,,,

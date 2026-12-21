@@ -6,4 +6,4 @@ speak_repeat,Letter E Egg Elephant,Say the letter sound out loud: /e/ /e/ EGG!,s
 speak_repeat,Letter E Egg Elephant,Say out loud clearly: LETTER E!,speak_letter_e.webp,audio_q5.mp3,1,Letter E,,,,,,Letter E,,,,,,
 matching,Letter E Egg Elephant,Match letter E to words starting with E!,,,1,,,,,,,,E,letter_e_card.webp,Egg,egg_e.webp,Elephant,elephant_e.webp
 matching,Letter E Egg Elephant,Match letter E sound /e/!,,,1,,,,,,,,E,letter_e_card.webp,sound /e/,Egg,words,Elephant
-
+spelling,Letter E Egg Elephant,Spell the word for this picture!,egg_e.webp,audio_q2.mp3,,,,,,,,egg,,,,,,

@@ -2,3 +2,4 @@ question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,optio
 multiple_choice,Bible Hero Courage Quest 60,Who was brave and obeyed God when facing lions?,dan_q1.webp,audio_q1.mp3,1,Daniel 🧔,Goliath,Pharaoh,A Shepherd Boy,,1,,,,,,,
 speak_repeat,Bible Hero Courage Quest 60,Say out loud: BE BRAVE AND TRUST GOD!,brave_speak.webp,audio_q2.mp3,1,Be Brave and Trust God,,,,,,Be Brave and Trust God,,,,,,
 matching,Bible Hero Courage Quest 60,Match Bible heroes!,,,1,,,,,,Daniel 🧔,Brave in Lions Den,David 👦,Brave against Giant,Noah ⛵,Obedient in Ark,,
+memory_match,Bible Hero Courage Quest 60,Flip the cards and find the matching brave heroes!,,,1,🧔,👦,⛵,,,,,,,,,,

@@ -6,4 +6,4 @@ speak_repeat,Letter H Hat House,Say the letter sound out loud: /h/ /h/ HAT!,spea
 speak_repeat,Letter H Hat House,Say out loud clearly: LETTER H!,speak_letter_h.webp,audio_q5.mp3,1,Letter H,,,,,,Letter H,,,,,,
 matching,Letter H Hat House,Match letter H to words starting with H!,,,1,,,,,,,,H,letter_h_card.webp,Hat,hat_h.webp,House,house_h.webp
 matching,Letter H Hat House,Match letter H sound /h/!,,,1,,,,,,,,H,letter_h_card.webp,sound /h/,Hat,words,House
-
+spelling,Letter H Hat House,Spell the word for this picture!,hat_h.webp,audio_q2.mp3,,,,,,,,hat,,,,,,

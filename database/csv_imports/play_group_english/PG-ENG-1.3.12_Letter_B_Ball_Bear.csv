@@ -6,4 +6,4 @@ speak_repeat,Letter B Ball Bear,Say the letter sound out loud: /b/ /b/ BALL!,spe
 speak_repeat,Letter B Ball Bear,Say out loud clearly: LETTER B!,speak_letter_b.webp,audio_q5.mp3,1,Letter B,,,,,,Letter B,,,,,,
 matching,Letter B Ball Bear,Match letter B to words starting with B!,,,1,,,,,,,,B,letter_b_card.webp,Ball,ball_b.webp,Bear,bear_b.webp
 matching,Letter B Ball Bear,Match letter B sound /b/!,,,1,,,,,,,,B,letter_b_card.webp,sound /b/,Ball,words,Bear
-
+spelling,Letter B Ball Bear,Spell the word for this picture!,ball_b.webp,audio_q2.mp3,,,,,,,,ball,,,,,,

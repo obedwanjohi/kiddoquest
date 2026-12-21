@@ -6,4 +6,4 @@ speak_repeat,Letter C Cat Car,Say the letter sound out loud: /k/ /k/ CAT!,speak_
 speak_repeat,Letter C Cat Car,Say out loud clearly: LETTER C!,speak_letter_c.webp,audio_q5.mp3,1,Letter C,,,,,,Letter C,,,,,,
 matching,Letter C Cat Car,Match letter C to words starting with C!,,,1,,,,,,,,C,letter_c_card.webp,Cat,cat_c.webp,Car,car_c.webp
 matching,Letter C Cat Car,Match letter C sound /k/!,,,1,,,,,,,,C,letter_c_card.webp,sound /k/,Cat,words,Car
-
+spelling,Letter C Cat Car,Spell the word for this picture!,cat_c.webp,audio_q2.mp3,,,,,,,,cat,,,,,,
