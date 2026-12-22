@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Singing Praise Songs,What does the Bible tell us to make?,p1_cre_m28_q1_img.webp,p1_cre_m28_q1_prompt.mp3,2,😴 Quiet Sleep,🎵 A Joyful Noise,😠 Angry Words,🙊 Silence,,,,,,,,,
-multiple_choice,Singing Praise Songs,What instrument does Leo shake?,p1_cre_m28_q2_img.webp,p1_cre_m28_q2_prompt.mp3,3,🎸 Guitar,🥁 Drum,🪘 Tambourine,🎺 Trumpet,,,,,,,,,
-multiple_choice,Singing Praise Songs,What do we clap while singing praise?,p1_cre_m28_q3_img.webp,p1_cre_m28_q3_prompt.mp3,2,👣 Feet,👐 Hands,👂 Ears,🦵 Knees,,,,,,,,,
-sorting,Singing Praise Songs,Sort the ways we praise!,p1_cre_m28_q4_img.webp,p1_cre_m28_q4_prompt.mp3,1,,,,,,,,🎤 Sing With Our Voice,Praise The Lord 🎵,👏 Clap Our Hands,Praise The Lord 🎵,😠 Shout Angry Words,Not Praise 😠
-sorting,Singing Praise Songs,Sort the praise instruments!,p1_cre_m28_q5_img.webp,p1_cre_m28_q5_prompt.mp3,1,,,,,,,,🪘 Tambourine,Praise Instruments 🎶,🥁 Drum,Praise Instruments 🎶,🧹 Broom,Not An Instrument
-sorting,Singing Praise Songs,Sort the joyful praise hearts!,p1_cre_m28_q6_img.webp,p1_cre_m28_q6_prompt.mp3,1,,,,,,,,💖 Singing Praise Fills,Heart With Joy 🎵,🙌 Lifting Hands Up,Heart With Joy 🎵,😞 Grumbling Words,Not Joyful 😠
+multiple_choice,"Singing Praise Songs","What does the Bible tell us to make?",p1_cre_m28_q1_img.webp,p1_cre_m28_q1_prompt.mp3,2,"😴 Quiet Sleep","🎵 A Joyful Noise","😠 Angry Words","🙊 Silence",,,,,,,,,
+multiple_choice,"Singing Praise Songs","What instrument does Leo shake?",p1_cre_m28_q2_img.webp,p1_cre_m28_q2_prompt.mp3,3,"🎸 Guitar","🥁 Drum","🪘 Tambourine","🎺 Trumpet",,,,,,,,,
+multiple_choice,"Singing Praise Songs","What do we clap while singing praise?",p1_cre_m28_q3_img.webp,p1_cre_m28_q3_prompt.mp3,2,"👣 Feet","👐 Hands","👂 Ears","🦵 Knees",,,,,,,,,
+sorting,"Singing Praise Songs","Sort the ways we praise!",p1_cre_m28_q4_img.webp,p1_cre_m28_q4_prompt.mp3,1,,,,,,,,"🎤 Sing With Our Voice","Praise The Lord 🎵","👏 Clap Our Hands","Praise With Clapping 👏","😠 Shout Angry Words","Not Praise 😠"
+sorting,"Singing Praise Songs","Sort the praise instruments!",p1_cre_m28_q5_img.webp,p1_cre_m28_q5_prompt.mp3,1,,,,,,,,"🪘 Tambourine","Praise Instruments 🎶","🥁 Drum","Praise Drum Instrument 🥁","🧹 Broom","Not An Instrument"
+sorting,"Singing Praise Songs","Sort the joyful praise hearts!",p1_cre_m28_q6_img.webp,p1_cre_m28_q6_prompt.mp3,1,,,,,,,,"💖 Singing Praise Fills","Heart With Joy 🎵","🙌 Lifting Hands Up","Joyful Hands Up 🙌","😞 Grumbling Words","Not Joyful 😠"

@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Sharing With Others,What does sharing bring to everyone?,p1_cre_m30_q1_img.webp,p1_cre_m30_q1_prompt.mp3,3,😠 Trouble,😢 Tears,😊 Great Joy,😴 Sleep,,,,,,,,,
-multiple_choice,Sharing With Others,Who loves a cheerful giver?,p1_cre_m30_q2_img.webp,p1_cre_m30_q2_prompt.mp3,1,🙏 God,🤖 Robot,🐘 Elephant,🚗 Car,,,,,,,,,
-multiple_choice,Sharing With Others,Who shared his small lunch with Jesus?,p1_cre_m30_q3_img.webp,p1_cre_m30_q3_prompt.mp3,2,👑 A King,🧒 A Little Boy,🦁 A Lion,🧙 A Wizard,,,,,,,,,
-sorting,Sharing With Others,Sort the sharing actions!,p1_cre_m30_q4_img.webp,p1_cre_m30_q4_prompt.mp3,1,,,,,,,,🧸 Share Toys,Sharing Is Caring 💖,🍎 Share Snacks,Sharing Is Caring 💖,😠 Keep Everything,Not Sharing 😠
-sorting,Sharing With Others,Sort the cheerful giver hearts!,p1_cre_m30_q5_img.webp,p1_cre_m30_q5_prompt.mp3,1,,,,,,,,😊 Give With Joy,Cheerful Giver 💖,🎁 Offer Gifts,Cheerful Giver 💖,😢 Give Grumpily,Not Cheerful
-sorting,Sharing With Others,Sort the little boy's blessing!,p1_cre_m30_q6_img.webp,p1_cre_m30_q6_prompt.mp3,1,,,,,,,,🧒 Small Lunch Shared,Big Blessing 🧺,🙏 Jesus Blessed It,Big Blessing 🧺,🙈 Hiding My Food,Not A Blessing
+multiple_choice,"Sharing With Others","What does sharing bring to everyone?",p1_cre_m30_q1_img.webp,p1_cre_m30_q1_prompt.mp3,3,"😠 Trouble","😢 Tears","😊 Great Joy","😴 Sleep",,,,,,,,,
+multiple_choice,"Sharing With Others","Who loves a cheerful giver?",p1_cre_m30_q2_img.webp,p1_cre_m30_q2_prompt.mp3,1,"🙏 God","🤖 Robot","🐘 Elephant","🚗 Car",,,,,,,,,
+multiple_choice,"Sharing With Others","Who shared his small lunch with Jesus?",p1_cre_m30_q3_img.webp,p1_cre_m30_q3_prompt.mp3,2,"👑 A King","🧒 A Little Boy","🦁 A Lion","🧙 A Wizard",,,,,,,,,
+sorting,"Sharing With Others","Sort the sharing actions!",p1_cre_m30_q4_img.webp,p1_cre_m30_q4_prompt.mp3,1,,,,,,,,"🧸 Share Toys","Sharing Is Caring 💖","🍎 Share Snacks","Sharing Snacks Is Caring 🍎","😠 Keep Everything","Not Sharing 😠"
+sorting,"Sharing With Others","Sort the cheerful giver hearts!",p1_cre_m30_q5_img.webp,p1_cre_m30_q5_prompt.mp3,1,,,,,,,,"😊 Give With Joy","Cheerful Giver 💖","🎁 Offer Gifts","Cheerful Gift Giver 🎁","😢 Give Grumpily","Not Cheerful"
+sorting,"Sharing With Others","Sort the little boy's blessing!",p1_cre_m30_q6_img.webp,p1_cre_m30_q6_prompt.mp3,1,,,,,,,,"🧒 Small Lunch Shared","Big Blessing 🧺","🙏 Jesus Blessed It","Jesus' Big Blessing 🙏","🙈 Hiding My Food","Not A Blessing"

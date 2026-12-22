@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Jesus Feeds Five Thousand,How many loaves of bread did the boy share?,p1_cre_m17_q1_img.webp,p1_cre_m17_q1_prompt.mp3,3,2️⃣ Two,3️⃣ Three,5️⃣ Five,🔟 Ten,,,,,,,,,
-multiple_choice,Jesus Feeds Five Thousand,How many small fish did the boy share?,p1_cre_m17_q2_img.webp,p1_cre_m17_q2_prompt.mp3,4,1️⃣ One,5️⃣ Five,🔟 Ten,2️⃣ Two,,,,,,,,,
-multiple_choice,Jesus Feeds Five Thousand,How many baskets of food were left over?,p1_cre_m17_q3_img.webp,p1_cre_m17_q3_prompt.mp3,3,2️⃣ Two,5️⃣ Five,1️⃣2️⃣ Twelve,2️⃣0️⃣ Twenty,,,,,,,,,
-sorting,Jesus Feeds Five Thousand,Sort the feeding miracle items!,p1_cre_m17_q4_img.webp,p1_cre_m17_q4_prompt.mp3,1,,,,,,,,🍞 5 Loaves Of Bread,Boy's Lunch 🧺,🐟 2 Small Fish,Boy's Lunch 🧺,🧱 Bricks,Not Food
-sorting,Jesus Feeds Five Thousand,Sort the miracle results!,p1_cre_m17_q5_img.webp,p1_cre_m17_q5_prompt.mp3,1,,,,,,,,😊 5000 People Fed,Miracle Result ✨,🧺 12 Baskets Left Over,Miracle Result ✨,😭 Everyone Went Hungry,Not True 😠
-sorting,Jesus Feeds Five Thousand,Sort how God blesses small gifts!,p1_cre_m17_q6_img.webp,p1_cre_m17_q6_prompt.mp3,1,,,,,,,,🤲 Small Gift Offered,God Multiplies ✨,🙏 Jesus Prays & Blesses,God Multiplies ✨,🙈 Hiding Our Lunch,Not Sharing 😠
+multiple_choice,"Jesus Feeds Five Thousand","How many loaves of bread did the boy share?",p1_cre_m17_q1_img.webp,p1_cre_m17_q1_prompt.mp3,3,"2️⃣ Two","3️⃣ Three","5️⃣ Five","🔟 Ten",,,,,,,,,
+multiple_choice,"Jesus Feeds Five Thousand","How many small fish did the boy share?",p1_cre_m17_q2_img.webp,p1_cre_m17_q2_prompt.mp3,4,"1️⃣ One","5️⃣ Five","🔟 Ten","2️⃣ Two",,,,,,,,,
+multiple_choice,"Jesus Feeds Five Thousand","How many baskets of food were left over?",p1_cre_m17_q3_img.webp,p1_cre_m17_q3_prompt.mp3,3,"2️⃣ Two","5️⃣ Five","1️⃣2️⃣ Twelve","2️⃣0️⃣ Twenty",,,,,,,,,
+sorting,"Jesus Feeds Five Thousand","Sort the feeding miracle items!",p1_cre_m17_q4_img.webp,p1_cre_m17_q4_prompt.mp3,1,,,,,,,,"🍞 5 Loaves Of Bread","Boy's Lunch 🧺","🐟 2 Small Fish","Boy's Fish Lunch 🐟","🧱 Bricks","Not Food"
+sorting,"Jesus Feeds Five Thousand","Sort the miracle results!",p1_cre_m17_q5_img.webp,p1_cre_m17_q5_prompt.mp3,1,,,,,,,,"😊 5000 People Fed","Miracle Result ✨","🧺 12 Baskets Left Over","Leftover Miracle 🧺","😭 Everyone Went Hungry","Not True 😠"
+sorting,"Jesus Feeds Five Thousand","Sort how God blesses small gifts!",p1_cre_m17_q6_img.webp,p1_cre_m17_q6_prompt.mp3,1,,,,,,,,"🤲 Small Gift Offered","God Multiplies ✨","🙏 Jesus Prays & Blesses","God Multiplies The Blessing 🙏","🙈 Hiding Our Lunch","Not Sharing 😠"

@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Fraction Half Quarter Rule Breaker,One quarter is 1 out of how many equal parts?,p2m49_q1.webp,p2m49_q1.mp3,3,2️⃣,3️⃣,4️⃣,5️⃣,,,,,,,,,
-multiple_choice,Fraction Half Quarter Rule Breaker,One half is 1 out of how many equal parts?,p2m49_q2.webp,p2m49_q2.mp3,1,2️⃣,3️⃣,4️⃣,5️⃣,,,,,,,,,
-multiple_choice,Fraction Half Quarter Rule Breaker,The whole pizza before any cutting is...?,p2m49_q3.webp,p2m49_q3.mp3,4,Half (1/2),Quarter (1/4),2 Wholes,1 Whole,,,,,,,,,
-matching,Fraction Half Quarter Rule Breaker,Match the pizza fractions!,p2m49_q4.webp,p2m49_q4.mp3,1,,,,,,,,🍕 Whole,1 Piece,🍕 Half,1 Of 2,🍕 Quarter,1 Of 4
-matching,Fraction Half Quarter Rule Breaker,Match the fraction symbols!,p2m49_q5.webp,p2m49_q5.mp3,1,,,,,,,,1/2,One Half,1/4,One Quarter,2 Slices Of 4,One Half
-matching,Fraction Half Quarter Rule Breaker,Match the pizza cutting rules!,p2m49_q6.webp,p2m49_q6.mp3,1,,,,,,,,Whole ➔ Halves,Cut Once,Halves ➔ Quarters,Cut Again,4 Quarters,Equal Slices
+multiple_choice,Safari Fruit Market Money Math,The fruit basket costs 100 KSh and you pay with a 100 KSh note. What change?,p2m49_q1.webp,p2m49_q1.mp3,1,0️⃣ 0 KSh,1️⃣0️⃣ 10 KSh,2️⃣0️⃣ 20 KSh,5️⃣0️⃣ 50 KSh,,,,,,,,,
+multiple_choice,Safari Fruit Market Money Math,You buy a snack for 30 KSh and pay with 50 KSh. What change?,p2m49_q2.webp,p2m49_q2.mp3,2,1️⃣0️⃣ 10 KSh,2️⃣0️⃣ 20 KSh,3️⃣0️⃣ 30 KSh,0️⃣ 0 KSh,,,,,,,,,
+multiple_choice,Safari Fruit Market Money Math,Paying the exact amount leaves...?,p2m49_q3.webp,p2m49_q3.mp3,1,0️⃣ Zero Change,1️⃣0️⃣ Ten Change,💵 Double Money,➗ Half Change,,,,,,,,,
+fill_in_blank,Safari Fruit Market Money Math,Fill in the change: 100 - 100 = _ KSh,p2m49_q4.webp,p2m49_q4.mp3,1,0️⃣,1️⃣0️⃣,1️⃣,1️⃣0️⃣0️⃣,,,,,,,,,
+fill_in_blank,Safari Fruit Market Money Math,Fill in the change: 50 - 30 = _ KSh,p2m49_q5.webp,p2m49_q5.mp3,3,1️⃣0️⃣,3️⃣0️⃣,2️⃣0️⃣,4️⃣0️⃣,,,,,,,,,
+fill_in_blank,Safari Fruit Market Money Math,Fill in the change: 50 - 50 = _ KSh,p2m49_q6.webp,p2m49_q6.mp3,1,0️⃣,1️⃣0️⃣,5️⃣,1️⃣0️⃣0️⃣,,,,,,,,,

@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Moses in the Bulrushes,Where did baby Moses float safely?,p1_cre_m23_q1_img.webp,p1_cre_m23_q1_prompt.mp3,3,✈️ In A Plane,🚂 In A Train,🌊 River Nile In A Basket,🚀 In A Rocket,,,,,,,,,
-multiple_choice,Moses in the Bulrushes,Who watched baby Moses from hiding?,p1_cre_m23_q2_img.webp,p1_cre_m23_q2_prompt.mp3,2,👸 The Princess,👧 Sister Miriam,🤖 Robot,🦁 Lion,,,,,,,,,
-multiple_choice,Moses in the Bulrushes,Who rescued baby Moses from the river?,p1_cre_m23_q3_img.webp,p1_cre_m23_q3_prompt.mp3,4,🐪 Camel,🐊 Crocodile,🤖 Robot,👸 Pharaoh's Princess,,,,,,,,,
-sorting,Moses in the Bulrushes,Sort baby Moses' rescue items!,p1_cre_m23_q4_img.webp,p1_cre_m23_q4_prompt.mp3,1,,,,,,,,🧺 Safe Woven Basket,Baby Moses 👶,🌊 River Nile Reeds,Baby Moses 👶,🚗 Sports Car,Not The Story
-sorting,Moses in the Bulrushes,Sort who cared for baby Moses!,p1_cre_m23_q5_img.webp,p1_cre_m23_q5_prompt.mp3,1,,,,,,,,👧 Sister Miriam,Watched Secretly 👧,👸 Pharaoh's Princess,Rescued Baby 👸,🤖 Robot,Not In Story
-sorting,Moses in the Bulrushes,Sort God's protective love!,p1_cre_m23_q6_img.webp,p1_cre_m23_q6_prompt.mp3,1,,,,,,,,🙏 God Watched Over,God's Protection 🛡️,💖 Baby Moses Safe,God's Protection 🛡️,😠 God Forgot Him,Not True
+multiple_choice,"Moses in the Bulrushes","Where did baby Moses float safely?",p1_cre_m23_q1_img.webp,p1_cre_m23_q1_prompt.mp3,3,"✈️ In A Plane","🚂 In A Train","🌊 River Nile In A Basket","🚀 In A Rocket",,,,,,,,,
+multiple_choice,"Moses in the Bulrushes","Who watched baby Moses from hiding?",p1_cre_m23_q2_img.webp,p1_cre_m23_q2_prompt.mp3,2,"👸 The Princess","👧 Sister Miriam","🤖 Robot","🦁 Lion",,,,,,,,,
+multiple_choice,"Moses in the Bulrushes","Who rescued baby Moses from the river?",p1_cre_m23_q3_img.webp,p1_cre_m23_q3_prompt.mp3,4,"🐪 Camel","🐊 Crocodile","🤖 Robot","👸 Pharaoh's Princess",,,,,,,,,
+sorting,"Moses in the Bulrushes","Sort baby Moses' rescue items!",p1_cre_m23_q4_img.webp,p1_cre_m23_q4_prompt.mp3,1,,,,,,,,"🧺 Safe Woven Basket","Baby Moses 👶","🌊 River Nile Reeds","Baby Moses In The Nile 🌊","🚗 Sports Car","Not The Story"
+sorting,"Moses in the Bulrushes","Sort who cared for baby Moses!",p1_cre_m23_q5_img.webp,p1_cre_m23_q5_prompt.mp3,1,,,,,,,,"👧 Sister Miriam","Watched Secretly 👧","👸 Pharaoh's Princess","Rescued Baby 👸","🤖 Robot","Not In Story"
+sorting,"Moses in the Bulrushes","Sort God's protective love!",p1_cre_m23_q6_img.webp,p1_cre_m23_q6_prompt.mp3,1,,,,,,,,"🙏 God Watched Over","God's Protection 🛡️","💖 Baby Moses Safe","Moses Safe And Protected 💖","😠 God Forgot Him","Not True"

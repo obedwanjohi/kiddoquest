@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,God Made Plants Trees and Flowers,Who made the tall green trees?,p1_cre_m2_q1_img.webp,p1_cre_m2_q1_prompt.mp3,1,🙏 God,🤖 Robot,🚗 Car,⚽ Ball,,,,,,,,,
-multiple_choice,God Made Plants Trees and Flowers,What do plants need to grow strong?,p1_cre_m2_q2_img.webp,p1_cre_m2_q2_prompt.mp3,2,🍬 Candy,💧 Water And Sunshine,📺 TV,🧱 Bricks,,,,,,,,,
-multiple_choice,God Made Plants Trees and Flowers,What sweet fruit hangs from the tree branches?,p1_cre_m2_q3_img.webp,p1_cre_m2_q3_prompt.mp3,3,🍕 Pizza,🍔 Burger,🍎 Red Apples,🍟 Fries,,,,,,,,,
-sorting,God Made Plants Trees and Flowers,Sort what grows in God's garden!,p1_cre_m2_q4_img.webp,p1_cre_m2_q4_prompt.mp3,1,,,,,,,,🌳 Tall Tree,God's Garden 🌸,🌺 Colorful Flower,God's Garden 🌸,🚗 Car,Not The Garden
-sorting,God Made Plants Trees and Flowers,Sort what helps plants grow!,p1_cre_m2_q5_img.webp,p1_cre_m2_q5_prompt.mp3,1,,,,,,,,💧 Water,Helps Plants Grow 🌱,☀️ Sunshine,Helps Plants Grow 🌱,🧸 Toys,Does Not Help
-sorting,God Made Plants Trees and Flowers,Sort the beautiful flowers!,p1_cre_m2_q6_img.webp,p1_cre_m2_q6_prompt.mp3,1,,,,,,,,🌹 Red Rose,Beautiful Flowers 🌸,🌻 Sunflower,Beautiful Flowers 🌸,🪨 Stone,Not A Flower
+multiple_choice,"God Made Plants Trees and Flowers","Who made the tall green trees?",p1_cre_m2_q1_img.webp,p1_cre_m2_q1_prompt.mp3,1,"🙏 God","🤖 Robot","🚗 Car","⚽ Ball",,,,,,,,,
+multiple_choice,"God Made Plants Trees and Flowers","What do plants need to grow strong?",p1_cre_m2_q2_img.webp,p1_cre_m2_q2_prompt.mp3,2,"🍬 Candy","💧 Water And Sunshine","📺 TV","🧱 Bricks",,,,,,,,,
+multiple_choice,"God Made Plants Trees and Flowers","What sweet fruit hangs from the tree branches?",p1_cre_m2_q3_img.webp,p1_cre_m2_q3_prompt.mp3,3,"🍕 Pizza","🍔 Burger","🍎 Red Apples","🍟 Fries",,,,,,,,,
+sorting,"God Made Plants Trees and Flowers","Sort what grows in God's garden!",p1_cre_m2_q4_img.webp,p1_cre_m2_q4_prompt.mp3,1,,,,,,,,"🌳 Tall Tree","God's Garden 🌸","🌺 Colorful Flower","Flower Garden 🌺","🚗 Car","Not The Garden"
+sorting,"God Made Plants Trees and Flowers","Sort what helps plants grow!",p1_cre_m2_q5_img.webp,p1_cre_m2_q5_prompt.mp3,1,,,,,,,,"💧 Water","Helps Plants Grow 🌱","☀️ Sunshine","Sunshine Helps Grow ☀️","🧸 Toys","Does Not Help"
+sorting,"God Made Plants Trees and Flowers","Sort the beautiful flowers!",p1_cre_m2_q6_img.webp,p1_cre_m2_q6_prompt.mp3,1,,,,,,,,"🌹 Red Rose","Beautiful Flowers 🌸","🌻 Sunflower","Sunny Flowers 🌻","🪨 Stone","Not A Flower"

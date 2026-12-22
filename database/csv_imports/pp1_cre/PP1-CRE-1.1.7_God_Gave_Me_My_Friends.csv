@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,God Gave Me My Friends,What do good friends share?,p1_cre_m7_q1_img.webp,p1_cre_m7_q1_prompt.mp3,2,😠 Nothing,🧸 Toys,🪨 Stones,🗑️ Trash,,,,,,,,,
-multiple_choice,God Gave Me My Friends,What do we say when we make a mistake?,p1_cre_m7_q2_img.webp,p1_cre_m7_q2_prompt.mp3,3,🙊 Nothing,😠 You Did It,🙏 Sorry,🏃 Run Away,,,,,,,,,
-multiple_choice,God Gave Me My Friends,What do we do when a friend falls?,p1_cre_m7_q3_img.webp,p1_cre_m7_q3_prompt.mp3,1,🤝 Help Them Up,😂 Laugh,🏃 Run Away,🙈 Ignore,,,,,,,,,
-sorting,God Gave Me My Friends,Sort the good friend actions!,p1_cre_m7_q4_img.webp,p1_cre_m7_q4_prompt.mp3,1,,,,,,,,🧸 Share Toys,Good Friend 🤝,💬 Kind Words,Good Friend 🤝,😠 Grabbing,Not A Good Friend
-sorting,God Gave Me My Friends,Sort more good friend choices!,p1_cre_m7_q5_img.webp,p1_cre_m7_q5_prompt.mp3,1,,,,,,,,🤗 Comfort A Sad Friend,Good Friend 🤝,🙏 Say Sorry,Good Friend 🤝,😡 Mean Words,Not Kind 😠
-sorting,God Gave Me My Friends,Sort the friendship praise!,p1_cre_m7_q6_img.webp,p1_cre_m7_q6_prompt.mp3,1,,,,,,,,🙏 Thank God For Friends,Praise 💖,🙌 Play Together Happily,Praise 💖,😠 Fight Alone,Not Praise
+multiple_choice,"God Gave Me My Friends","What do good friends share?",p1_cre_m7_q1_img.webp,p1_cre_m7_q1_prompt.mp3,2,"😠 Nothing","🧸 Toys","🪨 Stones","🗑️ Trash",,,,,,,,,
+multiple_choice,"God Gave Me My Friends","What do we say when we make a mistake?",p1_cre_m7_q2_img.webp,p1_cre_m7_q2_prompt.mp3,3,"🙊 Nothing","😠 You Did It","🙏 Sorry","🏃 Run Away",,,,,,,,,
+multiple_choice,"God Gave Me My Friends","What do we do when a friend falls?",p1_cre_m7_q3_img.webp,p1_cre_m7_q3_prompt.mp3,1,"🤝 Help Them Up","😂 Laugh","🏃 Run Away","🙈 Ignore",,,,,,,,,
+sorting,"God Gave Me My Friends","Sort the good friend actions!",p1_cre_m7_q4_img.webp,p1_cre_m7_q4_prompt.mp3,1,,,,,,,,"🧸 Share Toys","Good Friend 🤝","💬 Kind Words","Good Friend Words 💬","😠 Grabbing","Not A Good Friend"
+sorting,"God Gave Me My Friends","Sort more good friend choices!",p1_cre_m7_q5_img.webp,p1_cre_m7_q5_prompt.mp3,1,,,,,,,,"🤗 Comfort A Sad Friend","Good Friend 🤝","🙏 Say Sorry","Forgiving Good Friend 🙏","😡 Mean Words","Not Kind 😠"
+sorting,"God Gave Me My Friends","Sort the friendship praise!",p1_cre_m7_q6_img.webp,p1_cre_m7_q6_prompt.mp3,1,,,,,,,,"🙏 Thank God For Friends","Praise 💖","🙌 Play Together Happily","Happy Praise 🙌","😠 Fight Alone","Not Praise"

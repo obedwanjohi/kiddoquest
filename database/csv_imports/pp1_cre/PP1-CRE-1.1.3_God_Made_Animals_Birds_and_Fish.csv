@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,God Made Animals Birds and Fish,What do birds use to fly?,p1_cre_m3_q1_img.webp,p1_cre_m3_q1_prompt.mp3,1,🪽 Wings,🐟 Fins,🦵 Legs,👂 Ears,,,,,,,,,
-multiple_choice,God Made Animals Birds and Fish,What do fish use to swim?,p1_cre_m3_q2_img.webp,p1_cre_m3_q2_prompt.mp3,3,🪽 Wings,🦵 Legs,🐟 Fins,👂 Ears,,,,,,,,,
-multiple_choice,God Made Animals Birds and Fish,Where does the eagle soar?,p1_cre_m3_q3_img.webp,p1_cre_m3_q3_prompt.mp3,3,🌊 In The Sea,🏠 In A House,☁️ In The Sky,🚗 In A Car,,,,,,,,,
-sorting,God Made Animals Birds and Fish,Sort the flyers and the swimmers!,p1_cre_m3_q4_img.webp,p1_cre_m3_q4_prompt.mp3,1,,,,,,,,🦅 Eagle,Flies In The Sky 🪽,🐟 Fish,Swims In The Sea 🌊,🐦 Bird,Flies In The Sky 🪽
-sorting,God Made Animals Birds and Fish,Sort the land walkers and sea swimmers!,p1_cre_m3_q5_img.webp,p1_cre_m3_q5_prompt.mp3,1,,,,,,,,🐕 Dog,Walks On Land 🐾,🦁 Lion,Walks On Land 🐾,🐠 Clownfish,Swims In The Sea 🌊
-sorting,God Made Animals Birds and Fish,Sort the true praise about God's creatures!,p1_cre_m3_q6_img.webp,p1_cre_m3_q6_prompt.mp3,1,,,,,,,,🙏 God Cares For All Creatures,True Praise 💖,💖 Every Creature Is Loved,True Praise 💖,😠 God Forgot Some,Not True 😠
+multiple_choice,"God Made Animals Birds and Fish","What do birds use to fly?",p1_cre_m3_q1_img.webp,p1_cre_m3_q1_prompt.mp3,1,"🪽 Wings","🐟 Fins","🦵 Legs","👂 Ears",,,,,,,,,
+multiple_choice,"God Made Animals Birds and Fish","What do fish use to swim?",p1_cre_m3_q2_img.webp,p1_cre_m3_q2_prompt.mp3,3,"🪽 Wings","🦵 Legs","🐟 Fins","👂 Ears",,,,,,,,,
+multiple_choice,"God Made Animals Birds and Fish","Where does the eagle soar?",p1_cre_m3_q3_img.webp,p1_cre_m3_q3_prompt.mp3,3,"🌊 In The Sea","🏠 In A House","☁️ In The Sky","🚗 In A Car",,,,,,,,,
+sorting,"God Made Animals Birds and Fish","Sort the flyers and the swimmers!",p1_cre_m3_q4_img.webp,p1_cre_m3_q4_prompt.mp3,1,,,,,,,,"🦅 Eagle","Flies In The Sky 🪽","🐟 Fish","Swims In The Sea 🌊","🐦 Bird","Bird Flies High 🐦"
+sorting,"God Made Animals Birds and Fish","Sort the land walkers and sea swimmers!",p1_cre_m3_q5_img.webp,p1_cre_m3_q5_prompt.mp3,1,,,,,,,,"🐕 Dog","Walks On Land 🐾","🦁 Lion","Roams On Land 🦁","🐠 Clownfish","Swims In The Sea 🌊"
+sorting,"God Made Animals Birds and Fish","Sort the true praise about God's creatures!",p1_cre_m3_q6_img.webp,p1_cre_m3_q6_prompt.mp3,1,,,,,,,,"🙏 God Cares For All Creatures","True Praise 💖","💖 Every Creature Is Loved","True Creature Praise 💖","😠 God Forgot Some","Not True 😠"

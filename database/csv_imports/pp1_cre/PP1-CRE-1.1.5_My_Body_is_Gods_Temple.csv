@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,My Body is God's Temple,What do we wash our hands with?,p1_cre_m5_q1_img.webp,p1_cre_m5_q1_prompt.mp3,1,🧼 Soap And Water,🍫 Chocolate,🪵 Mud,🎨 Paint,,,,,,,,,
-multiple_choice,My Body is God's Temple,What do we brush every day?,p1_cre_m5_q2_img.webp,p1_cre_m5_q2_prompt.mp3,2,🧸 Teddy,🦷 Teeth,🚗 Car,🪑 Chair,,,,,,,,,
-multiple_choice,My Body is God's Temple,What healthy food does God give us?,p1_cre_m5_q3_img.webp,p1_cre_m5_q3_prompt.mp3,4,🍬 Candy Only,🍟 Fries Only,🥤 Soda Only,🍎 Fresh Apples,,,,,,,,,
-sorting,My Body is God's Temple,Sort the clean habits!,p1_cre_m5_q4_img.webp,p1_cre_m5_q4_prompt.mp3,1,,,,,,,,🧼 Wash Hands,Keep Clean 🧼,🪥 Brush Teeth,Keep Clean 🧼,🧱 Play In Mud,Not Clean 😠
-sorting,My Body is God's Temple,Sort the healthy choices!,p1_cre_m5_q5_img.webp,p1_cre_m5_q5_prompt.mp3,1,,,,,,,,🍎 Apples,Healthy Choices 💪,🥕 Carrots,Healthy Choices 💪,🍬 Too Much Candy,Not Healthy
-sorting,My Body is God's Temple,Sort how we care for God's temple!,p1_cre_m5_q6_img.webp,p1_cre_m5_q6_prompt.mp3,1,,,,,,,,🏃 Exercise And Play,Care For My Temple 🏠,😴 Sleep Well,Care For My Temple 🏠,😠 Never Wash,Not Care 😠
+multiple_choice,"My Body is God's Temple","What do we wash our hands with?",p1_cre_m5_q1_img.webp,p1_cre_m5_q1_prompt.mp3,1,"🧼 Soap And Water","🍫 Chocolate","🪵 Mud","🎨 Paint",,,,,,,,,
+multiple_choice,"My Body is God's Temple","What do we brush every day?",p1_cre_m5_q2_img.webp,p1_cre_m5_q2_prompt.mp3,2,"🧸 Teddy","🦷 Teeth","🚗 Car","🪑 Chair",,,,,,,,,
+multiple_choice,"My Body is God's Temple","What healthy food does God give us?",p1_cre_m5_q3_img.webp,p1_cre_m5_q3_prompt.mp3,4,"🍬 Candy Only","🍟 Fries Only","🥤 Soda Only","🍎 Fresh Apples",,,,,,,,,
+sorting,"My Body is God's Temple","Sort the clean habits!",p1_cre_m5_q4_img.webp,p1_cre_m5_q4_prompt.mp3,1,,,,,,,,"🧼 Wash Hands","Keep Clean 🧼","🪥 Brush Teeth","Clean Teeth 🪥","🧱 Play In Mud","Not Clean 😠"
+sorting,"My Body is God's Temple","Sort the healthy choices!",p1_cre_m5_q5_img.webp,p1_cre_m5_q5_prompt.mp3,1,,,,,,,,"🍎 Apples","Healthy Choices 💪","🥕 Carrots","Healthy Veggies 🥕","🍬 Too Much Candy","Not Healthy"
+sorting,"My Body is God's Temple","Sort how we care for God's temple!",p1_cre_m5_q6_img.webp,p1_cre_m5_q6_prompt.mp3,1,,,,,,,,"🏃 Exercise And Play","Care For My Temple 🏠","😴 Sleep Well","Rest For My Temple 😴","😠 Never Wash","Not Care 😠"

@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Nursery Math Song Singalong,5 little ducks went out one day and 1 swims away. How many came back?,p2m45_q1.webp,p2m45_q1.mp3,2,3️⃣,4️⃣,5️⃣,6️⃣,,,,,,,,,
-multiple_choice,Nursery Math Song Singalong,Who says Quack Quack quack in the song?,p2m45_q2.webp,p2m45_q2.mp3,2,Father Duck,Mother Duck,Baby Duck,No Duck,,,,,,,,,
-multiple_choice,Nursery Math Song Singalong,4 ducks swimming and 1 duck comes back makes...?,p2m45_q3.webp,p2m45_q3.mp3,2,4️⃣,5️⃣,6️⃣,3️⃣,,,,,,,,,
-fill_in_blank,Nursery Math Song Singalong,Fill in the answer: 5 - 1 = _,p2m45_q4.webp,p2m45_q4.mp3,2,3️⃣,4️⃣,5️⃣,6️⃣,,,,,,,,,
-fill_in_blank,Nursery Math Song Singalong,Fill in the answer: 6 - 1 = _,p2m45_q5.webp,p2m45_q5.mp3,2,4️⃣,5️⃣,6️⃣,7️⃣,,,,,,,,,
-fill_in_blank,Nursery Math Song Singalong,Fill in the answer: 5 - 2 = _,p2m45_q6.webp,p2m45_q6.mp3,2,2️⃣,3️⃣,4️⃣,5️⃣,,,,,,,,,
+multiple_choice,Superhero Money Shopping Spree,A Hero Cape costs 40 KSh. You pay with a 50 KSh note. What change?,p2m45_q1.webp,p2m45_q1.mp3,1,1️⃣0️⃣ 10 KSh,2️⃣0️⃣ 20 KSh,0️⃣ 0 KSh,,,1,,,,,,,
+multiple_choice,Superhero Money Shopping Spree,A Hero Mask costs 25 KSh. You pay with a 50 KSh note. What change?,p2m45_q2.webp,p2m45_q2.mp3,1,2️⃣5️⃣ 25 KSh,2️⃣0️⃣ 20 KSh,3️⃣0️⃣ 30 KSh,,,1,,,,,,,
+multiple_choice,Superhero Money Shopping Spree,Paying the exact price for Hero Boots leaves...?,p2m45_q3.webp,p2m45_q3.mp3,1,0️⃣ Zero Change,1️⃣0️⃣ Ten Change,💵 Double Money,,,1,,,,,,,
+fill_in_blank,Superhero Money Shopping Spree,Fill in the change: 50 - 40 = _ KSh,p2m45_q4.webp,p2m45_q4.mp3,1,1️⃣0️⃣,2️⃣0️⃣,0️⃣,5️⃣,,,,,,,,,
+fill_in_blank,Superhero Money Shopping Spree,Fill in the change: 100 - 60 = _ KSh,p2m45_q5.webp,p2m45_q5.mp3,1,4️⃣0️⃣,3️⃣0️⃣,5️⃣0️⃣,6️⃣0️⃣,,,,,,,,,
+fill_in_blank,Superhero Money Shopping Spree,Fill in the change: 30 - 30 = _ KSh,p2m45_q6.webp,p2m45_q6.mp3,1,0️⃣,1️⃣0️⃣,3️⃣,3️⃣0️⃣,,,,,,,,,

@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Wise Men Bringing Gifts,How many Wise Men followed the star?,p1_cre_m13_q1_img.webp,p1_cre_m13_q1_prompt.mp3,2,1️⃣ One,3️⃣ Three,5️⃣ Five,🔟 Ten,,,,,,,,,
-multiple_choice,Wise Men Bringing Gifts,What guided the Wise Men to Baby Jesus?,p1_cre_m13_q2_img.webp,p1_cre_m13_q2_prompt.mp3,4,🌈 Rainbow,🌙 Moon,🔥 Campfire,⭐ The Bright Star,,,,,,,,,
-multiple_choice,Wise Men Bringing Gifts,What gifts did the Wise Men bring?,p1_cre_m13_q3_img.webp,p1_cre_m13_q3_prompt.mp3,3,🍕 Pizza,🧸 Toys,🪙 Gold Frankincense And Myrrh,🍬 Candy,,,,,,,,,
-sorting,Wise Men Bringing Gifts,Sort the Wise Men's journey!,p1_cre_m13_q4_img.webp,p1_cre_m13_q4_prompt.mp3,1,,,,,,,,⭐ Eastern Star,Guided Wise Men ⭐,🐪 Camels,Carried Wise Men 🐪,👑 Baby Jesus,The King 👑
-sorting,Wise Men Bringing Gifts,Sort the royal gifts!,p1_cre_m13_q5_img.webp,p1_cre_m13_q5_prompt.mp3,1,,,,,,,,🪙 Shiny Gold,Royal Gifts 🎁,🏺 Frankincense,Royal Gifts 🎁,🧱 Bricks,Not A Gift
-sorting,Wise Men Bringing Gifts,Sort how we worship Jesus!,p1_cre_m13_q6_img.webp,p1_cre_m13_q6_prompt.mp3,1,,,,,,,,👑 Worship Jesus,True Worship 🙏,💖 Offer Our Hearts,True Worship 🙏,😠 Refuse To Praise,Not Worship
+multiple_choice,"Wise Men Bringing Gifts","How many Wise Men followed the star?",p1_cre_m13_q1_img.webp,p1_cre_m13_q1_prompt.mp3,2,"1️⃣ One","3️⃣ Three","5️⃣ Five","🔟 Ten",,,,,,,,,
+multiple_choice,"Wise Men Bringing Gifts","What guided the Wise Men to Baby Jesus?",p1_cre_m13_q2_img.webp,p1_cre_m13_q2_prompt.mp3,4,"🌈 Rainbow","🌙 Moon","🔥 Campfire","⭐ The Bright Star",,,,,,,,,
+multiple_choice,"Wise Men Bringing Gifts","What gifts did the Wise Men bring?",p1_cre_m13_q3_img.webp,p1_cre_m13_q3_prompt.mp3,3,"🍕 Pizza","🧸 Toys","🪙 Gold Frankincense And Myrrh","🍬 Candy",,,,,,,,,
+sorting,"Wise Men Bringing Gifts","Sort the Wise Men's journey!",p1_cre_m13_q4_img.webp,p1_cre_m13_q4_prompt.mp3,1,,,,,,,,"⭐ Eastern Star","Guided Wise Men ⭐","🐪 Camels","Carried Wise Men 🐪","👑 Baby Jesus","The King 👑"
+sorting,"Wise Men Bringing Gifts","Sort the royal gifts!",p1_cre_m13_q5_img.webp,p1_cre_m13_q5_prompt.mp3,1,,,,,,,,"🪙 Shiny Gold","Royal Gifts 🎁","🏺 Frankincense","Royal Frankincense Gift 🏺","🧱 Bricks","Not A Gift"
+sorting,"Wise Men Bringing Gifts","Sort how we worship Jesus!",p1_cre_m13_q6_img.webp,p1_cre_m13_q6_prompt.mp3,1,,,,,,,,"👑 Worship Jesus","True Worship 🙏","💖 Offer Our Hearts","Worship With Heart 💖","😠 Refuse To Praise","Not Worship"

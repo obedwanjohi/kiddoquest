@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Jesus Heals the Sick,What did Jesus give the blind man?,p1_cre_m16_q1_img.webp,p1_cre_m16_q1_prompt.mp3,2,💰 Money,👀 Sight,🍕 Food,🧸 Toys,,,,,,,,,
-multiple_choice,Jesus Heals the Sick,Who is the Great Healer?,p1_cre_m16_q2_img.webp,p1_cre_m16_q2_prompt.mp3,1,✝️ Jesus,🤖 Robot,🧙 Wizard,👑 King,,,,,,,,,
-multiple_choice,Jesus Heals the Sick,What did the one healed man return to do?,p1_cre_m16_q3_img.webp,p1_cre_m16_q3_prompt.mp3,2,🏃 Run Away,🙏 Give Thanks,😴 Sleep,🙊 Say Nothing,,,,,,,,,
-sorting,Jesus Heals the Sick,Sort the healing miracle actions!,p1_cre_m16_q4_img.webp,p1_cre_m16_q4_prompt.mp3,1,,,,,,,,👀 Blind Man Receives Sight,Healing Miracle ✨,✋ Jesus Touches The Sick,Healing Miracle ✨,😠 Refuse To Help,Not A Miracle
-sorting,Jesus Heals the Sick,Sort the thankful healed hearts!,p1_cre_m16_q5_img.webp,p1_cre_m16_q5_prompt.mp3,1,,,,,,,,🙏 Give Thanks To Jesus,Thankful Heart 💖,🎉 Praise God For Healing,Thankful Heart 💖,🙊 Forget To Thank,Not Thankful 😠
-sorting,Jesus Heals the Sick,Sort faith in Jesus the healer!,p1_cre_m16_q6_img.webp,p1_cre_m16_q6_prompt.mp3,1,,,,,,,,🤲 Faith In Jesus,Trust Jesus 💖,✝️ Jesus The Great Healer,Trust Jesus 💖,😠 Doubt His Power,Not Faith
+multiple_choice,"Jesus Heals the Sick","What did Jesus give the blind man?",p1_cre_m16_q1_img.webp,p1_cre_m16_q1_prompt.mp3,2,"💰 Money","👀 Sight","🍕 Food","🧸 Toys",,,,,,,,,
+multiple_choice,"Jesus Heals the Sick","Who is the Great Healer?",p1_cre_m16_q2_img.webp,p1_cre_m16_q2_prompt.mp3,1,"✝️ Jesus","🤖 Robot","🧙 Wizard","👑 King",,,,,,,,,
+multiple_choice,"Jesus Heals the Sick","What did the one healed man return to do?",p1_cre_m16_q3_img.webp,p1_cre_m16_q3_prompt.mp3,2,"🏃 Run Away","🙏 Give Thanks","😴 Sleep","🙊 Say Nothing",,,,,,,,,
+sorting,"Jesus Heals the Sick","Sort the healing miracle actions!",p1_cre_m16_q4_img.webp,p1_cre_m16_q4_prompt.mp3,1,,,,,,,,"👀 Blind Man Receives Sight","Healing Miracle ✨","✋ Jesus Touches The Sick","Healing Touch Miracle ✋","😠 Refuse To Help","Not A Miracle"
+sorting,"Jesus Heals the Sick","Sort the thankful healed hearts!",p1_cre_m16_q5_img.webp,p1_cre_m16_q5_prompt.mp3,1,,,,,,,,"🙏 Give Thanks To Jesus","Thankful Heart 💖","🎉 Praise God For Healing","Thankful Praise 🎉","🙊 Forget To Thank","Not Thankful 😠"
+sorting,"Jesus Heals the Sick","Sort faith in Jesus the healer!",p1_cre_m16_q6_img.webp,p1_cre_m16_q6_prompt.mp3,1,,,,,,,,"🤲 Faith In Jesus","Trust Jesus 💖","✝️ Jesus The Great Healer","Trust The Healer ✝️","😠 Doubt His Power","Not Faith"

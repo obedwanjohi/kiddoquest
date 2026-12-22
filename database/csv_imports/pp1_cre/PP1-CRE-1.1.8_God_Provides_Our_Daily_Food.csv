@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,God Provides Our Daily Food,What do we do before eating?,p1_cre_m8_q1_img.webp,p1_cre_m8_q1_prompt.mp3,2,🏃 Run Around,🙏 Pray And Thank God,📺 Watch TV,😴 Sleep,,,,,,,,,
-multiple_choice,God Provides Our Daily Food,Who provides our food every day?,p1_cre_m8_q2_img.webp,p1_cre_m8_q2_prompt.mp3,1,🙏 God,🤖 Robot,🚗 Car,⚽ Ball,,,,,,,,,
-multiple_choice,God Provides Our Daily Food,What promise do we make about our food?,p1_cre_m8_q3_img.webp,p1_cre_m8_q3_prompt.mp3,4,🗑️ Throw It Away,🐿️ Hide It,🔥 Burn It,🍽️ Never Waste Food,,,,,,,,,
-sorting,God Provides Our Daily Food,Sort the thankful table hearts!,p1_cre_m8_q4_img.webp,p1_cre_m8_q4_prompt.mp3,1,,,,,,,,🙏 Fold Hands,Thankful Table 🙏,💖 Say Thank You God,Thankful Table 🙏,😡 Grab Food,Not Thankful 😠
-sorting,God Provides Our Daily Food,Sort the food God gives!,p1_cre_m8_q5_img.webp,p1_cre_m8_q5_prompt.mp3,1,,,,,,,,🍎 Apples,Food God Gives 🌾,🥛 Milk,Food God Gives 🌾,🧱 Bricks,Not Food
-sorting,God Provides Our Daily Food,Sort the healthy gifts!,p1_cre_m8_q6_img.webp,p1_cre_m8_q6_prompt.mp3,1,,,,,,,,🥕 Vegetables,Healthy Gifts 💪,🍞 Bread,Healthy Gifts 💪,🍬 Only Candy,Not Healthy
+multiple_choice,"God Provides Our Daily Food","What do we do before eating?",p1_cre_m8_q1_img.webp,p1_cre_m8_q1_prompt.mp3,2,"🏃 Run Around","🙏 Pray And Thank God","📺 Watch TV","😴 Sleep",,,,,,,,,
+multiple_choice,"God Provides Our Daily Food","Who provides our food every day?",p1_cre_m8_q2_img.webp,p1_cre_m8_q2_prompt.mp3,1,"🙏 God","🤖 Robot","🚗 Car","⚽ Ball",,,,,,,,,
+multiple_choice,"God Provides Our Daily Food","What promise do we make about our food?",p1_cre_m8_q3_img.webp,p1_cre_m8_q3_prompt.mp3,4,"🗑️ Throw It Away","🐿️ Hide It","🔥 Burn It","🍽️ Never Waste Food",,,,,,,,,
+sorting,"God Provides Our Daily Food","Sort the thankful table hearts!",p1_cre_m8_q4_img.webp,p1_cre_m8_q4_prompt.mp3,1,,,,,,,,"🙏 Fold Hands","Thankful Table 🙏","💖 Say Thank You God","Thankful Hearts 💖","😡 Grab Food","Not Thankful 😠"
+sorting,"God Provides Our Daily Food","Sort the food God gives!",p1_cre_m8_q5_img.webp,p1_cre_m8_q5_prompt.mp3,1,,,,,,,,"🍎 Apples","Food God Gives 🌾","🥛 Milk","Drink God Gives 🥛","🧱 Bricks","Not Food"
+sorting,"God Provides Our Daily Food","Sort the healthy gifts!",p1_cre_m8_q6_img.webp,p1_cre_m8_q6_prompt.mp3,1,,,,,,,,"🥕 Vegetables","Healthy Gifts 💪","🍞 Bread","Healthy Bread Gift 🍞","🍬 Only Candy","Not Healthy"

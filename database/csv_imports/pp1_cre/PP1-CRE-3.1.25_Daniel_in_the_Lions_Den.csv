@@ -1,8 +1,8 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Daniel in the Lions Den,How many times a day did Daniel pray?,p1_cre_m25_q1_img.webp,p1_cre_m25_q1_prompt.mp3,3,1️⃣ One,2️⃣ Two,3️⃣ Three,9️⃣ Nine,,,,,,,,,
-multiple_choice,Daniel in the Lions Den,Who shut the lions' mouths?,p1_cre_m25_q2_img.webp,p1_cre_m25_q2_prompt.mp3,4,🧙 Wizard,🤖 Robot,🐑 Sheep,👼 God's Angel,,,,,,,,,
-multiple_choice,Daniel in the Lions Den,Where was Daniel thrown for praying?,p1_cre_m25_q3_img.webp,p1_cre_m25_q3_prompt.mp3,2,🏊 Swimming Pool,🦁 The Lions Den,🚽 Bathroom,🏰 Palace,,,,,,,,,
-sorting,Daniel in the Lions Den,Sort Daniel's prayer habits!,p1_cre_m25_q4_img.webp,p1_cre_m25_q4_prompt.mp3,1,,,,,,,,🙏 Pray 3 Times A Day,Daniel's Faith 🙏,📖 Read God's Word,Daniel's Faith 🙏,😠 Stop Praying,Not Daniel
-sorting,Daniel in the Lions Den,Sort God's protection in the den!,p1_cre_m25_q5_img.webp,p1_cre_m25_q5_prompt.mp3,1,,,,,,,,👼 Angel Sent By God,God's Protection 🛡️,🦁 Lions Mouths Shut,God's Protection 🛡️,😱 Lions Hurt Daniel,Not True
-sorting,Daniel in the Lions Den,Sort the morning outcome!,p1_cre_m25_q6_img.webp,p1_cre_m25_q6_prompt.mp3,1,,,,,,,,😊 Daniel Safe And Sound,God Rescued 🌟,👑 King Rejoices,God Rescued 🌟,😞 Daniel Lost,Not True
-memory_match,Daniel in the Lions Den,Flip the cards and find the matching story symbols!,,,1,🙏,📖,👼,🦁,,,,,,,,,
+multiple_choice,"Daniel in the Lions Den","How many times a day did Daniel pray?",p1_cre_m25_q1_img.webp,p1_cre_m25_q1_prompt.mp3,3,"1️⃣ One","2️⃣ Two","3️⃣ Three","9️⃣ Nine",,,,,,,,,
+multiple_choice,"Daniel in the Lions Den","Who shut the lions' mouths?",p1_cre_m25_q2_img.webp,p1_cre_m25_q2_prompt.mp3,4,"🧙 Wizard","🤖 Robot","🐑 Sheep","👼 God's Angel",,,,,,,,,
+multiple_choice,"Daniel in the Lions Den","Where was Daniel thrown for praying?",p1_cre_m25_q3_img.webp,p1_cre_m25_q3_prompt.mp3,2,"🏊 Swimming Pool","🦁 The Lions Den","🚽 Bathroom","🏰 Palace",,,,,,,,,
+sorting,"Daniel in the Lions Den","Sort Daniel's prayer habits!",p1_cre_m25_q4_img.webp,p1_cre_m25_q4_prompt.mp3,1,,,,,,,,"🙏 Pray 3 Times A Day","Daniel's Faith 🙏","📖 Read God's Word","Faith In God's Word 📖","😠 Stop Praying","Not Daniel"
+sorting,"Daniel in the Lions Den","Sort God's protection in the den!",p1_cre_m25_q5_img.webp,p1_cre_m25_q5_prompt.mp3,1,,,,,,,,"👼 Angel Sent By God","God's Protection 🛡️","🦁 Lions Mouths Shut","God Protects From Lions 🦁","😱 Lions Hurt Daniel","Not True"
+sorting,"Daniel in the Lions Den","Sort the morning outcome!",p1_cre_m25_q6_img.webp,p1_cre_m25_q6_prompt.mp3,1,,,,,,,,"😊 Daniel Safe And Sound","God Rescued 🌟","👑 King Rejoices","The King Rejoices 👑","😞 Daniel Lost","Not True"
+memory_match,"Daniel in the Lions Den","Flip the cards and find the matching story symbols!",,,1,🙏,📖,👼,🦁,,,,,,,,,

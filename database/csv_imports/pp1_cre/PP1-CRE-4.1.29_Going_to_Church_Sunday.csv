@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Going to Church Sunday,What day do we go to church?,p1_cre_m29_q1_img.webp,p1_cre_m29_q1_prompt.mp3,4,📅 Monday,📅 Friday,📅 Saturday,📅 Sunday,,,,,,,,,
-multiple_choice,Going to Church Sunday,Whose house is the church?,p1_cre_m29_q2_img.webp,p1_cre_m29_q2_prompt.mp3,2,🏠 My House,⛪ God's House,🏫 School,🏪 Shop,,,,,,,,,
-multiple_choice,Going to Church Sunday,What do we place in the offering basket?,p1_cre_m29_q3_img.webp,p1_cre_m29_q3_prompt.mp3,3,🗑️ Trash,🧱 Bricks,🪙 Our Offering,🍕 Pizza,,,,,,,,,
-sorting,Going to Church Sunday,Sort what we do at church!,p1_cre_m29_q4_img.webp,p1_cre_m29_q4_prompt.mp3,1,,,,,,,,🎵 Sing Praise Songs,We Do At Church ⛪,🙏 Worship God,We Do At Church ⛪,😠 Running And Shouting,We Do Not 😠
-sorting,Going to Church Sunday,Sort what we see at church!,p1_cre_m29_q5_img.webp,p1_cre_m29_q5_prompt.mp3,1,,,,,,,,🔔 Church Bell,At Church ⛪,✝️ Cross,At Church ⛪,🛝 Playground Slide,Not At Church
-sorting,Going to Church Sunday,Sort why we love going to church!,p1_cre_m29_q6_img.webp,p1_cre_m29_q6_prompt.mp3,1,,,,,,,,💖 Closer To God,Why We Go 🙏,🤝 Closer To Each Other,Why We Go 🙏,🍫 Only For Sweets,Not Why We Go
+multiple_choice,"Going to Church Sunday","What day do we go to church?",p1_cre_m29_q1_img.webp,p1_cre_m29_q1_prompt.mp3,4,"📅 Monday","📅 Friday","📅 Saturday","📅 Sunday",,,,,,,,,
+multiple_choice,"Going to Church Sunday","Whose house is the church?",p1_cre_m29_q2_img.webp,p1_cre_m29_q2_prompt.mp3,2,"🏠 My House","⛪ God's House","🏫 School","🏪 Shop",,,,,,,,,
+multiple_choice,"Going to Church Sunday","What do we place in the offering basket?",p1_cre_m29_q3_img.webp,p1_cre_m29_q3_prompt.mp3,3,"🗑️ Trash","🧱 Bricks","🪙 Our Offering","🍕 Pizza",,,,,,,,,
+sorting,"Going to Church Sunday","Sort what we do at church!",p1_cre_m29_q4_img.webp,p1_cre_m29_q4_prompt.mp3,1,,,,,,,,"🎵 Sing Praise Songs","We Do At Church ⛪","🙏 Worship God","We Worship At Church 🙏","😠 Running And Shouting","We Do Not 😠"
+sorting,"Going to Church Sunday","Sort what we see at church!",p1_cre_m29_q5_img.webp,p1_cre_m29_q5_prompt.mp3,1,,,,,,,,"🔔 Church Bell","At Church ⛪","✝️ Cross","The Cross At Church ✝️","🛝 Playground Slide","Not At Church"
+sorting,"Going to Church Sunday","Sort why we love going to church!",p1_cre_m29_q6_img.webp,p1_cre_m29_q6_prompt.mp3,1,,,,,,,,"💖 Closer To God","Why We Go 🙏","🤝 Closer To Each Other","Why We Go Together 🤝","🍫 Only For Sweets","Not Why We Go"

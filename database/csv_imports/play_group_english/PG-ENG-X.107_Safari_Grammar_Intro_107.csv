@@ -5,5 +5,5 @@ multiple_choice,Safari Grammar Intro,Touch the fruit NOUN we eat for snack!,gram
 multiple_choice,Safari Grammar Intro,Touch the VERB showing fast movement!,grammar_verb_run.webp,audio_q4.mp3,1,Run,Ball,Hat,,,1,,,,,,,
 speak_repeat,Safari Grammar Intro,Say out loud clearly: NOUNS AND VERBS!,speak_nouns_verbs.webp,audio_q5.mp3,1,Nouns and Verbs,,,,,,Nouns and Verbs,,,,,,
 speak_repeat,Safari Grammar Intro,Say out loud: SAFARI GRAMMAR INTRO!,speak_grammar_intro.webp,audio_q6.mp3,1,Safari Grammar Intro,,,,,,Safari Grammar Intro,,,,,,
-matching,Safari Grammar Intro,Match word types to examples!,,,1,,,,,,,,Noun,Lion,Verb,Run,Noun,Apple
-matching,Safari Grammar Intro,Match grammar categories!,,,1,,,,,,,,Naming Word,Noun,Action Word,Verb,Thing,Noun
+matching,Safari Grammar Intro,Match word types to examples!,,,1,,,,,,,,Animal Noun,Lion,Verb,Run,Food Noun,Apple
+matching,Safari Grammar Intro,Match grammar categories!,,,1,,,,,,,,Naming Word,Noun,Action Word,Verb,Thing,Object Noun

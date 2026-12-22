@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Church is Gods House,What is the church building?,pg_cre_m31_q1_img.webp,pg_cre_m31_q1_prompt.mp3,2,🏠 My House,⛪ God's House,🏫 School,🏪 Shop,,,,,,,,,,
-multiple_choice,Church is Gods House,What shines high on top of the church roof?,pg_cre_m31_q2_img.webp,pg_cre_m31_q2_prompt.mp3,1,✝️ Golden Cross,🎈 Balloon,⚽ Ball,🌙 Moon,,,,,,,,,,
-multiple_choice,Church is Gods House,What do we do together at church?,pg_cre_m31_q3_img.webp,pg_cre_m31_q3_prompt.mp3,3,😴 Sleep,🍿 Watch TV,🙏 Pray And Worship,⚽ Play Football,,,,,,,,,,
-sorting,Church is Gods House,Sort what we see at church!,pg_cre_m31_q4_img.webp,pg_cre_m31_q4_prompt.mp3,1,,,,,,,,✝️ Golden Cross,At Church ⛪,🎈 Balloon,Not At Church ❌,🚪 Open Doors,At Church ⛪
-sorting,Church is Gods House,Sort what we do at church!,pg_cre_m31_q5_img.webp,pg_cre_m31_q5_prompt.mp3,1,,,,,,,,🎶 Sing Praise,At Church ⛪,😠 Fighting,We Do Not 😠,🙏 Worship God,At Church ⛪
-sorting,Church is Gods House,How does worshipping God make our hearts feel? Sort the hearts!,pg_cre_m31_q6_img.webp,pg_cre_m31_q6_prompt.mp3,1,,,,,,,,😊 Joy,Worship Joy 💖,😡 Anger,Not Worship 😠,💖 Love,Worship Joy 💖
+multiple_choice,Church is God's House,What is the church building?,pg_cre_m31_q1_img.webp,pg_cre_m31_q1_prompt.mp3,2,🏠 My House,⛪ God's House,🏫 School,🏪 Shop,,,,,,,,,,
+multiple_choice,Church is God's House,What shines high on top of the church roof?,pg_cre_m31_q2_img.webp,pg_cre_m31_q2_prompt.mp3,1,✝️ Golden Cross,🎈 Balloon,⚽ Ball,🌙 Moon,,,,,,,,,,
+multiple_choice,Church is God's House,What do we do together at church?,pg_cre_m31_q3_img.webp,pg_cre_m31_q3_prompt.mp3,3,😴 Sleep,🍿 Watch TV,🙏 Pray And Worship,⚽ Play Football,,,,,,,,,,
+sorting,Church is God's House,Sort what we see at church!,pg_cre_m31_q4_img.webp,pg_cre_m31_q4_prompt.mp3,1,,,,,,,,✝️ Golden Cross,At Church ⛪,🎈 Balloon,Not At Church ❌,🚪 Open Doors,At Church ⛪
+sorting,Church is God's House,Sort what we do at church!,pg_cre_m31_q5_img.webp,pg_cre_m31_q5_prompt.mp3,1,,,,,,,,🎶 Sing Praise,At Church ⛪,😠 Fighting,We Do Not 😠,🙏 Worship God,At Church ⛪
+sorting,Church is God's House,How does worshipping God make our hearts feel? Sort the hearts!,pg_cre_m31_q6_img.webp,pg_cre_m31_q6_prompt.mp3,1,,,,,,,,😊 Joy,Worship Joy 💖,😡 Anger,Not Worship 😠,💖 Love,Worship Joy 💖

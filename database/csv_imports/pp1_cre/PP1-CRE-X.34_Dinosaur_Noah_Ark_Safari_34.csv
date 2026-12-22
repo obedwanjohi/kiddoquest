@@ -1,8 +1,8 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Noah Ark Safari,Who built the great ark in the dino days?,p1_cre_m34_q1_img.webp,p1_cre_m34_q1_prompt.mp3,2,🦖 T-Rex,⛵ Noah,🤖 Robot,👑 King,,,,,,,,,
-multiple_choice,Dinosaur Noah Ark Safari,How did the dinosaurs board the ark?,p1_cre_m34_q2_img.webp,p1_cre_m34_q2_prompt.mp3,3,🦕 All Alone,🏃 Racing Wildly,🦕🦕 Two By Two,🙈 Hiding,,,,,,,,,
-multiple_choice,Dinosaur Noah Ark Safari,What glowed in the sky after the rain?,p1_cre_m34_q3_img.webp,p1_cre_m34_q3_prompt.mp3,1,🌈 Rainbow,⚡ Lightning,🌪️ Tornado,☁️ Grey Cloud,,,,,,,,,
-sorting,Dinosaur Noah Ark Safari,Sort who went on the ark!,p1_cre_m34_q4_img.webp,p1_cre_m34_q4_prompt.mp3,1,,,,,,,,🦕🦕 Dino Pair,On The Ark ⛵,🐘🐘 Elephant Pair,On The Ark ⛵,🐟 Fish,Stay In The Sea
-sorting,Dinosaur Noah Ark Safari,Sort the promise truths!,p1_cre_m34_q5_img.webp,p1_cre_m34_q5_prompt.mp3,1,,,,,,,,🌈 Rainbow,God Keeps Promises 💖,🛡️ God Protects,God Keeps Promises 💖,😠 God Forgets,Not True 😠
-sorting,Dinosaur Noah Ark Safari,Sort the obedience choices!,p1_cre_m34_q6_img.webp,p1_cre_m34_q6_prompt.mp3,1,,,,,,,,🔨 Noah Built The Ark,Obeyed God ✅,🚶 Animals Boarded,Obeyed God ✅,🏃 Running Away,Not Obeying
-spot_find,Dinosaur Noah Ark Safari,Tap every animal that went on the Ark!,,,"1,2",🦕,🐘,🍕,🤖,,,,,,,,,
+multiple_choice,"Dinosaur Noah Ark Safari","Who built the great ark in the dino days?",p1_cre_m34_q1_img.webp,p1_cre_m34_q1_prompt.mp3,2,"🦖 T-Rex","⛵ Noah","🤖 Robot","👑 King",,,,,,,,,
+multiple_choice,"Dinosaur Noah Ark Safari","How did the dinosaurs board the ark?",p1_cre_m34_q2_img.webp,p1_cre_m34_q2_prompt.mp3,3,"🦕 All Alone","🏃 Racing Wildly","🦕🦕 Two By Two","🙈 Hiding",,,,,,,,,
+multiple_choice,"Dinosaur Noah Ark Safari","What glowed in the sky after the rain?",p1_cre_m34_q3_img.webp,p1_cre_m34_q3_prompt.mp3,1,"🌈 Rainbow","⚡ Lightning","🌪️ Tornado","☁️ Grey Cloud",,,,,,,,,
+sorting,"Dinosaur Noah Ark Safari","Sort who went on the ark!",p1_cre_m34_q4_img.webp,p1_cre_m34_q4_prompt.mp3,1,,,,,,,,"🦕🦕 Dino Pair","On The Ark ⛵","🐘🐘 Elephant Pair","Elephants On The Ark 🐘","🐟 Fish","Stay In The Sea"
+sorting,"Dinosaur Noah Ark Safari","Sort the promise truths!",p1_cre_m34_q5_img.webp,p1_cre_m34_q5_prompt.mp3,1,,,,,,,,"🌈 Rainbow","God Keeps Promises 💖","🛡️ God Protects","God Protects His Promise 🛡️","😠 God Forgets","Not True 😠"
+sorting,"Dinosaur Noah Ark Safari","Sort the obedience choices!",p1_cre_m34_q6_img.webp,p1_cre_m34_q6_prompt.mp3,1,,,,,,,,"🔨 Noah Built The Ark","Obeyed God ✅","🚶 Animals Boarded","Animals Obeyed And Boarded 🚶","🏃 Running Away","Not Obeying"
+spot_find,"Dinosaur Noah Ark Safari","Tap every animal that went on the Ark!",,,"1,2",🦕,🐘,🍕,🤖,,,,,,,,,

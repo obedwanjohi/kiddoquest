@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Dinosaur Creation Praise,Who made the dinosaurs?,p1_cre_m33_q1_img.webp,p1_cre_m33_q1_prompt.mp3,1,🙏 God,🤖 Robot,🚗 Car,🌋 Volcano,,,,,,,,,
-multiple_choice,Dinosaur Creation Praise,Which dinosaur had a very long neck?,p1_cre_m33_q2_img.webp,p1_cre_m33_q2_prompt.mp3,2,🦖 T-Rex,🦕 Brachiosaurus,🐢 Turtle,🐍 Snake,,,,,,,,,
-multiple_choice,Dinosaur Creation Praise,What do the giant dinosaurs show us?,p1_cre_m33_q3_img.webp,p1_cre_m33_q3_prompt.mp3,3,😴 Nothing,🤖 Robot Power,🙏 God's Magnificent Power,🍕 Pizza Power,,,,,,,,,
-sorting,Dinosaur Creation Praise,Sort what God made!,p1_cre_m33_q4_img.webp,p1_cre_m33_q4_prompt.mp3,1,,,,,,,,🦕 Brachiosaurus,God Made 🌴,🦖 T-Rex,God Made 🌴,🤖 Robot,People Made
-sorting,Dinosaur Creation Praise,Sort the dino habitat!,p1_cre_m33_q5_img.webp,p1_cre_m33_q5_prompt.mp3,1,,,,,,,,🌴 Tall Palm Trees,Dino Habitat 🌴,🥚 Dino Eggs,Dino Habitat 🌴,🚗 Cars,Not Dino Habitat
-sorting,Dinosaur Creation Praise,Sort the praise actions!,p1_cre_m33_q6_img.webp,p1_cre_m33_q6_prompt.mp3,1,,,,,,,,🙌 Raise Hands High,Praise God 🙏,🦕 Stomp Like A Dino,Praise God 🙏,😠 Grumble Words,Not Praise
+multiple_choice,"Dinosaur Creation Praise","Who made the dinosaurs?",p1_cre_m33_q1_img.webp,p1_cre_m33_q1_prompt.mp3,1,"🙏 God","🤖 Robot","🚗 Car","🌋 Volcano",,,,,,,,,
+multiple_choice,"Dinosaur Creation Praise","Which dinosaur had a very long neck?",p1_cre_m33_q2_img.webp,p1_cre_m33_q2_prompt.mp3,2,"🦖 T-Rex","🦕 Brachiosaurus","🐢 Turtle","🐍 Snake",,,,,,,,,
+multiple_choice,"Dinosaur Creation Praise","What do the giant dinosaurs show us?",p1_cre_m33_q3_img.webp,p1_cre_m33_q3_prompt.mp3,3,"😴 Nothing","🤖 Robot Power","🙏 God's Magnificent Power","🍕 Pizza Power",,,,,,,,,
+sorting,"Dinosaur Creation Praise","Sort what God made!",p1_cre_m33_q4_img.webp,p1_cre_m33_q4_prompt.mp3,1,,,,,,,,"🦕 Brachiosaurus","God Made 🌴","🦖 T-Rex","God Made The T-Rex 🦖","🤖 Robot","People Made"
+sorting,"Dinosaur Creation Praise","Sort the dino habitat!",p1_cre_m33_q5_img.webp,p1_cre_m33_q5_prompt.mp3,1,,,,,,,,"🌴 Tall Palm Trees","Dino Habitat 🌴","🥚 Dino Eggs","Dino Eggs In Habitat 🥚","🚗 Cars","Not Dino Habitat"
+sorting,"Dinosaur Creation Praise","Sort the praise actions!",p1_cre_m33_q6_img.webp,p1_cre_m33_q6_prompt.mp3,1,,,,,,,,"🙌 Raise Hands High","Praise God 🙏","🦕 Stomp Like A Dino","Praise God Dino Stomp 🦕","😠 Grumble Words","Not Praise"

@@ -3,5 +3,5 @@ multiple_choice,Pirate Cove Number Finder,Count the gold coins resting on the sa
 multiple_choice,Pirate Cove Number Finder,Count the shiny ruby gems! How many gems?,p1_mth_m2_q2_img.webp,p1_mth_m2_q2_prompt.mp3,4,6,7,8,9,,,,,,,,,,
 multiple_choice,Pirate Cove Number Finder,Count the coins overflowing from the treasure chest! How many coins?,p1_mth_m2_q3_img.webp,p1_mth_m2_q3_prompt.mp3,4,7,8,9,10,,,,,,,,,,
 sorting,Pirate Cove Number Finder,Sort the pirate treasure counts!,p1_mth_m2_q4_img.webp,p1_mth_m2_q4_prompt.mp3,1,,,,,,,,🪙 7 Coins,Count 7 🔢,💎 9 Gems,Count 9 🔢,🏴‍☠️ 10 Chest Coins,Count 10 🔢
-sorting,Pirate Cove Number Finder,Sort numbers from 6 to 10!,p1_mth_m2_q5_img.webp,p1_mth_m2_q5_prompt.mp3,1,,,,,,,,7️⃣ Number 7,Numbers 6-10 🔢,9️⃣ Number 9,Numbers 6-10 🔢,2️⃣ Number 2,Low Numbers
-sorting,Pirate Cove Number Finder,Sort gold coins and shiny gems!,p1_mth_m2_q6_img.webp,p1_mth_m2_q6_prompt.mp3,1,,,,,,,,🪙 Gold Coin,Pirate Coins 🪙,💎 Ruby Gem,Pirate Gems 💎,🪙 Doubloon,Pirate Coins 🪙
+sorting,Pirate Cove Number Finder,Sort numbers from 6 to 10!,p1_mth_m2_q5_img.webp,p1_mth_m2_q5_prompt.mp3,1,,,,,,,,7️⃣ Number 7,Numbers 6-10 (7) 🔢,9️⃣ Number 9,Numbers 6-10 (9) 🔢,2️⃣ Number 2,Low Numbers
+sorting,Pirate Cove Number Finder,Sort gold coins and shiny gems!,p1_mth_m2_q6_img.webp,p1_mth_m2_q6_prompt.mp3,1,,,,,,,,🪙 Gold Coin,Pirate Coins (Gold) 🪙,💎 Ruby Gem,Pirate Gems 💎,🪙 Doubloon,Pirate Coins (Doubloon) 🪙

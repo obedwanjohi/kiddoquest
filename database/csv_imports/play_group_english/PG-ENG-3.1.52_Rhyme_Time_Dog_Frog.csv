@@ -4,6 +4,6 @@ multiple_choice,Rhyme Time Dog Frog,Touch the green animal that rhymes with DOG!
 multiple_choice,Rhyme Time Dog Frog,Which picture rhymes with FROG?,rhyme_log.webp,audio_q3.mp3,1,Log,Star,Ball,,,1,,,,,,,
 speak_repeat,Rhyme Time Dog Frog,Say out loud clearly: DOG AND FROG!,speak_dog_frog.webp,audio_q4.mp3,1,Dog and Frog,,,,,,Dog and Frog,,,,,,
 speak_repeat,Rhyme Time Dog Frog,Say out loud: FROG ON A LOG!,speak_frog_log.webp,audio_q5.mp3,1,Frog On A Log,,,,,,Frog On A Log,,,,,,
-matching,Rhyme Time Dog Frog,Match rhyming words!,,,1,,,,,,,,Dog,Frog,Frog,Log,Dog,Log
+matching,Rhyme Time Dog Frog,Match rhyming words!,,,1,,,,,,,,Dog,Frog,Frog,Log,Hog,Bog
 matching,Rhyme Time Dog Frog,Match rhymes to pictures!,,,1,,,,,,,,Dog,rhyme_dog.webp,Frog,rhyme_frog.webp,Log,rhyme_log.webp
 

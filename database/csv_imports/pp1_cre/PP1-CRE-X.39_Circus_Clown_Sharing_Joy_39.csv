@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,Circus Clown Sharing Joy,What does Leo share at the circus?,p1_cre_m39_q1_img.webp,p1_cre_m39_q1_prompt.mp3,2,🧹 Brooms,🍿 Popcorn And Balloons,🪨 Stones,🗑️ Trash,,,,,,,,,
-multiple_choice,Circus Clown Sharing Joy,What does sharing bring?,p1_cre_m39_q2_img.webp,p1_cre_m39_q2_prompt.mp3,3,😠 Trouble,😴 Sleep,😊 Smiles And Warm Hearts,🌧️ Rain,,,,,,,,,
-multiple_choice,Circus Clown Sharing Joy,When we share cheerfully we reflect...?,p1_cre_m39_q3_img.webp,p1_cre_m39_q3_prompt.mp3,2,😠 Our Anger,💖 God's Generous Love,🪞 A Mirror,🎪 Circus Tricks,,,,,,,,,
-sorting,Circus Clown Sharing Joy,Sort the circus sharing!,p1_cre_m39_q4_img.webp,p1_cre_m39_q4_prompt.mp3,1,,,,,,,,🍿 Share Popcorn,Sharing Joy 🎈,🎈 Give Balloons,Sharing Joy 🎈,🙈 Keep All Treats,Not Sharing 😠
-sorting,Circus Clown Sharing Joy,Sort the cheerful giver hearts!,p1_cre_m39_q5_img.webp,p1_cre_m39_q5_prompt.mp3,1,,,,,,,,😊 Cheerful Giver,God Loves 💖,🎁 Give With Joy,God Loves 💖,😢 Give Sadly,Not Cheerful
-sorting,Circus Clown Sharing Joy,Sort the joy spread under the big top!,p1_cre_m39_q6_img.webp,p1_cre_m39_q6_prompt.mp3,1,,,,,,,,😊 Smiles On Faces,Sharing Joy 🎉,💖 Warm Hearts,Sharing Joy 🎉,😠 Sad Faces,Not Joy
+multiple_choice,"Circus Clown Sharing Joy","What does Leo share at the circus?",p1_cre_m39_q1_img.webp,p1_cre_m39_q1_prompt.mp3,2,"🧹 Brooms","🍿 Popcorn And Balloons","🪨 Stones","🗑️ Trash",,,,,,,,,
+multiple_choice,"Circus Clown Sharing Joy","What does sharing bring?",p1_cre_m39_q2_img.webp,p1_cre_m39_q2_prompt.mp3,3,"😠 Trouble","😴 Sleep","😊 Smiles And Warm Hearts","🌧️ Rain",,,,,,,,,
+multiple_choice,"Circus Clown Sharing Joy","When we share cheerfully we reflect...?",p1_cre_m39_q3_img.webp,p1_cre_m39_q3_prompt.mp3,2,"😠 Our Anger","💖 God's Generous Love","🪞 A Mirror","🎪 Circus Tricks",,,,,,,,,
+sorting,"Circus Clown Sharing Joy","Sort the circus sharing!",p1_cre_m39_q4_img.webp,p1_cre_m39_q4_prompt.mp3,1,,,,,,,,"🍿 Share Popcorn","Sharing Joy 🎈","🎈 Give Balloons","Balloons Spread Joy 🎈","🙈 Keep All Treats","Not Sharing 😠"
+sorting,"Circus Clown Sharing Joy","Sort the cheerful giver hearts!",p1_cre_m39_q5_img.webp,p1_cre_m39_q5_prompt.mp3,1,,,,,,,,"😊 Cheerful Giver","God Loves 💖","🎁 Give With Joy","God Loves Joyful Giving 🎁","😢 Give Sadly","Not Cheerful"
+sorting,"Circus Clown Sharing Joy","Sort the joy spread under the big top!",p1_cre_m39_q6_img.webp,p1_cre_m39_q6_prompt.mp3,1,,,,,,,,"😊 Smiles On Faces","Sharing Joy 🎉","💖 Warm Hearts","Warm Hearts Share Joy 💖","😠 Sad Faces","Not Joy"

@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-multiple_choice,God Gave Me My Family,Who gave you your family?,p1_cre_m6_q1_img.webp,p1_cre_m6_q1_prompt.mp3,1,🙏 God,🤖 Robot,🌳 Tree,🚗 Car,,,,,,,,,
-multiple_choice,God Gave Me My Family,What does Mommy do?,p1_cre_m6_q2_img.webp,p1_cre_m6_q2_prompt.mp3,2,😠 Ignores Us,👩 Mommy Cares For Us,🐘 Feeds Grass,🚗 Drives Fast,,,,,,,,,
-multiple_choice,God Gave Me My Family,How do children honor parents?,p1_cre_m6_q3_img.webp,p1_cre_m6_q3_prompt.mp3,3,😠 Shout Loudly,🙅 Never Listen,💖 Obey With Love,🏃 Run Away,,,,,,,,,
-sorting,God Gave Me My Family,Sort the family love actions!,p1_cre_m6_q4_img.webp,p1_cre_m6_q4_prompt.mp3,1,,,,,,,,🤗 Family Hugs,Love At Home 💖,🧹 Helping Mommy,Love At Home 💖,😠 Fighting,Not Love 😠
-sorting,God Gave Me My Family,Sort the ways to honor family!,p1_cre_m6_q5_img.webp,p1_cre_m6_q5_prompt.mp3,1,,,,,,,,🙏 Pray For Family,Honor Family 👨‍👩‍👧,👂 Listen To Parents,Honor Family 👨‍👩‍👧,😠 Talk Back Rudely,Not Honor 😠
-sorting,God Gave Me My Family,Sort who is in your family!,p1_cre_m6_q6_img.webp,p1_cre_m6_q6_prompt.mp3,1,,,,,,,,👩 Mommy,My Family 💖,👨 Daddy,My Family 💖,🤖 Robot,Not My Family
+multiple_choice,"God Gave Me My Family","Who gave you your family?",p1_cre_m6_q1_img.webp,p1_cre_m6_q1_prompt.mp3,1,"🙏 God","🤖 Robot","🌳 Tree","🚗 Car",,,,,,,,,
+multiple_choice,"God Gave Me My Family","What does Mommy do?",p1_cre_m6_q2_img.webp,p1_cre_m6_q2_prompt.mp3,2,"😠 Ignores Us","👩 Mommy Cares For Us","🐘 Feeds Grass","🚗 Drives Fast",,,,,,,,,
+multiple_choice,"God Gave Me My Family","How do children honor parents?",p1_cre_m6_q3_img.webp,p1_cre_m6_q3_prompt.mp3,3,"😠 Shout Loudly","🙅 Never Listen","💖 Obey With Love","🏃 Run Away",,,,,,,,,
+sorting,"God Gave Me My Family","Sort the family love actions!",p1_cre_m6_q4_img.webp,p1_cre_m6_q4_prompt.mp3,1,,,,,,,,"🤗 Family Hugs","Love At Home 💖","🧹 Helping Mommy","Helpful Love At Home 🧹","😠 Fighting","Not Love 😠"
+sorting,"God Gave Me My Family","Sort the ways to honor family!",p1_cre_m6_q5_img.webp,p1_cre_m6_q5_prompt.mp3,1,,,,,,,,"🙏 Pray For Family","Honor Family 👨‍👩‍👧","👂 Listen To Parents","Listening Honors Family 👂","😠 Talk Back Rudely","Not Honor 😠"
+sorting,"God Gave Me My Family","Sort who is in your family!",p1_cre_m6_q6_img.webp,p1_cre_m6_q6_prompt.mp3,1,,,,,,,,"👩 Mommy","My Family 💖","👨 Daddy","Part Of My Family 👨","🤖 Robot","Not My Family"

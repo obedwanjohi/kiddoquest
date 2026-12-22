@@ -1,7 +1,7 @@
 question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,option_1,option_2,option_3,option_4,count_emoji_or_image,target_count,target_word,pair_1_left,pair_1_right,pair_2_left,pair_2_right,pair_3_left,pair_3_right
-count_and_tap,Safari Animal Count Showdown 61 to 80,Count the zebras galloping across the savannah! How many zebras?,p2m43_q1.webp,p2m43_q1.mp3,4,67,68,69,70,🦓,70,Zebras,,,,,,
-count_and_tap,Safari Animal Count Showdown 61 to 80,Count the zebras in the first herd! How many zebras?,p2m43_q2.webp,p2m43_q2.mp3,2,63,64,65,66,🦓,65,Zebras,,,,,,
-count_and_tap,Safari Animal Count Showdown 61 to 80,Count the zebras near the acacia trees! How many zebras?,p2m43_q3.webp,p2m43_q3.mp3,1,60,61,62,63,🦓,61,Zebras,,,,,,
-multiple_choice,Safari Animal Count Showdown 61 to 80,Which number comes after 69?,p2m43_q4.webp,p2m43_q4.mp3,3,6️⃣8️⃣,7️⃣1️⃣,7️⃣0️⃣,6️⃣0️⃣,,,,,,,,,
-multiple_choice,Safari Animal Count Showdown 61 to 80,Which number comes after 79?,p2m43_q5.webp,p2m43_q5.mp3,3,7️⃣8️⃣,8️⃣1️⃣,8️⃣0️⃣,7️⃣0️⃣,,,,,,,,,
-multiple_choice,Safari Animal Count Showdown 61 to 80,Which is the biggest number?,p2m43_q6.webp,p2m43_q6.mp3,3,6️⃣5️⃣,7️⃣0️⃣,7️⃣5️⃣,6️⃣1️⃣,,,,,,,,,
+multiple_choice,Circus Clock Time Hours Show,The Circus Clock's short hand points to 3 and the long hand points to 12. What time?,p2m43_q1.webp,p2m43_q1.mp3,1,"3 O'Clock","12 O'Clock","6 O'Clock",,,1,,,,,,,
+multiple_choice,Circus Clock Time Hours Show,The ringmaster's show starts at 7 O'Clock. Where does the short hand point?,p2m43_q2.webp,p2m43_q2.mp3,1,"Number 7","Number 12","Number 3",,,1,,,,,,,
+multiple_choice,Circus Clock Time Hours Show,"At 10 O'Clock, the long hand points to...?",p2m43_q3.webp,p2m43_q3.mp3,1,"Number 12","Number 6","Number 10",,,1,,,,,,,
+matching,Circus Clock Time Hours Show,Match the circus show times!,p2m43_q4.webp,p2m43_q4.mp3,1,,,,,,,,"🕐 1:00","One O'Clock","🕔 5:00","Five O'Clock","🕗 8:00","Eight O'Clock"
+matching,Circus Clock Time Hours Show,Match circus acts to their times!,p2m43_q5.webp,p2m43_q5.mp3,1,,,,,,,,"🎪 Opening Act","7 O'Clock","🤹 Juggler Act","8 O'Clock","🦁 Lion Show","9 O'Clock"
+matching,Circus Clock Time Hours Show,Match the clock hands!,p2m43_q6.webp,p2m43_q6.mp3,1,,,,,,,,"Short Hand 🕐","Points To The Hour","Long Hand 🕐","Points To The Minute","Clock Face 🕐","Shows The Time"

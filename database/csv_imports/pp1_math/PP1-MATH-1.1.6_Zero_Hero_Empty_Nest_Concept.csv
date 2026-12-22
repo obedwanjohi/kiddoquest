@@ -2,6 +2,6 @@ question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,optio
 multiple_choice,Zero Hero Empty Nest Concept,How many eggs are inside the empty bird nest?,p1_mth_m6_q1_img.webp,p1_mth_m6_q1_prompt.mp3,1,0,1,2,3,,,,,,,,,,
 multiple_choice,Zero Hero Empty Nest Concept,How many cookies are left on the empty plate?,p1_mth_m6_q2_img.webp,p1_mth_m6_q2_prompt.mp3,1,0,1,2,3,,,,,,,,,,
 multiple_choice,Zero Hero Empty Nest Concept,Count the birds in the nest with 3 birds! How many birds?,p1_mth_m6_q3_img.webp,p1_mth_m6_q3_prompt.mp3,3,1,2,3,4,,,,,,,,,,
-sorting,Zero Hero Empty Nest Concept,Sort zero items and full items!,p1_mth_m6_q4_img.webp,p1_mth_m6_q4_prompt.mp3,1,,,,,,,,🪹 Empty Nest,Zero Items 0️⃣,🍽️ Empty Plate,Zero Items 0️⃣,🪺 Nest With 3 Eggs,Full Items 🥚
-sorting,Zero Hero Empty Nest Concept,Sort zero and non-zero numbers!,p1_mth_m6_q5_img.webp,p1_mth_m6_q5_prompt.mp3,1,,,,,,,,0️⃣ Zero,Zero Value 0️⃣,3️⃣ Number 3,Positive Value 🔢,5️⃣ Number 5,Positive Value 🔢
+sorting,Zero Hero Empty Nest Concept,Sort zero items and full items!,p1_mth_m6_q4_img.webp,p1_mth_m6_q4_prompt.mp3,1,,,,,,,,🪹 Empty Nest,Zero Items (Nest) 0️⃣,🍽️ Empty Plate,Zero Items (Plate) 0️⃣,🪺 Nest With 3 Eggs,Full Items 🥚
+sorting,Zero Hero Empty Nest Concept,Sort zero and non-zero numbers!,p1_mth_m6_q5_img.webp,p1_mth_m6_q5_prompt.mp3,1,,,,,,,,0️⃣ Zero,Zero Value 0️⃣,3️⃣ Number 3,Positive Value (3) 🔢,5️⃣ Number 5,Positive Value (5) 🔢
 sorting,Zero Hero Empty Nest Concept,Sort empty containers and filled containers!,p1_mth_m6_q6_img.webp,p1_mth_m6_q6_prompt.mp3,1,,,,,,,,🫙 Empty Jar,Empty Container 🫙,📦 Empty Box,Empty Container 📦,🍯 Honey Jar,Filled Container 🍯

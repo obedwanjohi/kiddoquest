@@ -2,7 +2,7 @@ question_type,lesson_title,prompt,prompt_image,prompt_audio,correct_answer,optio
 multiple_choice,3D Shapes Cube Box Explorer,Which 3D shape has 6 flat square faces like a gift box?,p1_mth_m17_q1_img.webp,p1_mth_m17_q1_prompt.mp3,2,Sphere,Cube,Cone,Cylinder,,,,,,,,,,
 multiple_choice,3D Shapes Cube Box Explorer,Count the toy cubes stacked in the tower! How many cubes?,p1_mth_m17_q2_img.webp,p1_mth_m17_q2_prompt.mp3,3,2,3,4,5,,,,,,,,,,
 multiple_choice,3D Shapes Cube Box Explorer,Does a cube stack easily on top of another cube?,p1_mth_m17_q3_img.webp,p1_mth_m17_q3_prompt.mp3,1,Yes,No,Only on spheres,Never,,,,,,,,,,
-sorting,3D Shapes Cube Box Explorer,Sort cube items and round items!,p1_mth_m17_q4_img.webp,p1_mth_m17_q4_prompt.mp3,1,,,,,,,,🎁 Gift Box,Cube Shape 🧊,🎲 Playing Die,Cube Shape 🧊,🏀 Basketball,Sphere Shape 🔴
-sorting,3D Shapes Cube Box Explorer,Sort cube properties!,p1_mth_m17_q5_img.webp,p1_mth_m17_q5_prompt.mp3,1,,,,,,,,⏹️ 6 Flat Faces,Cube Feature 🧊,🟩 Equal Square Sides,Cube Feature 🧊,🟢 Curved No Corners,Sphere Feature 🔴
+sorting,3D Shapes Cube Box Explorer,Sort cube items and round items!,p1_mth_m17_q4_img.webp,p1_mth_m17_q4_prompt.mp3,1,,,,,,,,🎁 Gift Box,Cube Shape 🧊 (Box),🎲 Playing Die,Cube Shape 🧊 (Die),🏀 Basketball,Sphere Shape 🔴
+sorting,3D Shapes Cube Box Explorer,Sort cube properties!,p1_mth_m17_q5_img.webp,p1_mth_m17_q5_prompt.mp3,1,,,,,,,,⏹️ 6 Flat Faces,Cube Feature 🧊 (Faces),🟩 Equal Square Sides,Cube Feature 🧊 (Sides),🟢 Curved No Corners,Sphere Feature 🔴
 sorting,3D Shapes Cube Box Explorer,Sort cube sizes!,p1_mth_m17_q6_img.webp,p1_mth_m17_q6_prompt.mp3,1,,,,,,,,🎲 Playing Die,Small Cube 🎲,🧊 Ice Cube,Medium Cube 🧊,📦 Toy Chest,Large Cube 📦
 spot_find,3D Shapes Cube Box Explorer,Tap every box-shaped cube you can find!,,,"1,2",🎁,🎲,🏀,⚽,,,,,,,,,
