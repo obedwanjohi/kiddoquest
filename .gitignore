@@ -29,8 +29,20 @@ Thumbs.db
 
 # Media generation working folders — raw/staging assets (GBs), not served app code.
 # Only the small per-mission files copied into public/videos and public/images/questions
-# are the actual deployed media.
-/movie docs plus csvs
+# are the actual deployed media. The lesson-content CSVs and small planning docs inside
+# "movie docs plus csvs" ARE tracked (see exceptions below) — only the bulky generated
+# media, browser-automation cache, and legacy duplicate CSVs stay ignored.
+/movie docs plus csvs/_build
+/movie docs plus csvs/images
+/movie docs plus csvs/audio
+/movie docs plus csvs/movie images
+/movie docs plus csvs/movies audio
+/movie docs plus csvs/manifests
+/movie docs plus csvs/voice-clone-kit/*.mp3
+/movie docs plus csvs/*.log
+/movie docs plus csvs/pp1 *.csv
+/movie docs plus csvs/pp2 *.csv
+/movie docs plus csvs/ppp *.csv
 /docs/MOVIES
 
 # Stray Chrome user-data-dir profile that landed in the project root by accident
